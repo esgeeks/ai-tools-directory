@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-28",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -12,6 +12,15 @@
       "rate": 232.50607932498653
     },
     {
+      "id": "github:frigadehq/yogurt",
+      "kind": "github_stars",
+      "delta": 2013,
+      "from": 1800,
+      "to": 3813,
+      "days": 12,
+      "rate": 46.80129935826164
+    },
+    {
       "id": "github:microsoft/tokeneconomizer",
       "kind": "github_stars",
       "delta": 1964,
@@ -19,15 +28,6 @@
       "to": 8140,
       "days": 11,
       "rate": 24.890689388726557
-    },
-    {
-      "id": "github:innei/ryugi",
-      "kind": "github_stars",
-      "delta": 493,
-      "from": 399,
-      "to": 892,
-      "days": 13,
-      "rate": 23.26610848442233
     },
     {
       "id": "github:tracer-cloud/opensre",
@@ -55,6 +55,15 @@
       "to": 1039,
       "days": 11,
       "rate": 15.386611498672432
+    },
+    {
+      "id": "huggingface:lakonik/pi-h3",
+      "kind": "hf_likes",
+      "delta": 157,
+      "from": 56,
+      "to": 213,
+      "days": 7,
+      "rate": 15.249188039009047
     },
     {
       "id": "github:wangzan101/mika",
@@ -120,6 +129,15 @@
       "rate": 9.986876634765887
     },
     {
+      "id": "github:kenkaiii/roamies",
+      "kind": "github_stars",
+      "delta": 184,
+      "from": 303,
+      "to": 487,
+      "days": 12,
+      "rate": 9.79333183558723
+    },
+    {
       "id": "huggingface:waitinghere/krea2t-revamped",
       "kind": "hf_likes",
       "delta": 108,
@@ -183,15 +201,6 @@
       "rate": 6.361065782927956
     },
     {
-      "id": "huggingface:prunaai/p-h3-image",
-      "kind": "hf_likes",
-      "delta": 82,
-      "from": 133,
-      "to": 215,
-      "days": 11,
-      "rate": 6.061614421827497
-    },
-    {
       "id": "github:vincentwei1021/anything2explainer",
       "kind": "github_stars",
       "delta": 327,
@@ -208,15 +217,6 @@
       "to": 10691,
       "days": 11,
       "rate": 5.316050045203174
-    },
-    {
-      "id": "huggingface:hugging-apps/bfs-best-face-swap",
-      "kind": "hf_likes",
-      "delta": 164,
-      "from": 927,
-      "to": 1091,
-      "days": 11,
-      "rate": 5.246824842838068
     }
   ]
 }

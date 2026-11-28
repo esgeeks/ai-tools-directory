@@ -12061,6 +12061,217 @@
         "description.original",
         "categories"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:ileroy829/stable-diffusion-webui-pro-patcher-installer",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:zubyj/leetcode-explained",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "huggingface:eclipse-senpai/klm-1.6-chat",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "huggingface:serdarsezgin/aurasr-v2",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:noresign/paboot",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "web:chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "web:lemmy.co",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "web:bettersheets.co/google-sheets-formula-generator",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:alzwded/openaudiobookify",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:bookwjitchieni1986/blender-ai-mcp-addon",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:dodaios/dodaios",
+      "type": "updated",
+      "fields": [
+        "license.spdx",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:feder-cr/invisible_dots",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:frigadehq/yogurt",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:fusengine/codex-plugins",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:fuxicodex/fuxi",
+      "type": "updated",
+      "fields": [
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:fwerkor/local-shell-mcp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:ggml-org/whisper.cpp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:kenkaiii/roamies",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:manho/panelize",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:nocobase/nocobase",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:openamer/openamer",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:pbek/qownnotes",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:pipeshub-ai/pipeshub-ai",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:rookiestar28/comfyui-rookieui",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:stellio-app/stellio",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:tover0314-w/opentypeless",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:trano89/maccl",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:wiseria-ai-labs/pie-ai-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "github:zhengqbbb/cz-git",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "id": "huggingface:tencent/hunyuan3d-2",
+      "type": "unpublished"
     }
   ]
 }
