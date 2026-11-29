@@ -2,141 +2,6 @@
   "events": [
     {
       "date": "2026-11-01",
-      "id": "github:open-webui/open-webui",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:farion1231/cc-switch",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:paperclipai/paperclip",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:openhands/openhands",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:rtk-ai/rtk",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ruvnet/ruflo",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:unslothai/unsloth",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:mintplex-labs/anything-llm",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:pathwaycom/serviette",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:zylon-ai/private-gpt",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jeecgboot/jeecgboot",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:janhq/jan",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:tinyhumansai/openhuman",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:copilotkit/copilotkit",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:can1357/oh-my-pi",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:medusajs/medusa",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:langfuse/langfuse",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:esengine/deepseek-reasonix",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:twigpine/openclaude",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:onyx-dot-app/onyx",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:zackriya-solutions/meetily",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:feder-cr/invisible_dots",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:anil-matcha/open-generative-ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nanocoai/nanoclaw",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jackwener/opencli",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:gitleaks/gitleaks",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:qwenlm/qwen-code",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
       "id": "github:hypit-ai/hypit",
       "type": "review"
     },
@@ -12272,6 +12137,259 @@
       "date": "2026-11-28",
       "id": "huggingface:tencent/hunyuan3d-2",
       "type": "unpublished"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:zerotang05/videoadguard",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:lumidarin/agy-capsule",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:bookleme/bookleme",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:haruhi764/omnicad-skill",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:brainintelli/biosignal-guided-llm-reinforcement-learning",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:veloresearch/kinetic",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:piomin/ai-software-factory",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "huggingface:sensenova/sensenova-u1.6-studio",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "huggingface:hub-sarrasin/flux.2-klein-multi-lora-v2",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "web:createeasily.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "web:aipdf.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "curated:zapier.com",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:1jehuang/jcode",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:23blocks-os/ai-maestro",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:agent-of-empires/agent-of-empires",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:agent-sh/agnix",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:agenta-ai/agenta",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:harnessrouter/harnessrouter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:iamsrikanthnani/pluely",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:justhil/pi-app",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:kazekaze93/sd-webui-style-organizer",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:micz/thunderai",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:purpledoubled/locally-uncensored",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:qingyuna/answer-me-with-html",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:qualcomm/geniex",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:qwenlm/qwen-code",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:radzap/aloud-type",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:raullenchai/rapid-mlx",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:riponcm/gemtype",
+      "type": "updated",
+      "fields": [
+        "license.spdx",
+        "urls.download",
+        "offline"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:rlaope/oh-my-hermes",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:ruvnet/ruflo",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:screenpipe/screenpipe",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:shifthackz/stable-diffusion-kmp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:shinyobjectz/raea",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "github:sno-ai/sno-station-skills",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
     }
   ]
 }

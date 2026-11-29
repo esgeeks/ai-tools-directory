@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -10,6 +10,15 @@
       "to": 8185,
       "days": 11,
       "rate": 232.50607932498653
+    },
+    {
+      "id": "github:shinyobjectz/raea",
+      "kind": "github_stars",
+      "delta": 2756,
+      "from": 2714,
+      "to": 5470,
+      "days": 12,
+      "rate": 52.42159054099796
     },
     {
       "id": "github:frigadehq/yogurt",
@@ -28,15 +37,6 @@
       "to": 8140,
       "days": 11,
       "rate": 24.890689388726557
-    },
-    {
-      "id": "github:tracer-cloud/opensre",
-      "kind": "github_stars",
-      "delta": 2603,
-      "from": 12828,
-      "to": 15431,
-      "days": 11,
-      "rate": 22.937704721099283
     },
     {
       "id": "github:modelflare-ai/anymodelbot",
@@ -64,15 +64,6 @@
       "to": 213,
       "days": 7,
       "rate": 15.249188039009047
-    },
-    {
-      "id": "github:wangzan101/mika",
-      "kind": "github_stars",
-      "delta": 1400,
-      "from": 8576,
-      "to": 9976,
-      "days": 11,
-      "rate": 15.073819438350874
     },
     {
       "id": "github:banan1cee/whale_girl",
@@ -111,6 +102,15 @@
       "rate": 11.756863333844436
     },
     {
+      "id": "huggingface:waitinghere/minimax-h3-ref2va-revamped",
+      "kind": "hf_likes",
+      "delta": 86,
+      "from": 16,
+      "to": 102,
+      "days": 7,
+      "rate": 10.585868224222615
+    },
+    {
       "id": "github:openfilm/openfilm",
       "kind": "github_stars",
       "delta": 948,
@@ -147,6 +147,15 @@
       "rate": 9.54594154601839
     },
     {
+      "id": "huggingface:minimaxai/minimax-h3-image",
+      "kind": "hf_likes",
+      "delta": 149,
+      "from": 260,
+      "to": 409,
+      "days": 7,
+      "rate": 8.462631330281265
+    },
+    {
       "id": "github:anil-matcha/open-generative-ai",
       "kind": "github_stars",
       "delta": 1569,
@@ -154,15 +163,6 @@
       "to": 36548,
       "days": 11,
       "rate": 8.383185456353393
-    },
-    {
-      "id": "huggingface:guaryn/qwen-image-2.1-uncensored-aio-loras",
-      "kind": "hf_likes",
-      "delta": 109,
-      "from": 167,
-      "to": 276,
-      "days": 11,
-      "rate": 7.399402142993225
     },
     {
       "id": "huggingface:mrfakename/voice-isolator",
@@ -174,6 +174,15 @@
       "rate": 7.3531602401444625
     },
     {
+      "id": "github:agent-of-empires/agent-of-empires",
+      "kind": "github_stars",
+      "delta": 480,
+      "from": 4654,
+      "to": 5134,
+      "days": 11,
+      "rate": 6.998542122237652
+    },
+    {
       "id": "github:farion1231/cc-switch",
       "kind": "github_stars",
       "delta": 2745,
@@ -183,31 +192,13 @@
       "rate": 6.973409308005464
     },
     {
-      "id": "github:wici-ai/inferssd",
-      "kind": "github_stars",
-      "delta": 222,
-      "from": 1084,
-      "to": 1306,
-      "days": 11,
-      "rate": 6.592443967173135
-    },
-    {
-      "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
+      "id": "huggingface:observantdistressed/minimax-h3-turbo",
       "kind": "hf_likes",
-      "delta": 62,
-      "from": 45,
-      "to": 107,
-      "days": 11,
-      "rate": 6.361065782927956
-    },
-    {
-      "id": "github:vincentwei1021/anything2explainer",
-      "kind": "github_stars",
-      "delta": 327,
-      "from": 3308,
-      "to": 3635,
-      "days": 11,
-      "rate": 5.642965651679914
+      "delta": 78,
+      "from": 107,
+      "to": 185,
+      "days": 7,
+      "rate": 6.2250776988474525
     },
     {
       "id": "github:makecindy/cindy",
@@ -217,6 +208,15 @@
       "to": 10691,
       "days": 11,
       "rate": 5.316050045203174
+    },
+    {
+      "id": "github:linshenkx/prompt-optimizer",
+      "kind": "github_stars",
+      "delta": 977,
+      "from": 41619,
+      "to": 42596,
+      "days": 11,
+      "rate": 4.7861689465439525
     }
   ]
 }
