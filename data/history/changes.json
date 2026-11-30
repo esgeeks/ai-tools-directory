@@ -2,181 +2,6 @@
   "events": [
     {
       "date": "2026-11-01",
-      "id": "github:hypit-ai/hypit",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:mozilla-ai/llamafile",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nocobase/nocobase",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:screenpipe/screenpipe",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:lexmount/moli",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:1jehuang/jcode",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:kortix-ai/suna",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:lidge-jun/opencodex",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:leon-ai/leon",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:vincentwei1021/video-shotcraft",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:usagi-org/ai-goofish-monitor",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:yusufkaraaslan/skill_seekers",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nanmicoder/cc-haha",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:palmier-io/palmier-pro",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nanobrowser/nanobrowser",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:sirmalloc/ccstatusline",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ekkolearnai/ekko-studio",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:trailhq/trail-code",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:lemomo-ai/lemo-opuscar",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:chaitin/pandawiki",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:mengxi-ream/read-frog",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:makazhanalpamys/soup",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:pacifio/atlas",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:makecindy/cindy",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:deeplethe/utopia",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:lightningpixel/modly",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:qualcomm/geniex",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jev-chat/jev-chat-jarvis",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:arvinlovegood/go-stock",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:steel-dev/steel-browser",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:mufeedvh/code2prompt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:osmantic/ods",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:apache/hertzbeat",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:tbphp/gpt-load",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
       "id": "github:orkas-ai/orkas",
       "type": "added"
     },
@@ -12389,6 +12214,222 @@
       "type": "updated",
       "fields": [
         "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:elderrampart/automatic1111-local-ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:closure5573/facefusion-fp8",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:lrahimi24/applio-fp8",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:seleniumartifact/t2i-fp8",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:piotrhanson15/stable-diffusion-webui-portable",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:protobufrafters13/fooocus-fp8",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:kirkh805/roop-unleashed-local-ai-x64",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:thatcherrivet27/stable-cascade-stage-b-local-ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:herongcc/kohya-ss-gui-local-ai-win64",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:screedelta61/uvr5-local-ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:gateway5508/wan-2-1-video-ai-webui-x64",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:washer46/deepseek-r1-local-fp8-x64",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "huggingface:arandomcoder2026/qwen_img_space",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:sadami3066/sora",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "huggingface:ibm-granite/granite-docling-v2-playground",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:rigel-prometheus/auto-resume-for-codex",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "huggingface:inclusionai/ming-image-0-2-design",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "huggingface:geovannyv3008/pro-realism-edit-studio",
+      "type": "added"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:gauravsinghoffl/talentscout-ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "web:pieces.app",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "web:copilot.us/apps/chat-with-pdf",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "web:getrecall.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "web:fleetlayer.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "web:carry.md",
+      "type": "review"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:innei/ryugi",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:jackson-cmd/risk-aware-trading-agents",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:n8n-io/nod",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:notasithlord/peerd",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:tencent/loopforge",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:thclaws/thclaws",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:the-pr-agent/pr-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:w01fb0ss/pibot",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:weworker/weworker",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "github:ysunyang4/nexus",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.official",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "huggingface:thejagstudio/tessera-pixel-studio",
+      "type": "updated",
+      "fields": [
+        "name"
       ]
     }
   ]

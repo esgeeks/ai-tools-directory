@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
-    {
-      "id": "github:mdiri-ai/soduwork",
-      "kind": "github_stars",
-      "delta": 7260,
-      "from": 925,
-      "to": 8185,
-      "days": 11,
-      "rate": 232.50607932498653
-    },
     {
       "id": "github:shinyobjectz/raea",
       "kind": "github_stars",
@@ -30,31 +21,31 @@
       "rate": 46.80129935826164
     },
     {
-      "id": "github:microsoft/tokeneconomizer",
+      "id": "github:tencent/loopforge",
       "kind": "github_stars",
-      "delta": 1964,
-      "from": 6176,
-      "to": 8140,
-      "days": 11,
-      "rate": 24.890689388726557
+      "delta": 2545,
+      "from": 3758,
+      "to": 6303,
+      "days": 12,
+      "rate": 41.24196191100646
     },
     {
-      "id": "github:modelflare-ai/anymodelbot",
+      "id": "github:innei/ryugi",
       "kind": "github_stars",
-      "delta": 1004,
-      "from": 3998,
-      "to": 5002,
-      "days": 11,
-      "rate": 15.78023479789448
+      "delta": 718,
+      "from": 399,
+      "to": 1117,
+      "days": 19,
+      "rate": 33.88451499354002
     },
     {
-      "id": "github:banan1cee/whale_gril",
+      "id": "github:weworker/weworker",
       "kind": "github_stars",
-      "delta": 403,
-      "from": 636,
-      "to": 1039,
-      "days": 11,
-      "rate": 15.386611498672432
+      "delta": 321,
+      "from": 266,
+      "to": 587,
+      "days": 7,
+      "rate": 18.057660809862686
     },
     {
       "id": "huggingface:lakonik/pi-h3",
@@ -84,13 +75,13 @@
       "rate": 12.599967697608596
     },
     {
-      "id": "github:n1neman/sapper-v2",
+      "id": "github:whitetowerai/ohmygame",
       "kind": "github_stars",
-      "delta": 556,
-      "from": 2106,
-      "to": 2662,
-      "days": 11,
-      "rate": 11.974307684659754
+      "delta": 685,
+      "from": 3261,
+      "to": 3946,
+      "days": 7,
+      "rate": 11.904495114296374
     },
     {
       "id": "github:agentes-chat/agentes-chat",
@@ -100,6 +91,15 @@
       "to": 2081,
       "days": 11,
       "rate": 11.756863333844436
+    },
+    {
+      "id": "github:w01fb0ss/pibot",
+      "kind": "github_stars",
+      "delta": 270,
+      "from": 492,
+      "to": 762,
+      "days": 7,
+      "rate": 11.59749304886406
     },
     {
       "id": "huggingface:waitinghere/minimax-h3-ref2va-revamped",
@@ -136,15 +136,6 @@
       "to": 487,
       "days": 12,
       "rate": 9.79333183558723
-    },
-    {
-      "id": "huggingface:waitinghere/krea2t-revamped",
-      "kind": "hf_likes",
-      "delta": 108,
-      "from": 78,
-      "to": 186,
-      "days": 7,
-      "rate": 9.54594154601839
     },
     {
       "id": "huggingface:minimaxai/minimax-h3-image",
@@ -192,6 +183,15 @@
       "rate": 6.973409308005464
     },
     {
+      "id": "huggingface:huggingfaceswarms/pybot",
+      "kind": "hf_likes",
+      "delta": 68,
+      "from": 63,
+      "to": 131,
+      "days": 7,
+      "rate": 6.396901905008462
+    },
+    {
       "id": "huggingface:observantdistressed/minimax-h3-turbo",
       "kind": "hf_likes",
       "delta": 78,
@@ -201,22 +201,22 @@
       "rate": 6.2250776988474525
     },
     {
-      "id": "github:makecindy/cindy",
-      "kind": "github_stars",
-      "delta": 537,
-      "from": 10154,
-      "to": 10691,
-      "days": 11,
-      "rate": 5.316050045203174
+      "id": "huggingface:briaai/bria-rmbg-3.0",
+      "kind": "hf_likes",
+      "delta": 44,
+      "from": 23,
+      "to": 67,
+      "days": 7,
+      "rate": 5.149810476629745
     },
     {
-      "id": "github:linshenkx/prompt-optimizer",
-      "kind": "github_stars",
-      "delta": 977,
-      "from": 41619,
-      "to": 42596,
-      "days": 11,
-      "rate": 4.7861689465439525
+      "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
+      "kind": "hf_likes",
+      "delta": 52,
+      "from": 76,
+      "to": 128,
+      "days": 7,
+      "rate": 4.632528193148689
     }
   ]
 }
