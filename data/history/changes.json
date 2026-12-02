@@ -2,161 +2,6 @@
   "events": [
     {
       "date": "2026-11-01",
-      "id": "github:orkas-ai/orkas",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:drumih/turbo-fieldfare",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:open-multi-agent/open-multi-agent",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:dramaclaw/dramaclaw",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:anus-dev/anus",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:modelscope/funclip",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:kimyx0207/ai-coding-guide-zh",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:kunagent/kun",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:sylinko/everywhere",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:generalaction/emdash",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ufomiao/zcf",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:opensensenova/sensenova-skills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:pbek/qownnotes",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:apache/maka",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:beclab/olares",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:iflytek/astron-rpa",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:unlayer/react-email-editor",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:mangiucugna/json_repair",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:chaitin/monkeycode",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:bing-su/adetailer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ccch1mneyyy/dsh-go",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:chatgpt.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:claude.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:gemini.google.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:copilot.microsoft.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:perplexity.ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:chat.mistral.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:notebooklm.google",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:krea.ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:runwayml.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:pika.art",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
       "id": "curated:capcut.com",
       "type": "added"
     },
@@ -12430,6 +12275,188 @@
       "type": "updated",
       "fields": [
         "name"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "curated:remove.bg",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:fancyfeast/joy-caption-beta-one",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:mays69426/oobabooga-webui",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:samlheath/ldsr-portable-x64",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:lacquerflaky83/swarmui-cuda",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:liufelix2004/dsh-workbuddy",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:petrelfuse/gonzalomo-sdxl-workflows-local-ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:directedbykobyperez/yue2-create",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:baidu/unlimited-svg",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:istupakov/onnx-asr",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:google/cellgemma",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:huanweide/zhihuishu-helper",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:thomas123fu2/uncensoredai",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:akhaliq/unlimited-svg-zerogpu",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:baidu/ernie-5.5-flash-preview",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:ibm-granite/granite-vision-5.0-4b",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:racketlon/corebytes",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "web:wwww.tailortask.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "web:anki-decks.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "web:far.site",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "web:gosh.app",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "web:gomodel.enterpilot.io",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:jhlee0409/omnilogue",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:josssphzhou/poki",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:openbyteinc/quantdinger",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:openlit/openlit",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:opensec-git/pi-bolt",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "github:pionxzh/chatgpt-exporter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:eclipse-senpai/klm-1.6-chat-preview",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": "huggingface:mehdi-hf/tiny-ava-demo",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original"
       ]
     }
   ]
