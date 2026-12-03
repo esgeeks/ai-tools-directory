@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
-    {
-      "id": "github:shinyobjectz/raea",
-      "kind": "github_stars",
-      "delta": 2756,
-      "from": 2714,
-      "to": 5470,
-      "days": 12,
-      "rate": 52.42159054099796
-    },
     {
       "id": "github:tencent/loopforge",
       "kind": "github_stars",
@@ -30,6 +21,15 @@
       "rate": 33.88451499354002
     },
     {
+      "id": "github:tracer-cloud/opensre",
+      "kind": "github_stars",
+      "delta": 2305,
+      "from": 15431,
+      "to": 17736,
+      "days": 8,
+      "rate": 18.52556339046609
+    },
+    {
       "id": "github:weworker/weworker",
       "kind": "github_stars",
       "delta": 321,
@@ -37,6 +37,24 @@
       "to": 587,
       "days": 7,
       "rate": 18.057660809862686
+    },
+    {
+      "id": "huggingface:dlouapre/looped-transformers",
+      "kind": "hf_likes",
+      "delta": 128,
+      "from": 16,
+      "to": 144,
+      "days": 8,
+      "rate": 15.755710845354589
+    },
+    {
+      "id": "github:sous-labs/songe",
+      "kind": "github_stars",
+      "delta": 418,
+      "from": 832,
+      "to": 1250,
+      "days": 8,
+      "rate": 14.074792120760804
     },
     {
       "id": "github:whitetowerai/ohmygame",
@@ -57,22 +75,13 @@
       "rate": 11.59749304886406
     },
     {
-      "id": "huggingface:waitinghere/minimax-h3-ref2va-revamped",
+      "id": "huggingface:huggingfaceswarms/scaling-swarms",
       "kind": "hf_likes",
-      "delta": 86,
-      "from": 16,
-      "to": 102,
-      "days": 7,
-      "rate": 10.585868224222615
-    },
-    {
-      "id": "huggingface:minimaxai/minimax-h3-image",
-      "kind": "hf_likes",
-      "delta": 149,
-      "from": 260,
-      "to": 409,
-      "days": 7,
-      "rate": 8.462631330281265
+      "delta": 61,
+      "from": 9,
+      "to": 70,
+      "days": 8,
+      "rate": 7.941523569830256
     },
     {
       "id": "github:josssphzhou/poki",
@@ -84,13 +93,13 @@
       "rate": 7.799212597010353
     },
     {
-      "id": "github:agent-of-empires/agent-of-empires",
+      "id": "github:wangzan101/mika",
       "kind": "github_stars",
-      "delta": 480,
-      "from": 4654,
-      "to": 5134,
-      "days": 11,
-      "rate": 6.998542122237652
+      "delta": 700,
+      "from": 9976,
+      "to": 10676,
+      "days": 8,
+      "rate": 6.990917706639764
     },
     {
       "id": "huggingface:huggingfaceswarms/pybot",
@@ -102,13 +111,13 @@
       "rate": 6.396901905008462
     },
     {
-      "id": "huggingface:observantdistressed/minimax-h3-turbo",
+      "id": "huggingface:johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
       "kind": "hf_likes",
-      "delta": 78,
-      "from": 107,
-      "to": 185,
-      "days": 7,
-      "rate": 6.2250776988474525
+      "delta": 56,
+      "from": 58,
+      "to": 114,
+      "days": 8,
+      "rate": 5.388602512436507
     },
     {
       "id": "huggingface:briaai/bria-rmbg-3.0",
@@ -129,22 +138,31 @@
       "rate": 4.632528193148689
     },
     {
-      "id": "github:rlaope/oh-my-hermes",
-      "kind": "github_stars",
-      "delta": 291,
-      "from": 5901,
-      "to": 6192,
-      "days": 7,
-      "rate": 3.772228690383958
+      "id": "huggingface:ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "kind": "hf_likes",
+      "delta": 27,
+      "from": 11,
+      "to": 38,
+      "days": 8,
+      "rate": 3.4569957581881914
     },
     {
-      "id": "github:harnessrouter/harnessrouter",
+      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
       "kind": "github_stars",
-      "delta": 228,
-      "from": 4373,
-      "to": 4601,
-      "days": 12,
-      "rate": 3.428280727962252
+      "delta": 469,
+      "from": 19882,
+      "to": 20351,
+      "days": 8,
+      "rate": 3.3219829832797276
+    },
+    {
+      "id": "github:vincentwei1021/anything2explainer",
+      "kind": "github_stars",
+      "delta": 201,
+      "from": 3635,
+      "to": 3836,
+      "days": 8,
+      "rate": 3.3111382278057135
     },
     {
       "id": "huggingface:cfahlgren1/slack-moji",
@@ -156,22 +174,31 @@
       "rate": 3.142709559698983
     },
     {
-      "id": "github:purpledoubled/locally-uncensored",
-      "kind": "github_stars",
-      "delta": 202,
-      "from": 4581,
-      "to": 4783,
-      "days": 7,
-      "rate": 2.968342286099343
+      "id": "huggingface:cfahlgren1/imagine",
+      "kind": "hf_likes",
+      "delta": 25,
+      "from": 17,
+      "to": 42,
+      "days": 8,
+      "rate": 3.0542361089076304
     },
     {
-      "id": "github:rtk-ai/rtk",
+      "id": "huggingface:kandinskylab/kandinsky-6.0-vsr-demo",
+      "kind": "hf_likes",
+      "delta": 22,
+      "from": 7,
+      "to": 29,
+      "days": 8,
+      "rate": 2.9139711855430965
+    },
+    {
+      "id": "github:strelov1/freehire",
       "kind": "github_stars",
-      "delta": 708,
-      "from": 87475,
-      "to": 88183,
-      "days": 7,
-      "rate": 2.393134997379219
+      "delta": 150,
+      "from": 3709,
+      "to": 3859,
+      "days": 8,
+      "rate": 2.446555635430061
     },
     {
       "id": "huggingface:prithivmlmods/flux-3-image-klein-loras-fast",
@@ -190,33 +217,6 @@
       "to": 41,
       "days": 8,
       "rate": 1.9762098586449277
-    },
-    {
-      "id": "github:yolow92/pagesift",
-      "kind": "github_stars",
-      "delta": 35,
-      "from": 280,
-      "to": 315,
-      "days": 12,
-      "rate": 1.926686588971131
-    },
-    {
-      "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",
-      "kind": "hf_likes",
-      "delta": 16,
-      "from": 23,
-      "to": 39,
-      "days": 7,
-      "rate": 1.872658355138089
-    },
-    {
-      "id": "github:1jehuang/jcode",
-      "kind": "github_stars",
-      "delta": 269,
-      "from": 21883,
-      "to": 22152,
-      "days": 11,
-      "rate": 1.8163655684290099
     }
   ]
 }

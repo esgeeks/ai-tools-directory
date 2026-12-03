@@ -2,166 +2,6 @@
   "events": [
     {
       "date": "2026-11-01",
-      "id": "curated:capcut.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:elevenlabs.io",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:otter.ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:fireflies.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:deepl.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:surferseo.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:khanmigo.ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:github.com/features/copilot",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:windsurf.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:v0.app",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:zapier.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:make.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:lmstudio.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:ollama.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "curated:llamafile.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:linshenkx/prompt-optimizer",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:moonshotai/kimi-k2",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:zai-org/glm-5",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jetbrains/thinkrail",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:vas3k/taxhacker",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:elie222/rakazo",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:arthur-ficial/apfel",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:anil-matcha/open-duet",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:thinkinaixyz/deepchat",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:github/copilotforxcode",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:netease-youdao/lobsterai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:fengshao1227/ccg-workflow",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:blaizzy/mlx-vlm",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:tabularisdb/tabularis",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:qingyuna/answer-me-with-html",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:1186258278/openclawchinesetranslation",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:microsoft/tokeneconomizer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
       "id": "github:whiteguo233/openbiliclaw",
       "type": "review"
     },
@@ -12457,6 +12297,212 @@
       "fields": [
         "name",
         "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:librechat-ai/librechat",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:danielmiessler/fabric",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:simplexai-labs/linger",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:lllyasviel/ic-light",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:zj-unicom-ai/uniemployee",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:conradlocke/krea2-identity-edit",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:phil-haderer/pxc",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:wzc520pyfm/open-intelligent-ui",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:thomwolf/hub-galaxy",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:fyodtidtxixgoc/h3fast",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:pramallc/ben3",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "huggingface:notmax123/bluev2",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:cyanqx/actilo",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "web:mindpal.space",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "web:riffo.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:liuharold98/chatgpt-desktop",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:razzant/claudexor",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:significant-gravitas/autogpt",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:significant-gravitas/autogpt",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:sous-labs/songe",
+      "type": "updated",
+      "fields": [
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:strelov1/freehire",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:synthetic-sciences/openscience",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:tabularisdb/tabularis",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:the-vibe-company/quivr",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:the-vibe-company/quivr",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:tracer-cloud/opensre",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:twigpine/openclaude",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:unslothai/unsloth",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:wangzan101/mika",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:wici-ai/inferssd",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:win4r/aisuperdomain",
+      "type": "updated",
+      "fields": [
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "github:yusufkaraaslan/skill_seekers",
+      "type": "updated",
+      "fields": [
+        "urls.download"
       ]
     }
   ]
