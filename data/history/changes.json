@@ -2,211 +2,6 @@
   "events": [
     {
       "date": "2026-11-01",
-      "id": "github:whiteguo233/openbiliclaw",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:zenstory-ai/drama-skills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:licoy/wordpress-theme-puock",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:qingchencloud/clawpanel",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:cclank/lanshu-create-ai-presenter-video",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:oil-oil/oil-motion",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:learnprompt/learnprompt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:microsoft/foundry-local",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:alisa0808/vox-director",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:player-yn/browserkitten",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "huggingface:qwen/qwen3-tts",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ebony-vinyl/eac-desktop",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:xuanyustudio/localminidrama",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ethanyoq/ai-novel-writer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:deeplethe/solid-glass",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:glanderness/beeftv",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:shiwenwen/hope-agent",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jau123/meigen-ai-design-mcp",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:jundizhou/easy-stock",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:869413421/ai-moive-studio",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:pireel/pireel",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nomadamas/cozyclay",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:ai-prompt-genius/ai-prompt-genius",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:shijue-aid/aid-studio",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:nodatafound/hackgpt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:eternityspring/reelbench-skills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:rockbenben/subtitle-translator",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:poco-ai/agentero",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:anil-matcha/open-genjutsu",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "github:anupray95/ai-agent-on-a-nokia",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:hai.stanford.edu/news/how-large-language-models-will-transform-science-society-and-ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:sequoiacap.com/article/generative-ai-a-creative-new-world",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:nytimes.com/2022/10/21/technology/generative-ai.html",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:wired.com/story/ais-new-creative-streak-sparks-a-silicon-valley-gold-rush",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:wsj.com/articles/chatgpt-heralds-an-intellectual-revolution-enlightenment-artificial-intelligence-homo-technicus-technology-cognition-morality-philosophy-774331c6",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:openai.com/blog/openai-api",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:openai.com/blog/dall-e-2",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:stability.ai/news-updates/stable-diffusion-public-release",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:openai.com/blog/chatgpt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "web:blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-01",
       "id": "web:ai.meta.com/blog/large-language-model-llama-meta-ai",
       "type": "review"
     },
@@ -12504,6 +12299,310 @@
       "fields": [
         "urls.download"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "huggingface:webml-community/deepseek-r1-webgpu",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "huggingface:apathy-exe/qwen3.8-27b",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "huggingface:apathy-exe/qwen3.8-flash-next",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:alexliwenhao/ai-shell-desktop",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "huggingface:paddlepaddle/paddleocr-vl-1.8_online_demo",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:roe69/prompter",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "web:rabbitholes.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "web:firmos.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "web:whisper-api.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "curated:replit.com",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:ashleykleynhans/stable-diffusion-docker",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:ba4rnj/3pi-desk-for-claude-code",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:barni007-pro/ollama_desktop_client",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:barni007-pro/ollama_desktop_client",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:comfy-org/comfyui",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:digitalsamba/claude-code-video-toolkit",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:digitalsamba/claude-code-video-toolkit",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:harnessmd/munder-difflin",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:ivanmurzak/unity-mcp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:janhq/jan",
+      "type": "updated",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:javis603/token-monitor",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:jetbrains/thinkrail",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:jhlee0409/claude-code-history-viewer",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:kizuna-ai-lab/sokuji",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:kobshobe/qy_translate",
+      "type": "updated",
+      "fields": [
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:kortix-ai/suna",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:langfuse/langfuse",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:learningcircuit/local-deep-research",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:leemysw/yovoice",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:lexmount/moli",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:lidge-jun/opencodex",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:linshenkx/prompt-optimizer",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:makecindy/cindy",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:mallikcheripally/session-steward",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:mangiucugna/json_repair",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:mdiri-ai/soduwork",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:memtensor/memmy-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:mengxi-ream/read-frog",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:mervinpraison/praisonai",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "github:modelflare-ai/anymodelbot",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": "huggingface:owensong/inflect-v3",
+      "type": "unpublished"
     }
   ]
 }

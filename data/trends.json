@@ -1,24 +1,15 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
-      "id": "github:tencent/loopforge",
+      "id": "github:mdiri-ai/soduwork",
       "kind": "github_stars",
-      "delta": 2545,
-      "from": 3758,
-      "to": 6303,
-      "days": 12,
-      "rate": 41.24196191100646
-    },
-    {
-      "id": "github:innei/ryugi",
-      "kind": "github_stars",
-      "delta": 718,
-      "from": 399,
-      "to": 1117,
-      "days": 19,
-      "rate": 33.88451499354002
+      "delta": 1757,
+      "from": 8185,
+      "to": 9942,
+      "days": 8,
+      "rate": 19.3615427637017
     },
     {
       "id": "github:tracer-cloud/opensre",
@@ -28,15 +19,6 @@
       "to": 17736,
       "days": 8,
       "rate": 18.52556339046609
-    },
-    {
-      "id": "github:weworker/weworker",
-      "kind": "github_stars",
-      "delta": 321,
-      "from": 266,
-      "to": 587,
-      "days": 7,
-      "rate": 18.057660809862686
     },
     {
       "id": "huggingface:dlouapre/looped-transformers",
@@ -55,24 +37,6 @@
       "to": 1250,
       "days": 8,
       "rate": 14.074792120760804
-    },
-    {
-      "id": "github:whitetowerai/ohmygame",
-      "kind": "github_stars",
-      "delta": 685,
-      "from": 3261,
-      "to": 3946,
-      "days": 7,
-      "rate": 11.904495114296374
-    },
-    {
-      "id": "github:w01fb0ss/pibot",
-      "kind": "github_stars",
-      "delta": 270,
-      "from": 492,
-      "to": 762,
-      "days": 7,
-      "rate": 11.59749304886406
     },
     {
       "id": "huggingface:huggingfaceswarms/scaling-swarms",
@@ -102,15 +66,6 @@
       "rate": 6.990917706639764
     },
     {
-      "id": "huggingface:huggingfaceswarms/pybot",
-      "kind": "hf_likes",
-      "delta": 68,
-      "from": 63,
-      "to": 131,
-      "days": 7,
-      "rate": 6.396901905008462
-    },
-    {
       "id": "huggingface:johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
       "kind": "hf_likes",
       "delta": 56,
@@ -120,22 +75,31 @@
       "rate": 5.388602512436507
     },
     {
-      "id": "huggingface:briaai/bria-rmbg-3.0",
-      "kind": "hf_likes",
-      "delta": 44,
-      "from": 23,
-      "to": 67,
-      "days": 7,
-      "rate": 5.149810476629745
+      "id": "github:harnessmd/munder-difflin",
+      "kind": "github_stars",
+      "delta": 524,
+      "from": 9899,
+      "to": 10423,
+      "days": 8,
+      "rate": 5.25341332783981
     },
     {
-      "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
-      "kind": "hf_likes",
-      "delta": 52,
-      "from": 76,
-      "to": 128,
-      "days": 7,
-      "rate": 4.632528193148689
+      "id": "github:mervinpraison/praisonai",
+      "kind": "github_stars",
+      "delta": 471,
+      "from": 9385,
+      "to": 9856,
+      "days": 8,
+      "rate": 4.848975110107493
+    },
+    {
+      "id": "github:modelflare-ai/anymodelbot",
+      "kind": "github_stars",
+      "delta": 331,
+      "from": 5002,
+      "to": 5333,
+      "days": 8,
+      "rate": 4.656893680234743
     },
     {
       "id": "huggingface:ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
@@ -183,6 +147,24 @@
       "rate": 3.0542361089076304
     },
     {
+      "id": "github:comfy-org/comfyui",
+      "kind": "github_stars",
+      "delta": 1174,
+      "from": 148733,
+      "to": 149907,
+      "days": 8,
+      "rate": 3.0436270921066697
+    },
+    {
+      "id": "github:javis603/token-monitor",
+      "kind": "github_stars",
+      "delta": 186,
+      "from": 3919,
+      "to": 4105,
+      "days": 8,
+      "rate": 2.9523809523809526
+    },
+    {
       "id": "huggingface:kandinskylab/kandinsky-6.0-vsr-demo",
       "kind": "hf_likes",
       "delta": 22,
@@ -192,6 +174,42 @@
       "rate": 2.9139711855430965
     },
     {
+      "id": "github:makecindy/cindy",
+      "kind": "github_stars",
+      "delta": 299,
+      "from": 10691,
+      "to": 10990,
+      "days": 8,
+      "rate": 2.885020012251575
+    },
+    {
+      "id": "github:linshenkx/prompt-optimizer",
+      "kind": "github_stars",
+      "delta": 549,
+      "from": 42596,
+      "to": 43145,
+      "days": 8,
+      "rate": 2.658478749642157
+    },
+    {
+      "id": "github:microsoft/tokeneconomizer",
+      "kind": "github_stars",
+      "delta": 223,
+      "from": 8140,
+      "to": 8363,
+      "days": 8,
+      "rate": 2.4641260056898413
+    },
+    {
+      "id": "github:makazhanalpamys/soup",
+      "kind": "github_stars",
+      "delta": 255,
+      "from": 10793,
+      "to": 11048,
+      "days": 8,
+      "rate": 2.4488684247703323
+    },
+    {
       "id": "github:strelov1/freehire",
       "kind": "github_stars",
       "delta": 150,
@@ -199,24 +217,6 @@
       "to": 3859,
       "days": 8,
       "rate": 2.446555635430061
-    },
-    {
-      "id": "huggingface:prithivmlmods/flux-3-image-klein-loras-fast",
-      "kind": "hf_likes",
-      "delta": 20,
-      "from": 34,
-      "to": 54,
-      "days": 8,
-      "rate": 2.182178902359924
-    },
-    {
-      "id": "huggingface:victor/longcat-video-avatar-1.6",
-      "kind": "hf_likes",
-      "delta": 17,
-      "from": 24,
-      "to": 41,
-      "days": 8,
-      "rate": 1.9762098586449277
     }
   ]
 }
