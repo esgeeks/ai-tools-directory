@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -66,6 +66,33 @@
       "rate": 6.990917706639764
     },
     {
+      "id": "github:nerverdevs/nervecenter",
+      "kind": "github_stars",
+      "delta": 177,
+      "from": 679,
+      "to": 856,
+      "days": 9,
+      "rate": 6.555555555555555
+    },
+    {
+      "id": "github:anil-matcha/open-generative-ai",
+      "kind": "github_stars",
+      "delta": 1209,
+      "from": 36548,
+      "to": 37757,
+      "days": 8,
+      "rate": 6.319716907705647
+    },
+    {
+      "id": "huggingface:waitinghere/krea2t-revamped",
+      "kind": "hf_likes",
+      "delta": 88,
+      "from": 186,
+      "to": 274,
+      "days": 9,
+      "rate": 5.728312083156251
+    },
+    {
       "id": "huggingface:johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
       "kind": "hf_likes",
       "delta": 56,
@@ -100,6 +127,24 @@
       "to": 5333,
       "days": 8,
       "rate": 4.656893680234743
+    },
+    {
+      "id": "github:n1neman/sapper-v2",
+      "kind": "github_stars",
+      "delta": 235,
+      "from": 2662,
+      "to": 2897,
+      "days": 9,
+      "rate": 4.51256031427509
+    },
+    {
+      "id": "github:awslabs/cli-agent-orchestrator",
+      "kind": "github_stars",
+      "delta": 166,
+      "from": 1716,
+      "to": 1882,
+      "days": 8,
+      "rate": 3.9501422770654755
     },
     {
       "id": "huggingface:ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
@@ -172,51 +217,6 @@
       "to": 29,
       "days": 8,
       "rate": 2.9139711855430965
-    },
-    {
-      "id": "github:makecindy/cindy",
-      "kind": "github_stars",
-      "delta": 299,
-      "from": 10691,
-      "to": 10990,
-      "days": 8,
-      "rate": 2.885020012251575
-    },
-    {
-      "id": "github:linshenkx/prompt-optimizer",
-      "kind": "github_stars",
-      "delta": 549,
-      "from": 42596,
-      "to": 43145,
-      "days": 8,
-      "rate": 2.658478749642157
-    },
-    {
-      "id": "github:microsoft/tokeneconomizer",
-      "kind": "github_stars",
-      "delta": 223,
-      "from": 8140,
-      "to": 8363,
-      "days": 8,
-      "rate": 2.4641260056898413
-    },
-    {
-      "id": "github:makazhanalpamys/soup",
-      "kind": "github_stars",
-      "delta": 255,
-      "from": 10793,
-      "to": 11048,
-      "days": 8,
-      "rate": 2.4488684247703323
-    },
-    {
-      "id": "github:strelov1/freehire",
-      "kind": "github_stars",
-      "delta": 150,
-      "from": 3709,
-      "to": 3859,
-      "days": 8,
-      "rate": 2.446555635430061
     }
   ]
 }
