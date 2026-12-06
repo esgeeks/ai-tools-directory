@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -39,6 +39,33 @@
       "rate": 14.074792120760804
     },
     {
+      "id": "huggingface:wank3r/h3eros",
+      "kind": "hf_likes",
+      "delta": 139,
+      "from": 52,
+      "to": 191,
+      "days": 9,
+      "rate": 13.763050847375773
+    },
+    {
+      "id": "github:elie222/rakazo",
+      "kind": "github_stars",
+      "delta": 1191,
+      "from": 9980,
+      "to": 11171,
+      "days": 9,
+      "rate": 11.892175096022452
+    },
+    {
+      "id": "github:openfilm/openfilm",
+      "kind": "github_stars",
+      "delta": 825,
+      "from": 9603,
+      "to": 10428,
+      "days": 9,
+      "rate": 8.396973748575066
+    },
+    {
       "id": "huggingface:huggingfaceswarms/scaling-swarms",
       "kind": "hf_likes",
       "delta": 61,
@@ -48,13 +75,13 @@
       "rate": 7.941523569830256
     },
     {
-      "id": "github:josssphzhou/poki",
-      "kind": "github_stars",
-      "delta": 358,
-      "from": 2057,
-      "to": 2415,
-      "days": 7,
-      "rate": 7.799212597010353
+      "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
+      "kind": "hf_likes",
+      "delta": 54,
+      "from": 8,
+      "to": 62,
+      "days": 9,
+      "rate": 7.090547374425018
     },
     {
       "id": "github:wangzan101/mika",
@@ -111,6 +138,15 @@
       "rate": 5.25341332783981
     },
     {
+      "id": "github:sandbox-quantum/switch",
+      "kind": "github_stars",
+      "delta": 355,
+      "from": 4846,
+      "to": 5201,
+      "days": 9,
+      "rate": 5.073499810465886
+    },
+    {
       "id": "github:mervinpraison/praisonai",
       "kind": "github_stars",
       "delta": 471,
@@ -129,6 +165,15 @@
       "rate": 4.656893680234743
     },
     {
+      "id": "github:farion1231/cc-switch",
+      "kind": "github_stars",
+      "delta": 1816,
+      "from": 157646,
+      "to": 159462,
+      "days": 9,
+      "rate": 4.573045320844033
+    },
+    {
       "id": "github:n1neman/sapper-v2",
       "kind": "github_stars",
       "delta": 235,
@@ -136,6 +181,15 @@
       "to": 2897,
       "days": 9,
       "rate": 4.51256031427509
+    },
+    {
+      "id": "huggingface:ekam/libra-tts",
+      "kind": "hf_likes",
+      "delta": 34,
+      "from": 9,
+      "to": 43,
+      "days": 9,
+      "rate": 4.426422973348012
     },
     {
       "id": "github:awslabs/cli-agent-orchestrator",
@@ -147,6 +201,15 @@
       "rate": 3.9501422770654755
     },
     {
+      "id": "github:deeplethe/utopia",
+      "kind": "github_stars",
+      "delta": 335,
+      "from": 8693,
+      "to": 9028,
+      "days": 9,
+      "rate": 3.5827340219687005
+    },
+    {
       "id": "huggingface:ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
       "kind": "hf_likes",
       "delta": 27,
@@ -154,69 +217,6 @@
       "to": 38,
       "days": 8,
       "rate": 3.4569957581881914
-    },
-    {
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
-      "kind": "github_stars",
-      "delta": 469,
-      "from": 19882,
-      "to": 20351,
-      "days": 8,
-      "rate": 3.3219829832797276
-    },
-    {
-      "id": "github:vincentwei1021/anything2explainer",
-      "kind": "github_stars",
-      "delta": 201,
-      "from": 3635,
-      "to": 3836,
-      "days": 8,
-      "rate": 3.3111382278057135
-    },
-    {
-      "id": "huggingface:cfahlgren1/slack-moji",
-      "kind": "hf_likes",
-      "delta": 39,
-      "from": 104,
-      "to": 143,
-      "days": 8,
-      "rate": 3.142709559698983
-    },
-    {
-      "id": "huggingface:cfahlgren1/imagine",
-      "kind": "hf_likes",
-      "delta": 25,
-      "from": 17,
-      "to": 42,
-      "days": 8,
-      "rate": 3.0542361089076304
-    },
-    {
-      "id": "github:comfy-org/comfyui",
-      "kind": "github_stars",
-      "delta": 1174,
-      "from": 148733,
-      "to": 149907,
-      "days": 8,
-      "rate": 3.0436270921066697
-    },
-    {
-      "id": "github:javis603/token-monitor",
-      "kind": "github_stars",
-      "delta": 186,
-      "from": 3919,
-      "to": 4105,
-      "days": 8,
-      "rate": 2.9523809523809526
-    },
-    {
-      "id": "huggingface:kandinskylab/kandinsky-6.0-vsr-demo",
-      "kind": "hf_likes",
-      "delta": 22,
-      "from": 7,
-      "to": 29,
-      "days": 8,
-      "rate": 2.9139711855430965
     }
   ]
 }

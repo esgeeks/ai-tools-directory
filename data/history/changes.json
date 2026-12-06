@@ -2,261 +2,6 @@
   "events": [
     {
       "date": "2026-11-02",
-      "id": "github:raullenchai/rapid-mlx",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:matt1398/claude-devtools",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:aientech/dossier",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nickjvandyke/opencode.nvim",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pipeshub-ai/pipeshub-ai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:harnessrouter/harnessrouter",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "huggingface:zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:cosmicstack-labs/mercury-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:twinnydotdev/twinny",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:javis603/token-monitor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:strelov1/freehire",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:atomicbot-ai/atomic-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:eracle/openoutreach",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:lynote-ai/humanize-text",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nicedreamzapp/claude-code-local",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:agent-of-empires/agent-of-empires",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:giancarloerra/socraticode",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:off-grid-ai/ogam",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:av/harbor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:ling71671/open-claudecode",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:gitruck/cli",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:outcrawlai/scout",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:huaxialucaicaizi/ai-startup-skills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:heqiangdiao-wq/ai-cross-border-ecommerce-agent-toolkit",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:zhinkgit/embeddedskills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:playa-cyrene/cyrene-agent",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:jackwener/dsh-android",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:myyangyunfan/dsh_desktop",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:kadevin/ilab-conjure",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:aimeoa/hanshuang-codex",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:sleepy-zone/ai-ref-library-cn",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "huggingface:jcishere/wan2-2-i2v-v3",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "huggingface:tanyakhan/pornflux-i2v-6e9et",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "huggingface:webml-community/neuron-studio",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "huggingface:smolagents/convfill-speech-demo",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:character.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:pi.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:chatbotui.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:exa.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:phind.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:komo.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:jasper.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:compose.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:writesonic.com/chat",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:anyword.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:lex.page",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:copysmith.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:chromewebstore.google.com/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "web:chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-02",
       "id": "web:getmerlin.in",
       "type": "review"
     },
@@ -12712,6 +12457,317 @@
       "date": "2026-12-05",
       "id": "huggingface:prunaai/p-image-oss",
       "type": "unpublished"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:x-man-git/async",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:oathbreaker-ai/oathburn",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:enwove/flyx",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:ccarter01011/traxagent-claude-plugin",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:hkuds/game-anything",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:forcecarpenterhearth/freellmapi-hub",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:zellige-ai/basinkv",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:privateinverter/comfyui",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:scarletdonorhovel/kiri-agent-extended",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:yijiejiang/kaogong-school",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:w1ccc/sap-data-mcp",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:superj0107/dsh-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:lofisu/offerhunter",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:eladlaor/hallucinations-math-lab",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:onyxoacolander/ai-image-upscaler",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:duzhenxun/pop-agent",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:titisseptian-ss/omniroute-explorer",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:thebodytheory01-commits/final-round-ai-desktop",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:taocrypt/micmask",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:nandhakishorm/sthiti",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:mbzuai-oryx/loopedwsp",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:nagisanzenin/nonhuman",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:datadrivenconstruction/openconstructiondesign",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:mnichal/uncensored-image-to-video-alchemist",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:marswangyang/personal-ai-memory",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:sarvesh213/video-face-swap",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:qdpie/seemees-qwen-image-editor",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:ibyteohdear/ltx-2.5-multi-pipe",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "web:minusx.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "web:excelmatic.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "curated:ideogram.ai",
+      "type": "updated",
+      "fields": [
+        "pricing"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "curated:lumalabs.ai/dream-machine",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:alzwded/openaudiobookify",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:banan1cee/whale_gril",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:code-forge-temple/scribe-pal",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:cyanqx/windows11-mcp",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:demondamon/agenticx",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:dragonked2/alphacode",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:eaststarai/sanad-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:ekkolearnai/ekko-studio",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:elie222/rakazo",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:farion1231/cc-switch",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:onyx-dot-app/onyx",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:open-multi-agent/open-multi-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:openagents-org/openagents",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:openfilm/openfilm",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:openhands/openhands",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:osmantic/ods",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "github:palmier-io/palmier-pro",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:amisima/wan_2.2_i2v_studio",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
     }
   ]
 }
