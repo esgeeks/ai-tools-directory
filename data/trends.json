@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -10,33 +10,6 @@
       "to": 9942,
       "days": 8,
       "rate": 19.3615427637017
-    },
-    {
-      "id": "github:tracer-cloud/opensre",
-      "kind": "github_stars",
-      "delta": 2305,
-      "from": 15431,
-      "to": 17736,
-      "days": 8,
-      "rate": 18.52556339046609
-    },
-    {
-      "id": "huggingface:dlouapre/looped-transformers",
-      "kind": "hf_likes",
-      "delta": 128,
-      "from": 16,
-      "to": 144,
-      "days": 8,
-      "rate": 15.755710845354589
-    },
-    {
-      "id": "github:sous-labs/songe",
-      "kind": "github_stars",
-      "delta": 418,
-      "from": 832,
-      "to": 1250,
-      "days": 8,
-      "rate": 14.074792120760804
     },
     {
       "id": "huggingface:wank3r/h3eros",
@@ -57,6 +30,24 @@
       "rate": 11.892175096022452
     },
     {
+      "id": "huggingface:x-highvoltage-x/qwen-image-2.1-uncensored-aio-loras",
+      "kind": "hf_likes",
+      "delta": 89,
+      "from": 54,
+      "to": 143,
+      "days": 9,
+      "rate": 8.72716801364919
+    },
+    {
+      "id": "github:frigadehq/yogurt",
+      "kind": "github_stars",
+      "delta": 529,
+      "from": 3813,
+      "to": 4342,
+      "days": 9,
+      "rate": 8.511249427279022
+    },
+    {
       "id": "github:openfilm/openfilm",
       "kind": "github_stars",
       "delta": 825,
@@ -66,15 +57,6 @@
       "rate": 8.396973748575066
     },
     {
-      "id": "huggingface:huggingfaceswarms/scaling-swarms",
-      "kind": "hf_likes",
-      "delta": 61,
-      "from": 9,
-      "to": 70,
-      "days": 8,
-      "rate": 7.941523569830256
-    },
-    {
       "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
       "kind": "hf_likes",
       "delta": 54,
@@ -82,15 +64,6 @@
       "to": 62,
       "days": 9,
       "rate": 7.090547374425018
-    },
-    {
-      "id": "github:wangzan101/mika",
-      "kind": "github_stars",
-      "delta": 700,
-      "from": 9976,
-      "to": 10676,
-      "days": 8,
-      "rate": 6.990917706639764
     },
     {
       "id": "github:nerverdevs/nervecenter",
@@ -118,15 +91,6 @@
       "to": 274,
       "days": 9,
       "rate": 5.728312083156251
-    },
-    {
-      "id": "huggingface:johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
-      "kind": "hf_likes",
-      "delta": 56,
-      "from": 58,
-      "to": 114,
-      "days": 8,
-      "rate": 5.388602512436507
     },
     {
       "id": "github:harnessmd/munder-difflin",
@@ -201,6 +165,24 @@
       "rate": 3.9501422770654755
     },
     {
+      "id": "huggingface:lakonik/pi-h3",
+      "kind": "hf_likes",
+      "delta": 64,
+      "from": 213,
+      "to": 277,
+      "days": 9,
+      "rate": 3.946409062260527
+    },
+    {
+      "id": "github:kenkaiii/roamies",
+      "kind": "github_stars",
+      "delta": 85,
+      "from": 487,
+      "to": 572,
+      "days": 9,
+      "rate": 3.6680207420178763
+    },
+    {
       "id": "github:deeplethe/utopia",
       "kind": "github_stars",
       "delta": 335,
@@ -210,13 +192,31 @@
       "rate": 3.5827340219687005
     },
     {
-      "id": "huggingface:ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
-      "kind": "hf_likes",
-      "delta": 27,
-      "from": 11,
-      "to": 38,
+      "id": "github:comfy-org/comfyui",
+      "kind": "github_stars",
+      "delta": 1174,
+      "from": 148733,
+      "to": 149907,
       "days": 8,
-      "rate": 3.4569957581881914
+      "rate": 3.0436270921066697
+    },
+    {
+      "id": "github:javis603/token-monitor",
+      "kind": "github_stars",
+      "delta": 186,
+      "from": 3919,
+      "to": 4105,
+      "days": 8,
+      "rate": 2.9523809523809526
+    },
+    {
+      "id": "github:makecindy/cindy",
+      "kind": "github_stars",
+      "delta": 299,
+      "from": 10691,
+      "to": 10990,
+      "days": 8,
+      "rate": 2.885020012251575
     }
   ]
 }
