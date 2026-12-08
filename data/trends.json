@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
-    {
-      "id": "github:mdiri-ai/soduwork",
-      "kind": "github_stars",
-      "delta": 1757,
-      "from": 8185,
-      "to": 9942,
-      "days": 8,
-      "rate": 19.3615427637017
-    },
     {
       "id": "huggingface:wank3r/h3eros",
       "kind": "hf_likes",
@@ -30,6 +21,15 @@
       "rate": 11.892175096022452
     },
     {
+      "id": "github:shinyobjectz/raea",
+      "kind": "github_stars",
+      "delta": 655,
+      "from": 5470,
+      "to": 6125,
+      "days": 9,
+      "rate": 8.81600364620246
+    },
+    {
       "id": "huggingface:x-highvoltage-x/qwen-image-2.1-uncensored-aio-loras",
       "kind": "hf_likes",
       "delta": 89,
@@ -46,6 +46,15 @@
       "to": 4342,
       "days": 9,
       "rate": 8.511249427279022
+    },
+    {
+      "id": "github:purpledoubled/locally-uncensored",
+      "kind": "github_stars",
+      "delta": 585,
+      "from": 4783,
+      "to": 5368,
+      "days": 9,
+      "rate": 8.41487111404101
     },
     {
       "id": "github:openfilm/openfilm",
@@ -93,15 +102,6 @@
       "rate": 5.728312083156251
     },
     {
-      "id": "github:harnessmd/munder-difflin",
-      "kind": "github_stars",
-      "delta": 524,
-      "from": 9899,
-      "to": 10423,
-      "days": 8,
-      "rate": 5.25341332783981
-    },
-    {
       "id": "github:sandbox-quantum/switch",
       "kind": "github_stars",
       "delta": 355,
@@ -109,24 +109,6 @@
       "to": 5201,
       "days": 9,
       "rate": 5.073499810465886
-    },
-    {
-      "id": "github:mervinpraison/praisonai",
-      "kind": "github_stars",
-      "delta": 471,
-      "from": 9385,
-      "to": 9856,
-      "days": 8,
-      "rate": 4.848975110107493
-    },
-    {
-      "id": "github:modelflare-ai/anymodelbot",
-      "kind": "github_stars",
-      "delta": 331,
-      "from": 5002,
-      "to": 5333,
-      "days": 8,
-      "rate": 4.656893680234743
     },
     {
       "id": "github:farion1231/cc-switch",
@@ -156,6 +138,15 @@
       "rate": 4.426422973348012
     },
     {
+      "id": "github:rlaope/oh-my-hermes",
+      "kind": "github_stars",
+      "delta": 332,
+      "from": 6192,
+      "to": 6524,
+      "days": 9,
+      "rate": 4.2021949986635185
+    },
+    {
       "id": "github:awslabs/cli-agent-orchestrator",
       "kind": "github_stars",
       "delta": 166,
@@ -172,6 +163,15 @@
       "to": 277,
       "days": 9,
       "rate": 3.946409062260527
+    },
+    {
+      "id": "github:agent-of-empires/agent-of-empires",
+      "kind": "github_stars",
+      "delta": 273,
+      "from": 5134,
+      "to": 5407,
+      "days": 9,
+      "rate": 3.7916666666666665
     },
     {
       "id": "github:kenkaiii/roamies",
@@ -192,31 +192,31 @@
       "rate": 3.5827340219687005
     },
     {
-      "id": "github:comfy-org/comfyui",
+      "id": "github:rtk-ai/rtk",
       "kind": "github_stars",
-      "delta": 1174,
-      "from": 148733,
-      "to": 149907,
-      "days": 8,
-      "rate": 3.0436270921066697
+      "delta": 984,
+      "from": 88183,
+      "to": 89167,
+      "days": 9,
+      "rate": 3.312680684911591
     },
     {
-      "id": "github:javis603/token-monitor",
+      "id": "github:nano-muse/nanomuse",
       "kind": "github_stars",
-      "delta": 186,
-      "from": 3919,
-      "to": 4105,
-      "days": 8,
-      "rate": 2.9523809523809526
+      "delta": 177,
+      "from": 3725,
+      "to": 3902,
+      "days": 9,
+      "rate": 2.8808111440499045
     },
     {
-      "id": "github:makecindy/cindy",
+      "id": "github:agentes-chat/agentes-chat",
       "kind": "github_stars",
-      "delta": 299,
-      "from": 10691,
-      "to": 10990,
+      "delta": 128,
+      "from": 2081,
+      "to": 2209,
       "days": 8,
-      "rate": 2.885020012251575
+      "rate": 2.7727980809211172
     }
   ]
 }

@@ -2,364 +2,6 @@
   "events": [
     {
       "date": "2026-11-02",
-      "id": "github:langfuse/langfuse",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:lexmount/moli",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:lexmount/moli",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:lidge-jun/opencodex",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:lightningpixel/modly",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:linshenkx/prompt-optimizer",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:makazhanalpamys/soup",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:makecindy/cindy",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mangiucugna/json_repair",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mangiucugna/json_repair",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mengxi-ream/read-frog",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mengxi-ream/read-frog",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mintplex-labs/anything-llm",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mintplex-labs/anything-llm",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mozilla-ai/llamafile",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mozilla-ai/llamafile",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mufeedvh/code2prompt",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:mufeedvh/code2prompt",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nanobrowser/nanobrowser",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nanobrowser/nanobrowser",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nanocoai/nanoclaw",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nanocoai/nanoclaw",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:nocobase/nocobase",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:onyx-dot-app/onyx",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:onyx-dot-app/onyx",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:open-multi-agent/open-multi-agent",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:open-multi-agent/open-multi-agent",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:open-webui/open-webui",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:openhands/openhands",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:orkas-ai/orkas",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:osmantic/ods",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:osmantic/ods",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pacifio/atlas",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:palmier-io/palmier-pro",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:palmier-io/palmier-pro",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pathwaycom/serviette",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pathwaycom/serviette",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pbek/qownnotes",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:pbek/qownnotes",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:qualcomm/geniex",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:qwenlm/qwen-code",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:rtk-ai/rtk",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:ruvnet/ruflo",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:screenpipe/screenpipe",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:sirmalloc/ccstatusline",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
       "id": "github:sirmalloc/ccstatusline",
       "type": "updated",
       "fields": [
@@ -12733,6 +12375,321 @@
       "type": "updated",
       "fields": [
         "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:onuncapca1973/patchmind-free-api-for-blender",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:eas00000n/persona-loop",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:himanshumohanty-git24/upasarathi",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "huggingface:joelniklaus/harness-optimization",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "huggingface:upsampler/wan-2-2-14b-image-to-video",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "huggingface:lvwerra/agent-manager-template",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:coverageruntime9286/stable-diffusion-webui",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:barbcabbieconform/chatgpt-ultimate-tools",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "huggingface:adventists-ai/sophon-realtime-v2",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:zerogpt-net/zerogpt-api",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "huggingface:apathy-exe/qwen4-35b-a3b",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:rowtion/hi0",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "web:scribbl.co",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "web:galactica.org",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "web:sourcely.net",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "web:notebooklm.google.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "curated:krea.ai",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "curated:otter.ai",
+      "type": "updated",
+      "fields": [
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "curated:windsurf.com",
+      "type": "updated",
+      "fields": [
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:1jehuang/jcode",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:23blocks-os/ai-maestro",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:aden-hive/hive",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:agent-of-empires/agent-of-empires",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:agent-sh/agnix",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:agenta-ai/agenta",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:harnessrouter/harnessrouter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:justhil/pi-app",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:kazekaze93/sd-webui-style-organizer",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:maotoumao/cebian",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:mlhher/late-cli",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:piomin/ai-software-factory",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:piomin/ai-software-factory",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:purpledoubled/locally-uncensored",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:qualcomm/geniex",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:qwenlm/qwen-code",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:radzap/aloud-type",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:raullenchai/rapid-mlx",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:rlaope/oh-my-hermes",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:rsxdalv/tts-webui",
+      "type": "updated",
+      "fields": [
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:rtk-ai/rtk",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:ruvnet/ruflo",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:screenpipe/screenpipe",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:shifthackz/stable-diffusion-kmp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:shinyobjectz/raea",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "github:sno-ai/sno-station-skills",
+      "type": "updated",
+      "fields": [
+        "urls.download"
       ]
     }
   ]
