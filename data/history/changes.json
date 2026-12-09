@@ -1,186 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-02",
-      "id": "github:sirmalloc/ccstatusline",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:steel-dev/steel-browser",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:sylinko/everywhere",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:sylinko/everywhere",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:tinyhumansai/openhuman",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:tinyhumansai/openhuman",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:trailhq/trail-code",
-      "type": "updated",
-      "fields": [
-        "urls.official"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:twigpine/openclaude",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:ufomiao/zcf",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:ufomiao/zcf",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:unslothai/unsloth",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:unslothai/unsloth",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:yusufkaraaslan/skill_seekers",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:yusufkaraaslan/skill_seekers",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:zackriya-solutions/meetily",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "id": "github:zylon-ai/private-gpt",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "curated:studyarena.com",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:learningcircuit/local-deep-research",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "huggingface:r3gm/wan2-2-fp8da-aoti-preview",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:gh05tcrew/pentestagent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:fuxicodex/fuxi",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:purpledoubled/locally-uncensored",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:natively-ai-assistant/natively-cluely-ai-assistant",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:sharpai/deepcamera",
-      "type": "added"
-    },
-    {
       "date": "2026-11-03",
       "id": "github:nano-muse/nanomuse",
       "type": "added"
@@ -12689,6 +12509,159 @@
       "id": "github:sno-ai/sno-station-skills",
       "type": "updated",
       "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:erkamyaman/sleepytoken",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:banbanzhige/zeqi",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:keirioriawy1989/freelane",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:dicseek/gemlatch",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:michaelzhao9/cms-harness",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:ramakm/agentic-ai-from-scratch",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:prashant-ai-ml/wan-2.2-pro-superb",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:rjwittams/earshot",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:jacksrim/minimax-h3-image",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:jacksrim/ai-unlimited-svg",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:dlouapre/pretraining-1-first-model",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:ridinthatjawn/wan_2.2_i2v_14b_custom_lora",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:speech-uk/vad-marblenet",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "huggingface:wiltodelta/remove-ai-watermarks",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "web:sitegpt.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "web:gpthelp.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "web:sitespeak.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "web:dearai.online",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:ileroy829/stable-diffusion-webui-pro-patcher-installer",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:innei/ryugi",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:modsetter/surfsense",
+      "type": "updated",
+      "fields": [
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:n8n-io/nod",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:rigel-prometheus/auto-resume-for-codex",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:tencent/loopforge",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:thclaws/thclaws",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "github:w01fb0ss/pibot",
+      "type": "updated",
+      "fields": [
+        "description.original",
         "urls.download"
       ]
     }
