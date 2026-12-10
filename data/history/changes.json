@@ -2,131 +2,6 @@
   "events": [
     {
       "date": "2026-11-03",
-      "id": "github:nano-muse/nanomuse",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:vincentwei1021/anything2explainer",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "huggingface:selfit-camera/omni-image-editor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:pinvou/pinvou-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:lobehub/sd-webui-lobe-theme",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:youssofal/mtplx",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:neuralnomadsai/codenomad",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:org2ai/org2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "huggingface:microsoft/trellis.2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:jhlee0409/claude-code-history-viewer",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:modelflare-ai/anymodelbot",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:skalesapp/skales",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:memtensor/memmy-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:isair/jarvis",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:leemysw/yovoice",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:nimbalyst/nimbalyst",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:szczyglis-dev/py-gpt",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:win4r/aisuperdomain",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:atomicbot-ai/atomic-chat",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:sybil-solutions/local-studio",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:delibae/claude-prism",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:edenfunf/reelmimic",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:agents365-ai/video-podcast-maker",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:n1neman/sapper-v2",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:smixs/visual-skills",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
       "id": "github:liuda30201/ai-coding",
       "type": "review"
     },
@@ -12663,6 +12538,157 @@
       "fields": [
         "description.original",
         "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:zeroclaw-labs/zeroclaw",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:sohzm/cheating-daddy",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:51bodila/all-uncensored-ai",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:thinkoffapp/tensorfold-iphone",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:gracelungu/cosprite",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:markovidrih/video-face-swap",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:riseandignite/minimail",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:anticpan/anima-role-ref-kv",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:gvvv227146/anima-collection1",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:devsuman/sumanonline-qwen-image-2.1-uncensored",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:jimmytherat33/agent-huang",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:ukisai/swift-qwen4-35b-countdown",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:jaxk49/krea-2-turbo_v2",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:jeyasekhar/qwen_edit_image",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:aidbase.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:twig.so",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:neverjobless.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:agents365-ai/video-podcast-maker",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:yolow92/pagesift",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "github:ysunyang4/nexus",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "huggingface:uv-scripts/run-on-jobs",
+      "type": "updated",
+      "fields": [
+        "categories"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:hyperframes.heygen.com",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:rea.tools",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:rea.tools",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "web:taskade.com",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories"
       ]
     }
   ]

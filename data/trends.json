@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -30,22 +30,22 @@
       "rate": 22.710704484190657
     },
     {
-      "id": "huggingface:wank3r/h3eros",
+      "id": "huggingface:ibm-granite/granite-docling-v2-playground",
       "kind": "hf_likes",
-      "delta": 139,
-      "from": 52,
-      "to": 191,
-      "days": 9,
-      "rate": 13.763050847375773
+      "delta": 116,
+      "from": 37,
+      "to": 153,
+      "days": 10,
+      "rate": 12.436505404118419
     },
     {
-      "id": "github:elie222/rakazo",
-      "kind": "github_stars",
-      "delta": 1191,
-      "from": 9980,
-      "to": 11171,
-      "days": 9,
-      "rate": 11.892175096022452
+      "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
+      "kind": "hf_likes",
+      "delta": 119,
+      "from": 128,
+      "to": 247,
+      "days": 10,
+      "rate": 8.91942709905075
     },
     {
       "id": "github:shinyobjectz/raea",
@@ -84,15 +84,6 @@
       "rate": 8.41487111404101
     },
     {
-      "id": "github:openfilm/openfilm",
-      "kind": "github_stars",
-      "delta": 825,
-      "from": 9603,
-      "to": 10428,
-      "days": 9,
-      "rate": 8.396973748575066
-    },
-    {
       "id": "huggingface:minimaxai/minimax-h3-image",
       "kind": "hf_likes",
       "delta": 163,
@@ -100,15 +91,6 @@
       "to": 572,
       "days": 10,
       "rate": 7.6081884565521865
-    },
-    {
-      "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
-      "kind": "hf_likes",
-      "delta": 54,
-      "from": 8,
-      "to": 62,
-      "days": 9,
-      "rate": 7.090547374425018
     },
     {
       "id": "github:w01fb0ss/pibot",
@@ -120,31 +102,13 @@
       "rate": 6.036016694554929
     },
     {
-      "id": "github:sandbox-quantum/switch",
-      "kind": "github_stars",
-      "delta": 355,
-      "from": 4846,
-      "to": 5201,
-      "days": 9,
-      "rate": 5.073499810465886
-    },
-    {
-      "id": "github:farion1231/cc-switch",
-      "kind": "github_stars",
-      "delta": 1816,
-      "from": 157646,
-      "to": 159462,
-      "days": 9,
-      "rate": 4.573045320844033
-    },
-    {
-      "id": "huggingface:ekam/libra-tts",
+      "id": "huggingface:geovannyv3008/pro-realism-edit-studio",
       "kind": "hf_likes",
-      "delta": 34,
-      "from": 9,
-      "to": 43,
-      "days": 9,
-      "rate": 4.426422973348012
+      "delta": 33,
+      "from": 11,
+      "to": 44,
+      "days": 10,
+      "rate": 4.225217037785567
     },
     {
       "id": "github:rlaope/oh-my-hermes",
@@ -183,15 +147,6 @@
       "rate": 3.6680207420178763
     },
     {
-      "id": "github:deeplethe/utopia",
-      "kind": "github_stars",
-      "delta": 335,
-      "from": 8693,
-      "to": 9028,
-      "days": 9,
-      "rate": 3.5827340219687005
-    },
-    {
       "id": "huggingface:intruzo/krea-2-turbo_v2",
       "kind": "hf_likes",
       "delta": 46,
@@ -217,6 +172,51 @@
       "to": 89167,
       "days": 9,
       "rate": 3.312680684911591
+    },
+    {
+      "id": "huggingface:observantdistressed/minimax-h3-turbo",
+      "kind": "hf_likes",
+      "delta": 38,
+      "from": 185,
+      "to": 223,
+      "days": 10,
+      "rate": 2.47884667760308
+    },
+    {
+      "id": "github:innei/ryugi",
+      "kind": "github_stars",
+      "delta": 83,
+      "from": 1117,
+      "to": 1200,
+      "days": 9,
+      "rate": 2.4296441144142484
+    },
+    {
+      "id": "github:ruvnet/ruflo",
+      "kind": "github_stars",
+      "delta": 667,
+      "from": 82643,
+      "to": 83310,
+      "days": 9,
+      "rate": 2.319484421445535
+    },
+    {
+      "id": "github:qingyuna/answer-me-with-html",
+      "kind": "github_stars",
+      "delta": 169,
+      "from": 6713,
+      "to": 6882,
+      "days": 9,
+      "rate": 2.055024533121559
+    },
+    {
+      "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",
+      "kind": "hf_likes",
+      "delta": 17,
+      "from": 39,
+      "to": 56,
+      "days": 10,
+      "rate": 1.801996396010812
     }
   ]
 }
