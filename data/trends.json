@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -10,6 +10,15 @@
       "to": 5991,
       "days": 9,
       "rate": 32.35046835523101
+    },
+    {
+      "id": "huggingface:google/cellgemma",
+      "kind": "hf_likes",
+      "delta": 200,
+      "from": 20,
+      "to": 220,
+      "days": 9,
+      "rate": 23.904572186687872
     },
     {
       "id": "github:weworker/weworker",
@@ -39,6 +48,15 @@
       "rate": 12.436505404118419
     },
     {
+      "id": "huggingface:akhaliq/unlimited-svg-zerogpu",
+      "kind": "hf_likes",
+      "delta": 78,
+      "from": 12,
+      "to": 90,
+      "days": 9,
+      "rate": 9.906009906014859
+    },
+    {
       "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
       "kind": "hf_likes",
       "delta": 119,
@@ -55,24 +73,6 @@
       "to": 6125,
       "days": 9,
       "rate": 8.81600364620246
-    },
-    {
-      "id": "huggingface:x-highvoltage-x/qwen-image-2.1-uncensored-aio-loras",
-      "kind": "hf_likes",
-      "delta": 89,
-      "from": 54,
-      "to": 143,
-      "days": 9,
-      "rate": 8.72716801364919
-    },
-    {
-      "id": "github:frigadehq/yogurt",
-      "kind": "github_stars",
-      "delta": 529,
-      "from": 3813,
-      "to": 4342,
-      "days": 9,
-      "rate": 8.511249427279022
     },
     {
       "id": "github:purpledoubled/locally-uncensored",
@@ -120,15 +120,6 @@
       "rate": 4.2021949986635185
     },
     {
-      "id": "huggingface:lakonik/pi-h3",
-      "kind": "hf_likes",
-      "delta": 64,
-      "from": 213,
-      "to": 277,
-      "days": 9,
-      "rate": 3.946409062260527
-    },
-    {
       "id": "github:agent-of-empires/agent-of-empires",
       "kind": "github_stars",
       "delta": 273,
@@ -136,15 +127,6 @@
       "to": 5407,
       "days": 9,
       "rate": 3.7916666666666665
-    },
-    {
-      "id": "github:kenkaiii/roamies",
-      "kind": "github_stars",
-      "delta": 85,
-      "from": 487,
-      "to": 572,
-      "days": 9,
-      "rate": 3.6680207420178763
     },
     {
       "id": "huggingface:intruzo/krea-2-turbo_v2",
@@ -172,6 +154,15 @@
       "to": 89167,
       "days": 9,
       "rate": 3.312680684911591
+    },
+    {
+      "id": "github:josssphzhou/poki",
+      "kind": "github_stars",
+      "delta": 155,
+      "from": 2415,
+      "to": 2570,
+      "days": 9,
+      "rate": 3.121930541229198
     },
     {
       "id": "huggingface:observantdistressed/minimax-h3-turbo",
@@ -208,6 +199,15 @@
       "to": 6882,
       "days": 9,
       "rate": 2.055024533121559
+    },
+    {
+      "id": "github:opensec-git/pi-bolt",
+      "kind": "github_stars",
+      "delta": 59,
+      "from": 887,
+      "to": 946,
+      "days": 9,
+      "rate": 1.9274459851351635
     },
     {
       "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",

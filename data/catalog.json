@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "tools": [
     {
       "id": "curated:canva.com",
@@ -814,9 +814,9 @@
         "github:riponcm/gemtype",
         "github:michaellod/byoky",
         "github:kizuna-ai-lab/sokuji",
+        "github:itsflownium/mercury-hermes-rust-rewrite",
         "github:hclivess/ollama-batch-processor",
-        "curated:surferseo.com",
-        "github:licon/ez-translate"
+        "curated:surferseo.com"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -927,11 +927,11 @@
       },
       "related": [
         "huggingface:hugging-apps/aadd-audio-degradation-detection",
+        "huggingface:ace-music/ace-music-v1-flash",
         "huggingface:edge0/audio8-tts-realistic-air",
         "huggingface:notmax123/bluev3",
         "huggingface:resembleai/chatterbox",
-        "huggingface:coherelabs/cohere-transcribe-2.0",
-        "huggingface:fishaudio/drama-3"
+        "huggingface:coherelabs/cohere-transcribe-2.0"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -2916,8 +2916,8 @@
         "github:memfreeme/memfree",
         "github:phineas1500/onhand",
         "github:win4r/aisuperdomain",
-        "github:maotoumao/cebian",
-        "huggingface:enzostvs/deepsite"
+        "huggingface:weikaih/blip-3d",
+        "github:maotoumao/cebian"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -4070,9 +4070,9 @@
         "curated:deepl.com",
         "github:strelov1/freehire",
         "github:win4r/aisuperdomain",
+        "huggingface:weikaih/blip-3d",
         "github:michaellod/byoky",
-        "github:licon/ez-translate",
-        "github:riponcm/gemtype"
+        "github:licon/ez-translate"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -5516,6 +5516,145 @@
       "affiliateUrl": null
     },
     {
+      "id": "github:3441293738/creatorhub",
+      "slug": "creatorhub",
+      "name": "CreatorHub",
+      "description": {
+        "original": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
+        "originalLang": "unknown",
+        "es": null,
+        "en": null,
+        "status": {
+          "es": "pending",
+          "en": "pending"
+        }
+      },
+      "categories": [
+        "local-ai",
+        "automation"
+      ],
+      "tags": [
+        "ai-agent",
+        "ai-video",
+        "bilibili",
+        "content-monitoring",
+        "douyin",
+        "facebook",
+        "instagram",
+        "kuaishou",
+        "mcp-server",
+        "rednote",
+        "self-hosted",
+        "shipinhao"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": "https://3441293738.github.io/creatorhub/",
+        "github": "https://github.com/3441293738/creatorhub",
+        "huggingface": null,
+        "download": "https://github.com/3441293738/creatorhub/releases/tag/v0.12.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/122080135?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "3441293738/creatorhub",
+          "url": "https://github.com/3441293738/creatorhub",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "github:3441293738/creatorhub",
+        "description": "GitHub: descripción del repositorio",
+        "urls.official": "GitHub: homepage del repositorio",
+        "urls.download": "GitHub release v0.12.0",
+        "platforms": "windows: release: CreatorHub-Delta-0.11.0-to-0.12.0-windows-x64.zip | macos: README: sección dedicada | linux: README: sección dedicada | web: descripción: interfaz web",
+        "localExecution": "texto: \"local-first\"",
+        "categories": "local-ai: self-hosted, local-first, runs-locally | automation: automation",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "ai, agent",
+        "worksEvidence": "release v0.12.0; sitio/demo accesible"
+      },
+      "metrics": [
+        {
+          "value": 4949,
+          "kind": "github_stars",
+          "source": "GitHub API (3441293738/creatorhub)",
+          "at": "2026-12-11"
+        },
+        {
+          "value": 1008,
+          "kind": "github_forks",
+          "source": "GitHub API (3441293738/creatorhub)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": false,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [
+          "REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "github:51bodila/all-uncensored-ai",
       "slug": "all-uncensored-ai",
       "name": "All uncensored AI",
@@ -6884,9 +7023,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (12/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 11
+        "consecutiveFailures": 12
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -7614,34 +7753,36 @@
     {
       "id": "github:agents365-ai/video-podcast-maker",
       "slug": "video-podcast-maker",
-      "name": "Video Podcast Maker",
+      "name": "video-podcast-maker",
       "description": {
-        "original": "Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels",
+        "original": "Agent skill that turns a topic into a narrated explainer video.",
         "originalLang": "en",
-        "es": "Tema → 4K narraba vídeo para agentes de codificación. v5.3.0: TTS local (gratuito + azure, ningún motor externo), motor de activos basado en manifiesto, composición de eliminación, generación de IA ganada por costos, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels",
-        "en": "Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels",
+        "es": "La habilidad del agente que convierte un tema en un video del explicador narrado.",
+        "en": "Agent skill that turns a topic into a narrated explainer video.",
         "status": {
           "es": "machine",
           "en": "original"
         }
       },
       "categories": [
-        "voice-transcription"
+        "voice-transcription",
+        "video-editing"
       ],
       "tags": [
-        "agent-skill",
+        "agent-skills",
         "ai-video",
-        "bilibili",
+        "azure-tts",
+        "chinese",
         "claude-code",
-        "idea-to-video",
+        "codex",
+        "explainer-video",
+        "pronunciation",
         "remotion",
-        "text-to-speech",
-        "video-generation"
+        "ssml",
+        "subtitles",
+        "text-to-speech"
       ],
-      "platforms": [
-        "macos",
-        "linux"
-      ],
+      "platforms": [],
       "license": {
         "spdx": "MIT",
         "name": "MIT License",
@@ -7654,7 +7795,7 @@
         "official": null,
         "github": "https://github.com/Agents365-ai/video-podcast-maker",
         "huggingface": null,
-        "download": "https://github.com/Agents365-ai/video-podcast-maker/releases/tag/v5.2.1",
+        "download": "https://github.com/Agents365-ai/video-podcast-maker/releases/tag/v6.0.0",
         "docs": null,
         "pricing": null
       },
@@ -7664,28 +7805,26 @@
       },
       "screenshots": [],
       "features": {
-        "original": [
-          "Topic → 4K video - research, narration script, TTS audio, Remotion composition, 4K render + BGM in one pipeline",
-          "Local TTS backends - Edge (free, no key) and Azure — synthesized in-house, no external component skill required",
-          "Asset engine - per-video manifest with license provenance; producers are user files, assetseeker stock, imagencn AI stills, videogencn AI B-roll, and…",
-          "4K output + Remotion-native subtitles - 3840×2160; SRT rendered in React at 4K (legacy FFmpeg burn-in available)",
-          "Design learning - extract style profiles from reference videos/images; auto-applied when topics match",
-          "Vertical shorts - 9:16 highlight clips generated from long-form sections"
-        ],
-        "es": null,
-        "en": [
-          "Topic → 4K video - research, narration script, TTS audio, Remotion composition, 4K render + BGM in one pipeline",
-          "Local TTS backends - Edge (free, no key) and Azure — synthesized in-house, no external component skill required",
-          "Asset engine - per-video manifest with license provenance; producers are user files, assetseeker stock, imagencn AI stills, videogencn AI B-roll, and…",
-          "4K output + Remotion-native subtitles - 3840×2160; SRT rendered in React at 4K (legacy FFmpeg burn-in available)",
-          "Design learning - extract style profiles from reference videos/images; auto-applied when topics match",
-          "Vertical shorts - 9:16 highlight clips generated from long-form sections"
-        ]
-      },
-      "requirements": {
         "original": [],
         "es": null,
         "en": []
+      },
+      "requirements": {
+        "original": [
+          "Python 3.10+ with pip3 install azure-cognitiveservices-speech",
+          "AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in the environment",
+          "ffmpeg, Node 18+, and one Remotion project"
+        ],
+        "es": [
+          "Python 3.10 + con pip3 install azure-cognitiveservices-speech",
+          "AZURE SPEECH KEY y AZURE SPEECH REGION en el medio ambiente",
+          "ffmpeg, Nodo 18+, y un proyecto de eliminación"
+        ],
+        "en": [
+          "Python 3.10+ with pip3 install azure-cognitiveservices-speech",
+          "AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in the environment",
+          "ffmpeg, Node 18+, and one Remotion project"
+        ]
       },
       "related": [
         "github:vincentwei1021/anything2explainer",
@@ -7698,9 +7837,9 @@
       "dates": {
         "discovered": "2026-11-03",
         "added": "2026-11-03",
-        "sourceUpdated": "2026-11-29",
-        "lastVerified": "2026-11-29",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-06",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -7713,27 +7852,28 @@
       "provenance": {
         "name": "github:agents365-ai/video-podcast-maker",
         "description": "GitHub: descripción del repositorio",
-        "urls.download": "GitHub release v5.2.1",
+        "urls.download": "GitHub release v6.0.0",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "macos: texto: varias menciones con instalación/soporte | linux: texto: varias menciones con instalación/soporte",
-        "categories": "voice-transcription: text-to-speech, tts",
+        "platforms": "sin evidencia",
+        "categories": "voice-transcription: text-to-speech, tts | video-editing: subtitles, readme:shorts",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "features": "README: sección de funciones",
-        "aiEvidence": "ai, claude, text-to-speech, tts, agent, agents",
-        "worksEvidence": "release v5.2.1; README: instrucciones de instalación; README: sección de instalación/uso"
+        "aiEvidence": "ai, claude, text-to-speech, tts, agent",
+        "worksEvidence": "release v6.0.0",
+        "requirements": "README: sección de requisitos"
       },
       "metrics": [
         {
-          "value": 1736,
+          "value": 1750,
           "kind": "github_stars",
           "source": "GitHub API (Agents365-ai/video-podcast-maker)",
-          "at": "2026-11-29"
+          "at": "2026-12-11"
         },
         {
-          "value": 183,
+          "value": 184,
           "kind": "github_forks",
           "source": "GitHub API (Agents365-ai/video-podcast-maker)",
-          "at": "2026-11-29"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -7751,15 +7891,15 @@
           "worksEvidence": true,
           "descriptionSufficient": true,
           "languageSupported": true,
-          "platformEvidence": true,
+          "platformEvidence": false,
           "categoryEvidence": true,
           "recentActivity": true,
           "hasName": true
         },
         "reasons": [
-          "DESPUBLICADA tras 3 verificaciones fallidas: REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+          "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
-        "consecutiveFailures": 3
+        "consecutiveFailures": 0
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -12518,9 +12658,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -13070,9 +13210,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -13526,9 +13666,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -13658,9 +13798,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -13790,9 +13930,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -13922,9 +14062,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -14054,9 +14194,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15377,9 +15517,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 22
+        "consecutiveFailures": 23
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15509,9 +15649,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -16247,9 +16387,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -17495,9 +17635,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (6/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (7/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 6
+        "consecutiveFailures": 7
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -17673,9 +17813,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (7/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (8/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 7
+        "consecutiveFailures": 8
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -18393,9 +18533,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -18525,9 +18665,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -19225,9 +19365,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -20200,9 +20340,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -20757,9 +20897,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -20889,9 +21029,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -21161,9 +21301,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (14/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (15/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 14
+        "consecutiveFailures": 15
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -23891,9 +24031,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -25335,9 +25475,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -25758,9 +25898,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -25890,9 +26030,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -27926,9 +28066,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (7/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (8/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 7
+        "consecutiveFailures": 8
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -30532,10 +30672,10 @@
       "description": {
         "original": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
         "originalLang": "en",
-        "es": null,
+        "es": "Convertir Gemini Web en un agente de codificación local o un subagente de 0-token-wait para Claude Código, Cursor & Antigravity — Zero plugins, 100% oficial MCP, único binario de Rust, cualquier idioma, parche de arena & rollback ← Gemini",
         "en": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
         "status": {
-          "es": "failed",
+          "es": "machine",
           "en": "original"
         }
       },
@@ -31064,9 +31204,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -32379,9 +32519,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -33029,8 +33169,8 @@
         "github:purpledoubled/locally-uncensored",
         "github:w01fb0ss/pibot",
         "github:elie222/rakazo",
-        "github:sadami3066/sora",
-        "github:agentes-chat/agentes-chat"
+        "github:agentes-chat/agentes-chat",
+        "github:mintplex-labs/anything-llm"
       ],
       "dates": {
         "discovered": "2026-12-06",
@@ -33302,8 +33442,8 @@
         "github:gptme/gptme",
         "github:w01fb0ss/pibot",
         "github:skalesapp/skales",
-        "github:sadami3066/sora",
-        "github:agentes-chat/agentes-chat"
+        "github:agentes-chat/agentes-chat",
+        "github:23blocks-os/ai-maestro"
       ],
       "dates": {
         "discovered": "2026-11-09",
@@ -35073,9 +35213,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -35482,8 +35622,8 @@
         "github:purpledoubled/locally-uncensored",
         "github:w01fb0ss/pibot",
         "github:duzhenxun/pop-agent",
-        "github:sadami3066/sora",
-        "github:agentes-chat/agentes-chat"
+        "github:agentes-chat/agentes-chat",
+        "github:mintplex-labs/anything-llm"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -38902,9 +39042,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -41448,9 +41588,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -44607,9 +44747,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -45816,11 +45956,11 @@
       },
       "related": [
         "github:riponcm/gemtype",
+        "github:itsflownium/mercury-hermes-rust-rewrite",
         "github:kizuna-ai-lab/sokuji",
         "github:holgertkey/tagent",
         "github:michaellod/byoky",
-        "github:cerlancism/chatgpt-subtitle-translator",
-        "github:licon/ez-translate"
+        "github:cerlancism/chatgpt-subtitle-translator"
       ],
       "dates": {
         "discovered": "2026-11-10",
@@ -46490,9 +46630,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -47314,9 +47454,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (18/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 18
+        "consecutiveFailures": 19
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -47712,6 +47852,147 @@
           "kind": "github_forks",
           "source": "GitHub API (holgertkey/tagent)",
           "at": "2026-12-07"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "github:horace-maxwell/factpack",
+      "slug": "factpack",
+      "name": "Factpack",
+      "description": {
+        "original": "Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+        "originalLang": "en",
+        "es": null,
+        "en": "Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "local-ai"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai",
+        "ai-agent",
+        "ai-news",
+        "briefing",
+        "claude-code",
+        "daily-digest",
+        "deepseek",
+        "discord-bot",
+        "fact-checking",
+        "llm",
+        "news"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "openSource": true
+      },
+      "pricing": "unverified",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": "https://horace-maxwell.github.io/factpack/",
+        "github": "https://github.com/Horace-Maxwell/factpack",
+        "huggingface": null,
+        "download": "https://github.com/Horace-Maxwell/factpack/releases/tag/v0.6.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/248256236?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:shaitrish/37studio",
+        "github:agenta-ai/agenta",
+        "github:agentes-chat/agentes-chat",
+        "github:51bodila/all-uncensored-ai",
+        "github:mixpeek/amux",
+        "github:eliasbiondo/antirion"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "horace-maxwell/factpack",
+          "url": "https://github.com/Horace-Maxwell/factpack",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "github:horace-maxwell/factpack",
+        "description": "GitHub: descripción del repositorio",
+        "urls.official": "GitHub: homepage del repositorio",
+        "urls.download": "GitHub release v0.6.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "web: descripción: interfaz web",
+        "localExecution": "texto: \"self-hosted\"",
+        "categories": "local-ai: readme:offline, self-hosted, runs-locally",
+        "pricing": "open source con menciones de planes de pago: no verificable",
+        "aiEvidence": "ai, llm, claude, agent",
+        "worksEvidence": "release v0.6.0; sitio/demo accesible; README: instrucciones de instalación"
+      },
+      "metrics": [
+        {
+          "value": 126,
+          "kind": "github_stars",
+          "source": "GitHub API (Horace-Maxwell/factpack)",
+          "at": "2026-12-11"
+        },
+        {
+          "value": 15,
+          "kind": "github_forks",
+          "source": "GitHub API (Horace-Maxwell/factpack)",
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -48403,9 +48684,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -49547,9 +49828,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (4/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (5/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 4
+        "consecutiveFailures": 5
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -50190,7 +50471,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2024-08-13",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -50215,16 +50496,16 @@
       },
       "metrics": [
         {
-          "value": 6410,
+          "value": 6407,
           "kind": "github_stars",
           "source": "GitHub API (interstellard/chatgpt-advanced)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 815,
+          "value": 813,
           "kind": "github_forks",
           "source": "GitHub API (interstellard/chatgpt-advanced)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -50513,6 +50794,150 @@
           "kind": "github_forks",
           "source": "GitHub API (isair/jarvis)",
           "at": "2026-12-04"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "github:itsflownium/mercury-hermes-rust-rewrite",
+      "slug": "mercury-hermes-rust-rewrite",
+      "name": "Mercury hermes rust rewrite",
+      "description": {
+        "original": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
+        "originalLang": "en",
+        "es": "Mercurio: una reescritura rápida y nativa de la aplicación de escritorio Hermes Agent. Un agente de IA multiplataforma para Windows, macOS y Linux con memoria persistente y cambios de habilidad revisores, no Electron.",
+        "en": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "local-ai",
+        "automation",
+        "writing"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "ai-assistant",
+        "chatgpt-alternative",
+        "cross-platform",
+        "desktop-app",
+        "electron-alternative",
+        "hermes-agent",
+        "iced",
+        "linux",
+        "llm",
+        "local-first"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "openSource": true
+      },
+      "pricing": "free",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+        "huggingface": null,
+        "download": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/releases/tag/v0.3.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/157689911?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:agentes-chat/agentes-chat",
+        "github:23blocks-os/ai-maestro",
+        "github:dragonked2/alphacode",
+        "github:mintplex-labs/anything-llm",
+        "github:atomicbot-ai/atomic-agent",
+        "github:significant-gravitas/autogpt"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "itsflownium/mercury-hermes-rust-rewrite",
+          "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "github:itsflownium/mercury-hermes-rust-rewrite",
+        "description": "GitHub: descripción del repositorio",
+        "urls.download": "GitHub release v0.3.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "linux: release: Hermes-linux-amd64.deb | macos: release: Hermes-macOS.dmg | windows: release: Hermes-windows-AMD64-setup.exe",
+        "localExecution": "texto: \"runs locally\"",
+        "categories": "local-ai: readme:runs locally, readme:locally, local-first | automation: readme:workflow, ai agent | writing: rewrite",
+        "pricing": "licencia open source MIT, sin planes de pago en la fuente",
+        "aiEvidence": "ai, llm, chatgpt, agent",
+        "worksEvidence": "release v0.3.0; README: instrucciones de instalación"
+      },
+      "metrics": [
+        {
+          "value": 157,
+          "kind": "github_stars",
+          "source": "GitHub API (itsflownium/mercury-hermes-rust-rewrite)",
+          "at": "2026-12-11"
+        },
+        {
+          "value": 21,
+          "kind": "github_forks",
+          "source": "GitHub API (itsflownium/mercury-hermes-rust-rewrite)",
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -52488,7 +52913,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2026-10-21",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -52515,13 +52940,13 @@
           "value": 378,
           "kind": "github_stars",
           "source": "GitHub API (jcubic/chat-gpt)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 50,
           "kind": "github_forks",
           "source": "GitHub API (jcubic/chat-gpt)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -53205,7 +53630,7 @@
         "official": "https://jhlee0409.github.io/omnilogue/",
         "github": "https://github.com/jhlee0409/omnilogue",
         "huggingface": null,
-        "download": "https://github.com/jhlee0409/omnilogue/releases/tag/v2.2.4",
+        "download": "https://github.com/jhlee0409/omnilogue/releases/tag/v2.2.5",
         "docs": null,
         "pricing": null
       },
@@ -53250,9 +53675,9 @@
       "dates": {
         "discovered": "2026-11-19",
         "added": "2026-11-19",
-        "sourceUpdated": "2026-11-30",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -53266,29 +53691,29 @@
         "name": "github:jhlee0409/omnilogue",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v2.2.4",
+        "urls.download": "GitHub release v2.2.5",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "linux: release: cchv-server-linux-arm64.tar.gz | macos: release: cchv-server-macos-arm64.tar.gz | windows: release: cchv-server-windows-x64.zip | cli: descripción/temas: CLI",
         "offline": "texto: \"100% offline\"",
         "categories": "local-ai: offline, readme:self-hosted, runs-locally | programming: coding assistant, ai coding | assistants: copilot",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, claude, gemini, copilot",
-        "worksEvidence": "release v2.2.4; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
+        "worksEvidence": "release v2.2.5; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
         "localExecution": "texto: \"on your machine\"",
         "features": "README: sección de funciones"
       },
       "metrics": [
         {
-          "value": 2345,
+          "value": 2365,
           "kind": "github_stars",
           "source": "GitHub API (jhlee0409/omnilogue)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 254,
+          "value": 255,
           "kind": "github_forks",
           "source": "GitHub API (jhlee0409/omnilogue)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -54086,7 +54511,7 @@
         "official": "https://poki.bot/",
         "github": "https://github.com/JosssphZhou/poki",
         "huggingface": null,
-        "download": "https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
+        "download": "https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
         "docs": null,
         "pricing": null
       },
@@ -54116,9 +54541,9 @@
       "dates": {
         "discovered": "2026-11-19",
         "added": "2026-11-19",
-        "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -54132,26 +54557,26 @@
         "name": "github:josssphzhou/poki",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release app-0.5.2",
+        "urls.download": "GitHub release app-0.5.3",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "macos: release: PokiSetup-0.2.10-2928-macos.dmg | windows: release: PokiSetup-0.2.10-2928-windows-x64-setup.exe",
+        "platforms": "macos: release: PokiSetup-0.2.11-2937-macos.dmg | windows: release: PokiSetup-0.2.11-2937-windows-x64-setup.exe",
         "categories": "automation: automation, readme:automate",
         "pricing": "licencia open source AGPL-3.0, sin planes de pago en la fuente",
         "aiEvidence": "ai, llm, claude, agent, agents",
-        "worksEvidence": "release app-0.5.2; sitio/demo accesible; README: sección de instalación/uso"
+        "worksEvidence": "release app-0.5.3; sitio/demo accesible; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 2415,
+          "value": 2570,
           "kind": "github_stars",
           "source": "GitHub API (JosssphZhou/poki)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 335,
+          "value": 350,
           "kind": "github_forks",
           "source": "GitHub API (JosssphZhou/poki)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -56332,9 +56757,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -56593,7 +57018,7 @@
         "github:bitslix/blxvoice",
         "github:isair/jarvis",
         "github:zackriya-solutions/meetily",
-        "github:osmantic/ods"
+        "github:itsflownium/mercury-hermes-rust-rewrite"
       ],
       "dates": {
         "discovered": "2026-11-04",
@@ -57384,9 +57809,9 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN worksEvidence: sin evidencia de funcionamiento (release, sitio/demo o instrucciones de instalación)"
+          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -58613,7 +59038,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2023-04-12",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -58637,16 +59062,16 @@
       },
       "metrics": [
         {
-          "value": 1476,
+          "value": 1474,
           "kind": "github_stars",
           "source": "GitHub API (liady/ChatGPT-pdf)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 155,
+          "value": 154,
           "kind": "github_forks",
           "source": "GitHub API (liady/ChatGPT-pdf)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -58925,8 +59350,8 @@
         "github:riponcm/gemtype",
         "github:kizuna-ai-lab/sokuji",
         "github:cerlancism/chatgpt-subtitle-translator",
-        "github:hclivess/ollama-batch-processor",
-        "github:holgertkey/tagent"
+        "github:itsflownium/mercury-hermes-rust-rewrite",
+        "github:hclivess/ollama-batch-processor"
       ],
       "dates": {
         "discovered": "2026-11-09",
@@ -60771,7 +61196,7 @@
         "official": null,
         "github": "https://github.com/LIUFelix2004/dsh-workbuddy",
         "huggingface": null,
-        "download": "https://github.com/LIUFelix2004/dsh-workbuddy/releases/tag/v0.5.0",
+        "download": "https://github.com/LIUFelix2004/dsh-workbuddy/releases/tag/v0.5.3",
         "docs": null,
         "pricing": null
       },
@@ -60794,9 +61219,9 @@
       "dates": {
         "discovered": "2026-12-02",
         "added": "2026-12-02",
-        "sourceUpdated": "2026-11-21",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-07",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -60809,26 +61234,26 @@
       "provenance": {
         "name": "github:liufelix2004/dsh-workbuddy",
         "description": "GitHub: descripción del repositorio",
-        "urls.download": "GitHub release v0.5.0",
+        "urls.download": "GitHub release v0.5.3",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "sin evidencia",
         "categories": "sin palabras clave de categoría",
         "pricing": "open source con menciones de planes de pago: no verificable",
         "aiEvidence": "llm",
-        "worksEvidence": "release v0.5.0"
+        "worksEvidence": "release v0.5.3"
       },
       "metrics": [
         {
-          "value": 254,
+          "value": 283,
           "kind": "github_stars",
           "source": "GitHub API (LIUFelix2004/dsh-workbuddy)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 71,
+          "value": 74,
           "kind": "github_forks",
           "source": "GitHub API (LIUFelix2004/dsh-workbuddy)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -61015,9 +61440,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -62116,9 +62541,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -62885,12 +63310,12 @@
         "en": []
       },
       "related": [
+        "github:itsflownium/mercury-hermes-rust-rewrite",
         "github:demondamon/agenticx",
         "github:dragonked2/alphacode",
         "github:mixpeek/amux",
         "github:qingyuna/answer-me-with-html",
-        "github:atomicbot-ai/atomic-agent",
-        "github:franzenzenhofer/big-arrow-on-the-screen"
+        "github:atomicbot-ai/atomic-agent"
       ],
       "dates": {
         "discovered": "2026-11-02",
@@ -64350,6 +64775,163 @@
       "affiliateUrl": null
     },
     {
+      "id": "github:manmay01-bug/local-llm-chat-ui",
+      "slug": "local-llm-chat-ui",
+      "name": "Local LLM chat UI",
+      "description": {
+        "original": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+        "originalLang": "en",
+        "es": "Portable Windows exe for chatting with local GGUF models - just run it, pick a.gguf file, get a browser chat UI over localhost. Sin instalación, sin nube, sin teclas API.",
+        "en": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "local-ai",
+        "assistants"
+      ],
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
+        "llm",
+        "llm-inference"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "openSource": true
+      },
+      "pricing": "free",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+        "huggingface": null,
+        "download": "https://github.com/MANMAY01-bug/local-llm-chat-ui/releases/tag/v1.0.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/349232287?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [
+          "Windows 10 22H2 or Windows 11, x64",
+          "A modern browser (Edge, Chrome, Firefox — anything from 2022+)",
+          "A .gguf model file of your choice",
+          "Enough RAM/VRAM for the model you pick (see table above)"
+        ],
+        "es": [
+          "Windows 10 22H2 o Windows 11, x64",
+          "Un navegador moderno (Edge, Chrome, Firefox — cualquier cosa de 2022+)",
+          "Un archivo modelo.gguf de su elección",
+          "Suficiente RAM/VRAM para el modelo que elija (ver tabla arriba)"
+        ],
+        "en": [
+          "Windows 10 22H2 or Windows 11, x64",
+          "A modern browser (Edge, Chrome, Firefox — anything from 2022+)",
+          "A .gguf model file of your choice",
+          "Enough RAM/VRAM for the model you pick (see table above)"
+        ]
+      },
+      "related": [
+        "github:agent-sh/agnix",
+        "github:modelflare-ai/anymodelbot",
+        "github:mintplex-labs/anything-llm",
+        "github:okimesem1983/blender-ai-mcp-addon",
+        "github:chatboxai/chatbox",
+        "github:sylinko/everywhere"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "manmay01-bug/local-llm-chat-ui",
+          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "github:manmay01-bug/local-llm-chat-ui",
+        "description": "GitHub: descripción del repositorio",
+        "urls.download": "GitHub release v1.0.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "windows: README: sección dedicada",
+        "localExecution": "texto: \"gguf\"",
+        "categories": "local-ai: local llm, readme:locally, offline | assistants: chatbot, chat ui, readme:chat interface",
+        "pricing": "licencia open source MIT, sin planes de pago en la fuente",
+        "requirements": "README: sección de requisitos",
+        "aiEvidence": "ai, llm, llms, gpt, llama, mistral",
+        "worksEvidence": "release v1.0.0"
+      },
+      "metrics": [
+        {
+          "value": 223,
+          "kind": "github_stars",
+          "source": "GitHub API (MANMAY01-bug/local-llm-chat-ui)",
+          "at": "2026-12-11"
+        },
+        {
+          "value": 50,
+          "kind": "github_forks",
+          "source": "GitHub API (MANMAY01-bug/local-llm-chat-ui)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "github:maotoumao/cebian",
       "slug": "cebian",
       "name": "Cebian",
@@ -65375,9 +65957,9 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN worksEvidence: sin evidencia de funcionamiento (release, sitio/demo o instrucciones de instalación)"
+          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -71137,7 +71719,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2026-09-22",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -71162,16 +71744,16 @@
       },
       "metrics": [
         {
-          "value": 15,
+          "value": 16,
           "kind": "github_stars",
           "source": "GitHub API (Mytai20100/opencode-browser)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 4,
           "kind": "github_forks",
           "source": "GitHub API (Mytai20100/opencode-browser)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -73329,9 +73911,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (25/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (26/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 25
+        "consecutiveFailures": 26
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -78387,8 +78969,8 @@
       "dates": {
         "discovered": "2026-11-10",
         "added": "2026-11-10",
-        "sourceUpdated": "2026-11-27",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -78413,16 +78995,16 @@
       },
       "metrics": [
         {
-          "value": 106,
+          "value": 104,
           "kind": "github_stars",
           "source": "GitHub API (onlyreadai/onlyread)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 15,
+          "value": 27,
           "kind": "github_forks",
           "source": "GitHub API (onlyreadai/onlyread)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -79433,8 +80015,8 @@
       "dates": {
         "discovered": "2026-11-19",
         "added": "2026-11-19",
-        "sourceUpdated": "2026-11-28",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -79458,16 +80040,16 @@
       },
       "metrics": [
         {
-          "value": 5836,
+          "value": 5833,
           "kind": "github_stars",
           "source": "GitHub API (openai-php/client)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 679,
+          "value": 681,
           "kind": "github_forks",
           "source": "GitHub API (openai-php/client)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -79693,7 +80275,7 @@
         "official": "https://ai.quantdinger.com/",
         "github": "https://github.com/OpenByteInc/QuantDinger",
         "huggingface": null,
-        "download": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.6",
+        "download": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.1.4",
         "docs": null,
         "pricing": null
       },
@@ -79723,9 +80305,9 @@
       "dates": {
         "discovered": "2026-11-07",
         "added": "2026-11-07",
-        "sourceUpdated": "2026-11-30",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -79739,27 +80321,27 @@
         "name": "github:openbyteinc/quantdinger",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v6.0.6",
+        "urls.download": "GitHub release v6.1.4",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "windows: texto: varias menciones con instalación/soporte | macos: texto: varias menciones con instalación/soporte | linux: texto: varias menciones con instalación/soporte | web: descripción: interfaz web",
         "localExecution": "texto: \"self-hosted\"",
-        "categories": "local-ai: self-hosted, readme:local-first, runs-locally | automation: readme:workflow, readme:workflows, readme:ai agents | business: finance",
+        "categories": "local-ai: readme:locally, self-hosted, readme:local-first | automation: readme:workflows, readme:ai agents, agentic | business: finance",
         "pricing": "licencia open source Apache-2.0, sin planes de pago en la fuente",
         "aiEvidence": "ai, llm, agent, agents",
-        "worksEvidence": "release v6.0.6; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v6.1.4; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 14143,
+          "value": 14333,
           "kind": "github_stars",
           "source": "GitHub API (OpenByteInc/QuantDinger)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 2879,
+          "value": 2931,
           "kind": "github_forks",
           "source": "GitHub API (OpenByteInc/QuantDinger)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -80592,8 +81174,8 @@
       "dates": {
         "discovered": "2026-11-05",
         "added": "2026-11-05",
-        "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -80619,16 +81201,16 @@
       },
       "metrics": [
         {
-          "value": 3126,
+          "value": 3151,
           "kind": "github_stars",
           "source": "GitHub API (openlit/openlit)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 501,
+          "value": 516,
           "kind": "github_forks",
           "source": "GitHub API (openlit/openlit)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -80706,7 +81288,7 @@
         "official": "https://pi-bolt.opensec.in/",
         "github": "https://github.com/opensec-git/Pi-Bolt",
         "huggingface": null,
-        "download": "https://github.com/opensec-git/Pi-Bolt/releases/tag/bolt-v1.4.0",
+        "download": "https://github.com/opensec-git/Pi-Bolt/releases/tag/bolt-v1.4.1",
         "docs": null,
         "pricing": null
       },
@@ -80757,9 +81339,9 @@
       "dates": {
         "discovered": "2026-11-05",
         "added": "2026-11-05",
-        "sourceUpdated": "2026-11-29",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -80773,27 +81355,27 @@
         "name": "github:opensec-git/pi-bolt",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release bolt-v1.4.0",
+        "urls.download": "GitHub release bolt-v1.4.1",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "macos: release: pi-bolt-darwin-arm64-jit.tar.gz | linux: release: pi-bolt-kit-linux-arm64.tar.gz | windows: release: pi-bolt-runtime-win32-x64.zip | cli: descripción/temas: CLI",
         "categories": "programming: coding agent",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "features": "README: sección de funciones",
         "aiEvidence": "ai, llm, agent",
-        "worksEvidence": "release bolt-v1.4.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release bolt-v1.4.1; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 887,
+          "value": 946,
           "kind": "github_stars",
           "source": "GitHub API (opensec-git/Pi-Bolt)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 61,
+          "value": 63,
           "kind": "github_forks",
           "source": "GitHub API (opensec-git/Pi-Bolt)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -82947,9 +83529,9 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN worksEvidence: sin evidencia de funcionamiento (release, sitio/demo o instrucciones de instalación)"
+          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -83166,7 +83748,7 @@
         "official": "https://useonhand.com/",
         "github": "https://github.com/Phineas1500/Onhand",
         "huggingface": null,
-        "download": "https://github.com/Phineas1500/Onhand/releases/tag/v0.4.21",
+        "download": "https://github.com/Phineas1500/Onhand/releases/tag/v0.5.3",
         "docs": null,
         "pricing": null
       },
@@ -83196,9 +83778,9 @@
       "dates": {
         "discovered": "2026-11-10",
         "added": "2026-11-10",
-        "sourceUpdated": "2026-12-02",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-11-25"
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -83212,26 +83794,26 @@
         "name": "github:phineas1500/onhand",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.4.21",
+        "urls.download": "GitHub release v0.5.3",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "browser-extension: enlace: https://chromewebstore.google.com/detail/ogjmncmkpgdkkcibdiacmagaehjohljb",
         "categories": "education: education, readme:learning, readme:tutor | research: citations",
         "pricing": "licencia open source Apache-2.0, sin planes de pago en la fuente",
         "aiEvidence": "ai, llm, openai",
-        "worksEvidence": "release v0.4.21; sitio/demo accesible; README: instrucciones de instalación"
+        "worksEvidence": "release v0.5.3; sitio/demo accesible; README: instrucciones de instalación"
       },
       "metrics": [
         {
-          "value": 37,
+          "value": 38,
           "kind": "github_stars",
           "source": "GitHub API (Phineas1500/Onhand)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 2,
           "kind": "github_forks",
           "source": "GitHub API (Phineas1500/Onhand)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -83322,7 +83904,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2023-04-27",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -83349,13 +83931,13 @@
           "value": 93,
           "kind": "github_stars",
           "source": "GitHub API (phugadev/gpt2markdown)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 20,
           "kind": "github_forks",
           "source": "GitHub API (phugadev/gpt2markdown)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -83747,7 +84329,7 @@
         "official": null,
         "github": "https://github.com/pionxzh/chatgpt-exporter",
         "huggingface": null,
-        "download": "https://github.com/pionxzh/chatgpt-exporter/releases/tag/userscript-v2.40.1",
+        "download": "https://github.com/pionxzh/chatgpt-exporter/releases/tag/userscript-v2.42.1",
         "docs": null,
         "pricing": null
       },
@@ -83770,9 +84352,9 @@
       "dates": {
         "discovered": "2026-11-14",
         "added": "2026-11-14",
-        "sourceUpdated": "2026-11-30",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -83785,26 +84367,26 @@
       "provenance": {
         "name": "github:pionxzh/chatgpt-exporter",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release userscript-v2.40.1",
+        "urls.download": "GitHub release userscript-v2.42.1",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "browser-extension: enlace: https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldm",
         "categories": "sin palabras clave de categoría",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, chatgpt",
-        "worksEvidence": "release userscript-v2.40.1; README: sección de instalación/uso"
+        "worksEvidence": "release userscript-v2.42.1; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 2924,
+          "value": 2957,
           "kind": "github_stars",
           "source": "GitHub API (pionxzh/chatgpt-exporter)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 283,
+          "value": 287,
           "kind": "github_forks",
           "source": "GitHub API (pionxzh/chatgpt-exporter)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -83980,9 +84562,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -85677,9 +86259,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -87083,8 +87665,8 @@
       "dates": {
         "discovered": "2026-12-02",
         "added": "2026-12-02",
-        "sourceUpdated": "2026-11-29",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -87109,16 +87691,16 @@
       },
       "metrics": [
         {
-          "value": 0,
+          "value": 1,
           "kind": "github_stars",
           "source": "GitHub API (Racketlon/CoreBytes)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 0,
           "kind": "github_forks",
           "source": "GitHub API (Racketlon/CoreBytes)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -91398,7 +91980,7 @@
         }
       ],
       "validation": {
-        "status": "published",
+        "status": "review",
         "checks": {
           "identifiableSource": true,
           "aiEvidence": true,
@@ -91418,9 +92000,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
+          "DESPUBLICADA tras 3 verificaciones fallidas: REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -91566,9 +92148,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (15/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (16/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 15
+        "consecutiveFailures": 16
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -92142,9 +92724,9 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN worksEvidence: sin evidencia de funcionamiento (release, sitio/demo o instrucciones de instalación)"
+          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -93006,9 +93588,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -93462,9 +94044,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -101344,9 +101926,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (8/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 8
+        "consecutiveFailures": 9
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -101638,9 +102220,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -103689,9 +104271,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -104491,9 +105073,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -104756,9 +105338,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -104888,9 +105470,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (8/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 8
+        "consecutiveFailures": 9
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -105020,9 +105602,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -105476,9 +106058,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -106291,9 +106873,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (19/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 19
+        "consecutiveFailures": 20
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -110413,12 +110995,12 @@
         "en": []
       },
       "related": [
-        "github:sadami3066/sora",
         "github:agentes-chat/agentes-chat",
         "github:mintplex-labs/anything-llm",
         "github:neuralnomadsai/codenomad",
         "github:kortix-ai/suna",
-        "github:dagucloud/dagu"
+        "github:dagucloud/dagu",
+        "github:dodaios/dodaios"
       ],
       "dates": {
         "discovered": "2026-11-23",
@@ -111049,9 +111631,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -113301,9 +113883,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (8/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (9/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 8
+        "consecutiveFailures": 9
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -118918,7 +119500,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-10-01",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -118946,13 +119528,13 @@
           "value": 1,
           "kind": "github_stars",
           "source": "GitHub API (zeittresor/OllamaVibeDesk)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 0,
           "kind": "github_forks",
           "source": "GitHub API (zeittresor/OllamaVibeDesk)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -119297,7 +119879,7 @@
         "official": "https://www.zeokeel.com/",
         "github": "https://github.com/zeokeel/ZeoKeel-Harness",
         "huggingface": null,
-        "download": "https://github.com/zeokeel/ZeoKeel-Harness/releases/tag/v2.11.9",
+        "download": "https://github.com/zeokeel/ZeoKeel-Harness/releases/tag/v2.11.10",
         "docs": null,
         "pricing": null
       },
@@ -119320,9 +119902,9 @@
       "dates": {
         "discovered": "2026-11-06",
         "added": "2026-11-06",
-        "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -119336,26 +119918,26 @@
         "name": "github:zeokeel/zeokeel-harness",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v2.11.9",
+        "urls.download": "GitHub release v2.11.10",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "windows: texto: varias menciones con instalación/soporte | macos: texto: varias menciones con instalación/soporte",
         "categories": "sin palabras clave de categoría",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, agent",
-        "worksEvidence": "release v2.11.9; sitio/demo accesible; README: instrucciones de instalación"
+        "worksEvidence": "release v2.11.10; sitio/demo accesible; README: instrucciones de instalación"
       },
       "metrics": [
         {
-          "value": 16,
+          "value": 17,
           "kind": "github_stars",
           "source": "GitHub API (zeokeel/ZeoKeel-Harness)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
-          "value": 7,
+          "value": 8,
           "kind": "github_forks",
           "source": "GitHub API (zeokeel/ZeoKeel-Harness)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -120271,8 +120853,8 @@
       "dates": {
         "discovered": "2026-11-04",
         "added": "2026-11-04",
-        "sourceUpdated": "2026-11-24",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -120297,16 +120879,16 @@
       },
       "metrics": [
         {
-          "value": 220,
+          "value": 231,
           "kind": "github_stars",
           "source": "GitHub API (Zhou-Yujing114514/deepseek-harness-linux)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         },
         {
           "value": 20,
           "kind": "github_forks",
           "source": "GitHub API (Zhou-Yujing114514/deepseek-harness-linux)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -121387,7 +121969,7 @@
         "discovered": "2026-11-08",
         "added": "2026-11-08",
         "sourceUpdated": "2026-07-28",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-11-24"
       },
       "sources": [
@@ -121409,10 +121991,10 @@
       },
       "metrics": [
         {
-          "value": 192,
+          "value": 178,
           "kind": "hf_likes",
           "source": "Hugging Face API (aaaa33311/wan2-2-fp8da-aoti-preview-2c-finishing)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -121575,6 +122157,118 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:ace-music/ace-music-v1-flash",
+      "slug": "ace-music-v1-flash",
+      "name": "ACE Music V1 Flash",
+      "description": {
+        "original": "Full songs from a description and lyrics, streamed live\n\nWrite a description of the music and, if you like, the lyrics. The model plans the song, can write a musical score (ABC), then writes the music; you hear it while the rest is still being made, and download the whole song as MP3 or FLAC at the end.",
+        "originalLang": "en",
+        "es": "Canciones completas de una descripción y letras, streamed en vivo Escribe una descripción de la música y, si quieres, las letras. El modelo planea la canción, puede escribir una partitura musical (ABC), luego escribe la música; la escuchas mientras el resto sigue siendo hecho, y descarga toda la canción como MP3 o FLAC al final.",
+        "en": "Full songs from a description and lyrics, streamed live\n\nWrite a description of the music and, if you like, the lyrics. The model plans the song, can write a musical score (ABC), then writes the music; you hear it while the rest is still being made, and download the whole song as MP3 or FLAC at the end.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "audio-music"
+      ],
+      "tags": [
+        "gradio",
+        "ml-intern"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "curated:elevenlabs.io",
+        "huggingface:goldhub/yue2-rs-ftw-4.6b-ring"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "ace-music/ace-music-v1-flash",
+          "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:ace-music/ace-music-v1-flash",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "audio-music: song",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "readme:language model, readme:transformers, readme:embedding",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 10,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (ACE-Music/ACE-Music-V1-Flash)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:adithyask/rl-environments-guide",
       "slug": "the-ultimate-guide-to-rl-environments-building-and-scaling-t",
       "name": "The ultimate guide to RL environments: building and scaling them in the LLM era",
@@ -121641,7 +122335,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-11-23",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -121663,10 +122357,10 @@
       },
       "metrics": [
         {
-          "value": 295,
+          "value": 296,
           "kind": "hf_likes",
           "source": "Hugging Face API (AdithyaSK/rl-environments-guide)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -122092,7 +122786,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-18",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -122114,10 +122808,10 @@
       },
       "metrics": [
         {
-          "value": 6,
+          "value": 7,
           "kind": "hf_likes",
           "source": "Hugging Face API (ai-coustics/VoiceFocus)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -122431,7 +123125,7 @@
         "discovered": "2026-11-24",
         "added": "2026-11-24",
         "sourceUpdated": "2026-11-24",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -122453,10 +123147,10 @@
       },
       "metrics": [
         {
-          "value": 17,
+          "value": 19,
           "kind": "hf_likes",
           "source": "Hugging Face API (akhaliq/inkling-2-mini)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -122776,7 +123470,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -122799,10 +123493,10 @@
       },
       "metrics": [
         {
-          "value": 12,
+          "value": 90,
           "kind": "hf_likes",
           "source": "Hugging Face API (akhaliq/Unlimited-SVG-ZeroGPU)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -123001,7 +123695,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-10-24",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -123023,10 +123717,10 @@
       },
       "metrics": [
         {
-          "value": 60,
+          "value": 64,
           "kind": "hf_likes",
           "source": "Hugging Face API (AlexSinHF/Krea-2-identity-loras)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -124273,7 +124967,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2025-08-10",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -124296,10 +124990,10 @@
       },
       "metrics": [
         {
-          "value": 1419,
+          "value": 1421,
           "kind": "hf_likes",
           "source": "Hugging Face API (Asahina2K/animagine-xl-3.1)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -124552,8 +125246,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO aiEvidence: sin evidencia de uso de IA"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -124726,7 +125422,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-11-14",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -124748,10 +125444,10 @@
       },
       "metrics": [
         {
-          "value": 12,
+          "value": 70,
           "kind": "hf_likes",
           "source": "Hugging Face API (baidu/ernie-5.5-flash-preview)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -124837,7 +125533,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-12-02",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -124860,10 +125556,10 @@
       },
       "metrics": [
         {
-          "value": 58,
+          "value": 294,
           "kind": "hf_likes",
           "source": "Hugging Face API (baidu/Unlimited-SVG)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -125298,7 +125994,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-11-18",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -125320,10 +126016,10 @@
       },
       "metrics": [
         {
-          "value": 317,
+          "value": 309,
           "kind": "hf_likes",
           "source": "Hugging Face API (black-forest-labs/flux-3-image-klein)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -125406,7 +126102,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2025-11-25",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -125429,10 +126125,10 @@
       },
       "metrics": [
         {
-          "value": 9589,
+          "value": 9592,
           "kind": "hf_likes",
           "source": "Hugging Face API (black-forest-labs/FLUX.1-dev)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -125913,9 +126609,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR) | REVISIÓN urlReachable: Space no accesible"
+          "fallo temporal (2/3): RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR) | REVISIÓN urlReachable: Space no accesible"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -125983,7 +126679,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-10-22",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -126005,10 +126701,10 @@
       },
       "metrics": [
         {
-          "value": 284,
+          "value": 278,
           "kind": "hf_likes",
           "source": "Hugging Face API (briaai/Fibo-2.0-editing)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -126417,7 +127113,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-18",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -126439,10 +127135,10 @@
       },
       "metrics": [
         {
-          "value": 143,
+          "value": 125,
           "kind": "hf_likes",
           "source": "Hugging Face API (cfahlgren1/slack-moji)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -126634,7 +127330,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-11-18",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -126655,10 +127351,10 @@
       },
       "metrics": [
         {
-          "value": 1536,
+          "value": 1544,
           "kind": "hf_likes",
           "source": "Hugging Face API (CohereLabs/c4ai-command)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -126876,7 +127572,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2022-08-22",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -126897,10 +127593,10 @@
       },
       "metrics": [
         {
-          "value": 1438,
+          "value": 1441,
           "kind": "hf_likes",
           "source": "Hugging Face API (CompVis/stable-diffusion-license)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -127157,6 +127853,115 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "slug": "wan2-2-14b-cum-explosion-lora-cum4sucker",
+      "name": "Wan2.2 14B Cum explosion lora",
+      "description": {
+        "original": "generate a video from an image with a text prompt with text\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "originalLang": "en",
+        "es": "generar un vídeo de una imagen con un mensaje de texto Compruebe la referencia de configuración en https://huggingface.co/docs/hub/spaces-config-reference",
+        "en": "generate a video from an image with a text prompt with text\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "other"
+      ],
+      "tags": [
+        "gradio",
+        "mcp-server"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-07-28",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+          "url": "https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "sin palabras clave de categoría",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "modelos HF: cbensimon/WanTransformer3DModel-sm120-cu130-raa, FlutterGuyAzaza/Deepthroat_Blowjob_Wan_2_X_I2V_T2V, r3gm/RIFE",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 31,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:cumasystem/omni-videos-custom",
       "slug": "omni-video-custom-fast-motion",
       "name": "Omni Video Custom-fast-motion",
@@ -127222,7 +128027,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-08-14",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -127245,10 +128050,10 @@
       },
       "metrics": [
         {
-          "value": 124,
+          "value": 115,
           "kind": "hf_likes",
           "source": "Hugging Face API (CumaSystem/Omni-videos-custom)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -127584,7 +128389,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2025-08-15",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -127607,10 +128412,10 @@
       },
       "metrics": [
         {
-          "value": 5757,
+          "value": 5756,
           "kind": "hf_likes",
           "source": "Hugging Face API (dalle-mini/dalle-mini)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -128069,7 +128874,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-12-02",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -128091,10 +128896,10 @@
       },
       "metrics": [
         {
-          "value": 76,
+          "value": 54,
           "kind": "hf_likes",
           "source": "Hugging Face API (directedbykobyperez/YuE2-Create)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -128547,7 +129352,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-07-19",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -128570,10 +129375,10 @@
       },
       "metrics": [
         {
-          "value": 284,
+          "value": 273,
           "kind": "hf_likes",
           "source": "Hugging Face API (dream2589632147/Dream-wan2-2-fp8da-aoti-preview-2)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -128785,7 +129590,7 @@
         "discovered": "2026-11-13",
         "added": "2026-11-13",
         "sourceUpdated": "2026-11-29",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -128808,10 +129613,10 @@
       },
       "metrics": [
         {
-          "value": 19,
+          "value": 23,
           "kind": "hf_likes",
           "source": "Hugging Face API (Eclipse-Senpai/KLM-1.6-Chat)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -129133,7 +129938,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-02-06",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -129156,10 +129961,10 @@
       },
       "metrics": [
         {
-          "value": 16604,
+          "value": 16554,
           "kind": "hf_likes",
           "source": "Hugging Face API (enzostvs/deepsite)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -129579,7 +130384,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2025-05-12",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -129601,10 +130406,10 @@
       },
       "metrics": [
         {
-          "value": 1234,
+          "value": 1237,
           "kind": "hf_likes",
           "source": "Hugging Face API (fancyfeast/joy-caption-beta-one)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -129691,7 +130496,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2024-07-30",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -129714,10 +130519,10 @@
       },
       "metrics": [
         {
-          "value": 1481,
+          "value": 1480,
           "kind": "hf_likes",
           "source": "Hugging Face API (fancyfeast/joy-caption-pre-alpha)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -130148,7 +130953,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-05-23",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -130169,10 +130974,10 @@
       },
       "metrics": [
         {
-          "value": 1370,
+          "value": 1372,
           "kind": "hf_likes",
           "source": "Hugging Face API (fffiloni/CLIP-Interrogator-2)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -130495,7 +131300,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-10-27",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -130517,10 +131322,10 @@
       },
       "metrics": [
         {
-          "value": 324,
+          "value": 315,
           "kind": "hf_likes",
           "source": "Hugging Face API (FineEnvs/multi-harness-rl)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -130846,7 +131651,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-05-14",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -130868,10 +131673,10 @@
       },
       "metrics": [
         {
-          "value": 278,
+          "value": 280,
           "kind": "hf_likes",
           "source": "Hugging Face API (frogleo/Image-to-3D)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -131434,7 +132239,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-07-31",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -131460,7 +132265,7 @@
           "value": 1407,
           "kind": "hf_likes",
           "source": "Hugging Face API (gokaygokay/FLUX-Prompt-Generator)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -131549,6 +132354,7 @@
         "en": []
       },
       "related": [
+        "huggingface:ace-music/ace-music-v1-flash",
         "curated:elevenlabs.io"
       ],
       "dates": {
@@ -131663,7 +132469,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -131686,10 +132492,10 @@
       },
       "metrics": [
         {
-          "value": 20,
+          "value": 220,
           "kind": "hf_likes",
           "source": "Hugging Face API (google/cellgemma)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -132199,6 +133005,117 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:haraberget/suno-api-v5-5",
+      "slug": "suno-api-lyrics-and-song-generation-2026",
+      "name": "SUNO API - Lyrics and Song Generation - 2026",
+      "description": {
+        "original": "",
+        "originalLang": "unknown",
+        "es": null,
+        "en": null,
+        "status": {
+          "es": "pending",
+          "en": "pending"
+        }
+      },
+      "categories": [
+        "audio-music"
+      ],
+      "tags": [
+        "gradio"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/haraberget/SUNO-API-V5-5",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "haraberget/suno-api-v5-5",
+          "url": "https://huggingface.co/spaces/haraberget/SUNO-API-V5-5",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:haraberget/suno-api-v5-5",
+        "description": "Hugging Face: short_description",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "audio-music: song",
+        "pricing": "sin evidencia de precio",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 5,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (haraberget/SUNO-API-V5-5)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": false,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": false,
+          "languageSupported": false,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [
+          "REVISIÓN aiEvidence: no se pudo obtener texto suficiente para verificar el uso de IA",
+          "REVISIÓN descriptionSufficient: descripción insuficiente (0 caracteres)",
+          "REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:harness-hub/harness-lens",
       "slug": "harness-lens",
       "name": "Harness Lens",
@@ -132362,7 +133279,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2025-04-09",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -132385,10 +133302,10 @@
       },
       "metrics": [
         {
-          "value": 3578,
+          "value": 3589,
           "kind": "hf_likes",
           "source": "Hugging Face API (hexgrad/Kokoro-TTS)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -132943,7 +133860,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-10",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -132965,10 +133882,10 @@
       },
       "metrics": [
         {
-          "value": 9,
+          "value": 10,
           "kind": "hf_likes",
           "source": "Hugging Face API (gertelrina/aadd-audio-degradation-detection)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -133379,7 +134296,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-13",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -133401,10 +134318,10 @@
       },
       "metrics": [
         {
-          "value": 24,
+          "value": 25,
           "kind": "hf_likes",
           "source": "Hugging Face API (hugging-apps/haru-4b)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -133601,8 +134518,8 @@
       "dates": {
         "discovered": "2026-11-06",
         "added": "2026-11-06",
-        "sourceUpdated": "2026-08-26",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -133624,10 +134541,10 @@
       },
       "metrics": [
         {
-          "value": 245,
+          "value": 170,
           "kind": "hf_likes",
           "source": "Hugging Face API (hugging-apps/minimax-h3-flashgen-4step)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -133709,8 +134626,8 @@
       "dates": {
         "discovered": "2026-11-24",
         "added": "2026-11-24",
-        "sourceUpdated": "2026-11-14",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -133727,15 +134644,15 @@
         "platforms": "web: Hugging Face Space (aplicación web alojada)",
         "categories": "sin palabras clave de categoría",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "ai, modelos HF: akatz-ai/MiniMax-H3-Character-Swap-LoRA, akhaliq/MiniMax-H3-Image-Character-Swap, MiniMaxAI/MiniMax-H3-Image",
+        "aiEvidence": "ai, modelos HF: akatz-ai/MiniMax-H3-Character-Swap-LoRA, akhaliq/MiniMax-H3-Image-Character-Swap, hfmlsoc/ncii-prompt-guard-3c",
         "worksEvidence": "Space en ejecución"
       },
       "metrics": [
         {
-          "value": 14,
+          "value": 18,
           "kind": "hf_likes",
           "source": "Hugging Face API (hugging-apps/minimax-h3-image-character-swap)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -134283,9 +135200,9 @@
         "github:memfreeme/memfree",
         "github:win4r/aisuperdomain",
         "github:daveschumaker/artbot-for-stable-diffusion",
+        "huggingface:weikaih/blip-3d",
         "github:aientech/dossier",
-        "github:linbei0/ecomgen",
-        "github:beautifulrem/forge-neo-remi"
+        "github:linbei0/ecomgen"
       ],
       "dates": {
         "discovered": "2026-11-25",
@@ -134839,7 +135756,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-11-29",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -134865,7 +135782,7 @@
           "value": 8,
           "kind": "hf_likes",
           "source": "Hugging Face API (ibm-granite/granite-vision-5.0-4b)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -134949,7 +135866,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-10-20",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -134975,7 +135892,7 @@
           "value": 10,
           "kind": "hf_likes",
           "source": "Hugging Face API (ibm-granite/LLMON-Attention-Visualization)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -135865,7 +136782,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-12-02",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -135891,7 +136808,7 @@
           "value": 24,
           "kind": "hf_likes",
           "source": "Hugging Face API (istupakov/onnx-asr)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -136315,7 +137232,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-07-14",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -136338,10 +137255,10 @@
       },
       "metrics": [
         {
-          "value": 1450,
+          "value": 1446,
           "kind": "hf_likes",
           "source": "Hugging Face API (jamesliu1217/EasyControl_Ghibli)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -136656,7 +137573,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2025-10-30",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -136678,10 +137595,10 @@
       },
       "metrics": [
         {
-          "value": 11344,
+          "value": 11349,
           "kind": "hf_likes",
           "source": "Hugging Face API (jbilcke-hf/ai-comic-factory)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -137441,7 +138358,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-08-14",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -137463,10 +138380,10 @@
       },
       "metrics": [
         {
-          "value": 282,
+          "value": 285,
           "kind": "hf_likes",
           "source": "Hugging Face API (JonathanColetti/Qwen3.8-27B-Uncensored-Demo)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -137556,7 +138473,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2026-04-13",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -137579,10 +138496,10 @@
       },
       "metrics": [
         {
-          "value": 1501,
+          "value": 1510,
           "kind": "hf_likes",
           "source": "Hugging Face API (k2-fsa/OmniVoice)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -138190,6 +139107,121 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:ksyja/minimax-h3-4step-dmad",
+      "slug": "minimax-h3-turbo-lora-s-ksyja",
+      "name": "minimax h3 turbo + lora's",
+      "description": {
+        "original": "Video generation with a synchronized soundtrack\n\nJoint video and soundtrack out of a single denoising pass, at bfloat16 with no quantization anywhere.",
+        "originalLang": "en",
+        "es": "Generación de vídeo con una banda sonora sincronizada Vídeo conjunto y banda sonora de un solo pase denoizante, en bfloat16 sin cuarentena en cualquier lugar.",
+        "en": "Video generation with a synchronized soundtrack\n\nJoint video and soundtrack out of a single denoising pass, at bfloat16 with no quantization anywhere.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "video-generation"
+      ],
+      "tags": [
+        "gradio"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/KSYJA/Minimax-H3-4STEP-DMAD",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "huggingface:hikaridawn/codecopsd-h3-ref2va",
+        "huggingface:dream2589632147/dream-wan2-2-fp8da-aoti-preview-2",
+        "huggingface:linoyts/fastframes-s-live",
+        "huggingface:daankular/h3eros",
+        "huggingface:wank3r/h3eros",
+        "github:tristmeister/heiss-ui"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-11-17",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "ksyja/minimax-h3-4step-dmad",
+          "url": "https://huggingface.co/spaces/KSYJA/Minimax-H3-4STEP-DMAD",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:ksyja/minimax-h3-4step-dmad",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "video-generation: video generation",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "readme:transformer, modelos HF: hfmlsoc/ncii-light-guard-v01, KSYJA/Harder, KSYJA/X-V4",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 25,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (KSYJA/Minimax-H3-4STEP-DMAD)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:kulkas2pintu/kv-i2v",
       "slug": "kv-image-to-clip",
       "name": "KV Image to Clip",
@@ -138512,9 +139544,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+          "fallo temporal (2/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -138622,8 +139654,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -138684,7 +139718,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-04-01",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -138706,10 +139740,10 @@
       },
       "metrics": [
         {
-          "value": 10231,
+          "value": 10233,
           "kind": "hf_likes",
           "source": "Hugging Face API (Kwai-Kolors/Kolors-Virtual-Try-On)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -139161,7 +140195,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-06-15",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -139183,10 +140217,10 @@
       },
       "metrics": [
         {
-          "value": 1642,
+          "value": 1649,
           "kind": "hf_likes",
           "source": "Hugging Face API (Lightricks/ltx-video-distilled)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -140357,8 +141391,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -140878,7 +141914,7 @@
         "discovered": "2026-11-24",
         "added": "2026-11-24",
         "sourceUpdated": "2026-11-26",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -140900,10 +141936,10 @@
       },
       "metrics": [
         {
-          "value": 21,
+          "value": 29,
           "kind": "hf_likes",
           "source": "Hugging Face API (mehdi-hf/tiny-ava-demo)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -141439,7 +142475,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2026-11-02",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -141464,7 +142500,7 @@
           "value": 32,
           "kind": "hf_likes",
           "source": "Hugging Face API (ML-Intern-lab/weight-space-programming-demo)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -142120,7 +143156,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2025-05-17",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -142143,10 +143179,10 @@
       },
       "metrics": [
         {
-          "value": 1573,
+          "value": 1574,
           "kind": "hf_likes",
           "source": "Hugging Face API (multimodalart/flux-lora-the-explorer)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -142457,7 +143493,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2025-07-07",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -142479,10 +143515,10 @@
       },
       "metrics": [
         {
-          "value": 1635,
+          "value": 1637,
           "kind": "hf_likes",
           "source": "Hugging Face API (multimodalart/wan2-1-fast)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -142568,7 +143604,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2026-06-26",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -142590,10 +143626,10 @@
       },
       "metrics": [
         {
-          "value": 145,
+          "value": 156,
           "kind": "hf_likes",
           "source": "Hugging Face API (mxderncultxre/Gemma4-31b-uncensored-assistant)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -142679,7 +143715,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2025-08-21",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -142702,10 +143738,10 @@
       },
       "metrics": [
         {
-          "value": 4167,
+          "value": 4182,
           "kind": "hf_likes",
           "source": "Hugging Face API (nanotron/ultrascale-playbook)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -142903,7 +143939,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-12",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -142929,7 +143965,7 @@
           "value": 14,
           "kind": "hf_likes",
           "source": "Hugging Face API (nathanael-fijalkow/chess-post-training)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -143011,8 +144047,8 @@
       "dates": {
         "discovered": "2026-11-13",
         "added": "2026-11-13",
-        "sourceUpdated": "2026-11-13",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-10",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -143034,10 +144070,10 @@
       },
       "metrics": [
         {
-          "value": 5,
+          "value": 6,
           "kind": "hf_likes",
           "source": "Hugging Face API (ngocdang83/HachimiMT-demo)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -143704,7 +144740,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-11-17",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -143726,10 +144762,10 @@
       },
       "metrics": [
         {
-          "value": 69,
+          "value": 68,
           "kind": "hf_likes",
           "source": "Hugging Face API (nvidia/nemotron-transcribe)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -144984,6 +146020,115 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "slug": "wan2-2-14b-cum-explosion-lora-pingolito8",
+      "name": "Wan2.2 14B Cum explosion lora",
+      "description": {
+        "original": "generate a video from an image with a text prompt with text\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "originalLang": "en",
+        "es": "generar un vídeo de una imagen con un mensaje de texto Compruebe la referencia de configuración en https://huggingface.co/docs/hub/spaces-config-reference",
+        "en": "generate a video from an image with a text prompt with text\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "other"
+      ],
+      "tags": [
+        "gradio",
+        "mcp-server"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-04",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+          "url": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "sin palabras clave de categoría",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "modelos HF: cbensimon/WanTransformer3DModel-sm120-cu130-raa, crimbibly/heavypour2, r3gm/RIFE",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 13,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle)",
+          "at": "2026-12-11"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:pliny-the-prompter/obliteratus",
       "slug": "obliteratus",
       "name": "OBLITERATUS",
@@ -145608,7 +146753,7 @@
         "discovered": "2026-11-24",
         "added": "2026-11-24",
         "sourceUpdated": "2026-10-31",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -145631,10 +146776,10 @@
       },
       "metrics": [
         {
-          "value": 54,
+          "value": 53,
           "kind": "hf_likes",
           "source": "Hugging Face API (prithivMLmods/flux-3-image-klein-loras-fast)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -145718,7 +146863,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -145741,10 +146886,10 @@
       },
       "metrics": [
         {
-          "value": 967,
+          "value": 960,
           "kind": "hf_likes",
           "source": "Hugging Face API (prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -145937,8 +147082,8 @@
       "dates": {
         "discovered": "2026-11-13",
         "added": "2026-11-13",
-        "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -145964,7 +147109,7 @@
           "value": 13,
           "kind": "hf_likes",
           "source": "Hugging Face API (prithivMLmods/VLM-Parsing)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -146221,8 +147366,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -148430,7 +149577,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-03-19",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -148452,10 +149599,10 @@
       },
       "metrics": [
         {
-          "value": 77,
+          "value": 71,
           "kind": "hf_likes",
           "source": "Hugging Face API (silveroxides/dlss-5-anything-w-prompt)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -149562,7 +150709,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": "2026-11-09",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -149584,10 +150731,10 @@
       },
       "metrics": [
         {
-          "value": 18,
+          "value": 17,
           "kind": "hf_likes",
           "source": "Hugging Face API (tarfandoon/harraf)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -149784,7 +150931,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-05-22",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -149807,10 +150954,10 @@
       },
       "metrics": [
         {
-          "value": 1613,
+          "value": 1616,
           "kind": "hf_likes",
           "source": "Hugging Face API (TencentARC/InstantMesh)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -150245,7 +151392,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": "2026-07-18",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -150271,7 +151418,7 @@
           "value": 13,
           "kind": "hf_likes",
           "source": "Hugging Face API (thomas123FU2/uncensoredAI)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -150462,7 +151609,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-05-23",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -150484,10 +151631,10 @@
       },
       "metrics": [
         {
-          "value": 1540,
+          "value": 1541,
           "kind": "hf_likes",
           "source": "Hugging Face API (timbrooks/instruct-pix2pix)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -150804,7 +151951,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2026-11-16",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -150826,10 +151973,10 @@
       },
       "metrics": [
         {
-          "value": 136,
+          "value": 137,
           "kind": "hf_likes",
           "source": "Hugging Face API (townbox/ava)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -152066,7 +153213,7 @@
         "discovered": "2026-11-18",
         "added": "2026-11-18",
         "sourceUpdated": "2026-11-17",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -152088,10 +153235,10 @@
       },
       "metrics": [
         {
-          "value": 41,
+          "value": 44,
           "kind": "hf_likes",
           "source": "Hugging Face API (victor/LongCat-Video-Avatar-1.6)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -152788,8 +153935,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -153220,6 +154369,123 @@
           "kind": "hf_likes",
           "source": "Hugging Face API (webml-community/Qwen4-WebGPU)",
           "at": "2026-12-05"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "huggingface:weikaih/blip-3d",
+      "slug": "blip-3d",
+      "name": "BLIP-3D",
+      "description": {
+        "original": "Image, multi-view and text to 3D with PBR materials\n\nWeikai Huang 1,4,* , An Yan 4 , Luyu Yang 4 , Jieyu Zhang 1 , Ziqi Ma 2 , Sijun Li 1 , Jared Darlington 1 , Hongqiao Chen 2 , Bohao Chen 1 , Chenhao Zheng 1,4 , Letian Zhang 4 , Silvio Savarese 4 , Georgia Gkioxari 2 , Zhongzheng Ren 3 , Ranjay Krishna 1 , Zeyuan Chen 4 , Ran Xu 4",
+        "originalLang": "en",
+        "es": null,
+        "en": "Image, multi-view and text to 3D with PBR materials\n\nWeikai Huang 1,4,* , An Yan 4 , Luyu Yang 4 , Jieyu Zhang 1 , Ziqi Ma 2 , Sijun Li 1 , Jared Darlington 1 , Hongqiao Chen 2 , Bohao Chen 1 , Chenhao Zheng 1,4 , Letian Zhang 4 , Silvio Savarese 4 , Georgia Gkioxari 2 , Zhongzheng Ren 3 , Ranjay Krishna 1 , Zeyuan Chen 4 , Ran Xu 4",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "research"
+      ],
+      "tags": [
+        "gradio",
+        "3d-generation",
+        "o-voxel"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/weikaih/BLIP-3D",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:win4r/aisuperdomain",
+        "github:strelov1/freehire",
+        "huggingface:eclipse-senpai/klm-1.6-chat",
+        "huggingface:eclipse-senpai/klm-1.6-chat-preview",
+        "github:librechat-ai/librechat",
+        "github:learningcircuit/local-deep-research"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": "2026-12-08",
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "weikaih/blip-3d",
+          "url": "https://huggingface.co/spaces/weikaih/BLIP-3D",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:weikaih/blip-3d",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "research: arxiv",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "modelos HF: BAAI/Uni3D, camenduru/dinov3-vitl16-pretrain-lvd1689m, H-EmbodVis/ROAD",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 9,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (weikaih/BLIP-3D)",
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -154135,7 +155401,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": "2023-06-05",
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -154157,10 +155423,10 @@
       },
       "metrics": [
         {
-          "value": 1491,
+          "value": 1492,
           "kind": "hf_likes",
           "source": "Hugging Face API (ysharma/ChatGPT4)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -154247,8 +155513,8 @@
       "dates": {
         "discovered": "2026-11-04",
         "added": "2026-11-04",
-        "sourceUpdated": "2026-11-30",
-        "lastVerified": "2026-12-02",
+        "sourceUpdated": "2026-12-09",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-11-24"
       },
       "sources": [
@@ -154269,10 +155535,10 @@
       },
       "metrics": [
         {
-          "value": 3810,
+          "value": 630,
           "kind": "hf_likes",
           "source": "Hugging Face API (YuyaoTechnology/MatterSeek)",
-          "at": "2026-12-02"
+          "at": "2026-12-11"
         }
       ],
       "validation": {
@@ -154568,7 +155834,7 @@
       },
       "screenshots": [
         {
-          "url": "https://affogato.ai/og?title=Your+AI+creative+suite.+No+crew.+No+set.+No+shoot.&media=1",
+          "url": "https://affogato.ai/og?title=Your+story.+Hyper-real+humans.&media=1",
           "origin": "official-og-image",
           "alt": "Affogato"
         }
@@ -154588,7 +155854,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -154606,7 +155872,7 @@
         "platforms": "sin evidencia",
         "categories": "sin palabras clave de categoría",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "ai, readme:gpt, readme:chatgpt, readme:openai, readme:claude, readme:gemini",
+        "aiEvidence": "ai, readme:gpt, readme:chatgpt, readme:claude",
         "worksEvidence": "sitio/demo accesible"
       },
       "metrics": [],
@@ -154803,7 +156069,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -155012,7 +156278,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -155111,7 +156377,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -155268,10 +156534,10 @@
       "slug": "ai2sql",
       "name": "AI2sql",
       "description": {
-        "original": "AI2SQL turns plain English into SQL on your real schema (text to SQL) for MySQL, PostgreSQL and SQL Server. Free to try; Claude and ChatGPT can query it over MCP.",
+        "original": "AI2SQL is an AI SQL assistant and SQL query builder that turns plain English into SQL on your real MySQL, PostgreSQL or SQL Server schema. Free to try.",
         "originalLang": "en",
-        "es": "AI2SQL convierte el inglés en SQL en su esquema real (texto a SQL) para MySQL, PostgreSQL y SQL Server. Gratis para probar; Claude y ChatGPT pueden consultarlo sobre MCP.",
-        "en": "AI2SQL turns plain English into SQL on your real schema (text to SQL) for MySQL, PostgreSQL and SQL Server. Free to try; Claude and ChatGPT can query it over MCP.",
+        "es": "AI2SQL es un asistente IA SQL y constructor de consultas SQL que convierte el inglés sencillo en SQL en su esquema real MySQL, PostgreSQL o SQL Server. Libre de intentarlo.",
+        "en": "AI2SQL is an AI SQL assistant and SQL query builder that turns plain English into SQL on your real MySQL, PostgreSQL or SQL Server schema. Free to try.",
         "status": {
           "es": "machine",
           "en": "original"
@@ -155324,8 +156590,8 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
-        "lastChangeDetected": "2026-12-02"
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": "2026-12-11"
       },
       "sources": [
         {
@@ -155341,7 +156607,7 @@
         "urls.official": "sitio oficial",
         "platforms": "sin evidencia",
         "offline": "texto: \"work offline\"",
-        "categories": "data-analysis: text to sql, sql",
+        "categories": "data-analysis: sql",
         "pricing": "sin evidencia de precio",
         "aiEvidence": "chatgpt, claude",
         "worksEvidence": "sitio/demo accesible"
@@ -155351,11 +156617,11 @@
         "status": "review",
         "checks": {
           "identifiableSource": true,
-          "aiEvidence": true,
+          "aiEvidence": false,
           "isTool": true,
           "notLibrary": true,
           "urlReachable": true,
-          "appEvidence": false,
+          "appEvidence": true,
           "worksEvidence": true,
           "descriptionSufficient": true,
           "languageSupported": true,
@@ -155364,7 +156630,7 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
+          "RECHAZO aiEvidence: sin evidencia de uso de IA",
           "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
         "consecutiveFailures": 0
@@ -155637,7 +156903,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -156509,9 +157775,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (11/3): sitio oficial devuelve 404"
+          "fallo temporal (12/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 11
+        "consecutiveFailures": 12
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -156782,7 +158048,7 @@
         "discovered": "2026-11-24",
         "added": "2026-11-24",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -156893,7 +158159,7 @@
         "discovered": "2026-11-13",
         "added": "2026-11-13",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -157027,9 +158293,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): sitio oficial devuelve 404"
+          "fallo temporal (24/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -157522,7 +158788,7 @@
         "discovered": "2026-11-09",
         "added": "2026-11-09",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -157723,7 +158989,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -158968,7 +160234,7 @@
         "discovered": "2026-11-13",
         "added": "2026-11-13",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -159103,9 +160369,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (37/3): sitio oficial devuelve 404"
+          "fallo temporal (38/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 37
+        "consecutiveFailures": 38
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -161168,7 +162434,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -161489,7 +162755,7 @@
         "discovered": "2026-11-24",
         "added": "2026-11-24",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -162220,7 +163486,7 @@
         "discovered": "2026-11-04",
         "added": "2026-11-04",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": "2026-12-02"
       },
       "sources": [
@@ -162985,7 +164251,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -163326,9 +164592,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (7/3): sitio oficial devuelve 404"
+          "fallo temporal (8/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 7
+        "consecutiveFailures": 8
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -163915,7 +165181,7 @@
         "discovered": "2026-12-02",
         "added": "2026-12-02",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-02",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -163941,7 +165207,7 @@
         "status": "review",
         "checks": {
           "identifiableSource": true,
-          "aiEvidence": true,
+          "aiEvidence": false,
           "isTool": true,
           "notLibrary": true,
           "urlReachable": true,
@@ -163954,6 +165220,7 @@
           "hasName": true
         },
         "reasons": [
+          "RECHAZO aiEvidence: sin evidencia de uso de IA",
           "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
           "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
@@ -166280,9 +167547,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (32/3): sitio oficial devuelve 404"
+          "fallo temporal (33/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 32
+        "consecutiveFailures": 33
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -168284,9 +169551,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+          "fallo temporal (2/3): REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -171248,9 +172515,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (7/3): sitio oficial devuelve 404"
+          "fallo temporal (8/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 7
+        "consecutiveFailures": 8
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -174336,9 +175603,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): sitio oficial: HTTP 402"
+          "fallo temporal (10/3): sitio oficial: HTTP 402"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -175902,9 +177169,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (9/3): sitio oficial: HTTP 402"
+          "fallo temporal (10/3): sitio oficial: HTTP 402"
         ],
-        "consecutiveFailures": 9
+        "consecutiveFailures": 10
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -176700,7 +177967,7 @@
         "discovered": "2026-11-12",
         "added": "2026-11-12",
         "sourceUpdated": null,
-        "lastVerified": "2026-11-30",
+        "lastVerified": "2026-12-11",
         "lastChangeDetected": null
       },
       "sources": [
@@ -178123,6 +179390,114 @@
       "affiliateUrl": null
     },
     {
+      "id": "web:portialabs.ai",
+      "slug": "portia-ai",
+      "name": "Portia AI",
+      "description": {
+        "original": "Rezonant captures product intent and carries it all the way through tasks, agents, and shipped code.",
+        "originalLang": "en",
+        "es": "Rezonant captura la intención del producto y lo lleva todo el camino a través de tareas, agentes y código enviado.",
+        "en": "Rezonant captures product intent and carries it all the way through tasks, agents, and shipped code.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "other"
+      ],
+      "tags": [],
+      "platforms": [],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": "https://rezonant.app/",
+        "github": null,
+        "huggingface": null,
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://rezonant.app/apple-touch-icon.png",
+        "origin": "official-favicon"
+      },
+      "screenshots": [
+        {
+          "url": "https://rezonant.app/rezonant-logo-opengraph.png",
+          "origin": "official-og-image",
+          "alt": "Portia AI"
+        }
+      ],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": null,
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "awesome-list",
+          "externalId": "portialabs.ai",
+          "url": "https://www.portialabs.ai/",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "awesome-list:portialabs.ai",
+        "description": "sitio oficial: meta description",
+        "urls.official": "sitio oficial",
+        "platforms": "sin evidencia",
+        "categories": "sin palabras clave de categoría",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "ai, agents",
+        "worksEvidence": "sitio/demo accesible"
+      },
+      "metrics": [],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "urlReachable": true,
+          "appEvidence": false,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": false,
+          "categoryEvidence": true,
+          "hasName": true
+        },
+        "reasons": [
+          "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
+          "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "web:portkey.ai",
       "slug": "portkey",
       "name": "Portkey",
@@ -178216,6 +179591,121 @@
           "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
           "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "web:predictionguard.com",
+      "slug": "prediction-guard",
+      "name": "Prediction Guard",
+      "description": {
+        "original": "Operational control of every AI agent action. A self-hosted, sovereign AI control plane that enforces NIST and OWASP-aligned runtime controls and governance requirements inside your boundary.",
+        "originalLang": "en",
+        "es": "Control operativo de cada acción de agente de inteligencia artificial. Un self-hosted, plano de control de inteligencia artificial soberano que impone controles de tiempo de ejecución alineados por NIST y OWASP y requisitos de gobernanza dentro de su límite.",
+        "en": "Operational control of every AI agent action. A self-hosted, sovereign AI control plane that enforces NIST and OWASP-aligned runtime controls and governance requirements inside your boundary.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "automation",
+        "local-ai"
+      ],
+      "tags": [],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": "https://predictionguard.com/",
+        "github": null,
+        "huggingface": null,
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://predictionguard.com/hubfs/favicon%20(Docs).png",
+        "origin": "official-favicon"
+      },
+      "screenshots": [
+        {
+          "url": "https://predictionguard.com/hubfs/Screenshot%202026-09-14%20at%2012.11.51%20PM.png",
+          "origin": "official-og-image",
+          "alt": "Prediction Guard"
+        }
+      ],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:agenta-ai/agenta",
+        "github:agentes-chat/agentes-chat",
+        "github:mixpeek/amux",
+        "github:mintplex-labs/anything-llm",
+        "github:iflytek/astron-rpa",
+        "github:rookiestar28/comfyui-rookieui"
+      ],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": null,
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "awesome-list",
+          "externalId": "predictionguard.com",
+          "url": "https://www.predictionguard.com/",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "awesome-list:predictionguard.com",
+        "description": "sitio oficial: meta description",
+        "urls.official": "sitio oficial",
+        "platforms": "web: descripción: interfaz web",
+        "categories": "automation: ai agent, readme:ai agents, readme:agentic | local-ai: self-hosted",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "ai, llm, agent",
+        "worksEvidence": "sitio/demo accesible"
+      },
+      "metrics": [],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "hasName": true
+        },
+        "reasons": [],
         "consecutiveFailures": 0
       },
       "sponsored": false,
@@ -180031,9 +181521,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): sitio oficial devuelve 404"
+          "fallo temporal (11/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -182452,9 +183942,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): sitio oficial devuelve 404"
+          "fallo temporal (31/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -182653,6 +184143,111 @@
         },
         "reasons": [
           "RECHAZO aiEvidence: sin evidencia de uso de IA",
+          "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
+          "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "web:status.portkey.ai",
+      "slug": "openai-downtime-monitor",
+      "name": "OpenAI Downtime Monitor",
+      "description": {
+        "original": "Welcome to Portkey status page for real-time and historical data on system performance.",
+        "originalLang": "en",
+        "es": "Bienvenidos a la página de estado de Portkey para datos históricos y en tiempo real sobre el rendimiento del sistema.",
+        "en": "Welcome to Portkey status page for real-time and historical data on system performance.",
+        "status": {
+          "es": "machine",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "other"
+      ],
+      "tags": [],
+      "platforms": [],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": "https://status.portkey.ai/",
+        "github": null,
+        "huggingface": null,
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [
+        {
+          "url": "https://status.portkey.ai/assets/status_pages/og_wl_operational-6028a588.png",
+          "origin": "official-og-image",
+          "alt": "OpenAI Downtime Monitor"
+        }
+      ],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2026-12-11",
+        "added": "2026-12-11",
+        "sourceUpdated": null,
+        "lastVerified": "2026-12-11",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "awesome-list",
+          "externalId": "status.portkey.ai",
+          "url": "https://status.portkey.ai/",
+          "retrievedAt": "2026-12-11"
+        }
+      ],
+      "provenance": {
+        "name": "awesome-list:status.portkey.ai",
+        "description": "sitio oficial: meta description",
+        "urls.official": "sitio oficial",
+        "platforms": "sin evidencia",
+        "categories": "sin palabras clave de categoría",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "llm, openai",
+        "worksEvidence": "sitio/demo accesible"
+      },
+      "metrics": [],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "urlReachable": true,
+          "appEvidence": false,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": false,
+          "categoryEvidence": true,
+          "hasName": true
+        },
+        "reasons": [
           "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
           "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],

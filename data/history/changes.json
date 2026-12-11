@@ -2,106 +2,6 @@
   "events": [
     {
       "date": "2026-11-03",
-      "id": "github:liuda30201/ai-coding",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:divagr18/qwenputer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:oliver-kriska/claude-elixir-phoenix",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:hainrixz/the-architect",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:hevnsnt/cvengine",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:alejandros17487/ai-jailbreaks",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:zhikunqingtao/zhikuncode",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:memtensor/memt-1.0",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:jmanico/grim-prompter",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:innei/ryugi",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:junwan666/astrbot-for-android",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:see-sol-lab/deepseekgui",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:mix1009/model-keyword",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:rtora/munorai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:rabbittux/purrge",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:saos-3624/dsh-see-now",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:evolink-ai/gpt-image-2.5-for-e-commerce",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:alignbase/sunpeak",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:nerverdevs/nervecenter",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:christos-antono/npctalk",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
       "id": "github:eren23/openflipbook",
       "type": "review"
     },
@@ -12690,6 +12590,124 @@
         "description.original",
         "categories"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:3441293738/creatorhub",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:manmay01-bug/local-llm-chat-ui",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:itsflownium/mercury-hermes-rust-rewrite",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:horace-maxwell/factpack",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:ksyja/minimax-h3-4step-dmad",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:ace-music/ace-music-v1-flash",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:weikaih/blip-3d",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "huggingface:haraberget/suno-api-v5-5",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "web:portialabs.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "web:predictionguard.com",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "web:status.portkey.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:jhlee0409/omnilogue",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:josssphzhou/poki",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:openbyteinc/quantdinger",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:opensec-git/pi-bolt",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:phineas1500/onhand",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:pionxzh/chatgpt-exporter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": "github:sadami3066/sora",
+      "type": "unpublished"
     }
   ]
 }

@@ -2137,6 +2137,57 @@
         }
       },
       "sourceErrors": {}
+    },
+    {
+      "startedAt": "2026-12-11T23:41:22.417Z",
+      "finishedAt": "2026-12-11T23:51:18.710Z",
+      "ok": true,
+      "dryRun": false,
+      "discovered": 68,
+      "admitted": 9,
+      "review": 4,
+      "rejected": 29,
+      "duplicates": 26,
+      "deferred": 0,
+      "reverified": 178,
+      "updated": 6,
+      "unpublished": 1,
+      "publishedTotal": 612,
+      "translationsDone": 12,
+      "translationsFailed": 77,
+      "translationsPending": 0,
+      "githubRateRemaining": 4937,
+      "perSource": {
+        "github": {
+          "candidates": 41,
+          "admitted": 3,
+          "review": 1,
+          "rejected": 11,
+          "duplicates": 26
+        },
+        "huggingface": {
+          "candidates": 8,
+          "admitted": 5,
+          "review": 1,
+          "rejected": 2,
+          "duplicates": 0
+        },
+        "curated": {
+          "candidates": 14,
+          "admitted": 0,
+          "review": 0,
+          "rejected": 14,
+          "duplicates": 0
+        },
+        "awesome-list": {
+          "candidates": 5,
+          "admitted": 1,
+          "review": 2,
+          "rejected": 2,
+          "duplicates": 0
+        }
+      },
+      "sourceErrors": {}
     }
   ]
 }
