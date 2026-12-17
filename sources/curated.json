@@ -23,6 +23,7 @@
     { "name": "Luma Dream Machine", "url": "https://lumalabs.ai/dream-machine", "categories": ["video-generation", "image-generation"], "webApp": true, "platforms": ["ios"] },
     { "name": "HeyGen", "url": "https://www.heygen.com/", "categories": ["video-generation", "marketing"], "webApp": true, "pricingUrl": "https://www.heygen.com/pricing" },
     { "name": "Synthesia", "url": "https://www.synthesia.io/", "categories": ["video-generation", "business"], "webApp": true, "pricingUrl": "https://www.synthesia.io/pricing" },
+    { "name": "SpokesX", "url": "https://www.spokesx.com/", "categories": ["video-generation", "marketing"], "webApp": true, "pricingUrl": "https://www.spokesx.com/pricing" },
     { "name": "Descript", "url": "https://www.descript.com/", "categories": ["video-editing", "audio-music", "voice-transcription"], "webApp": true, "platforms": ["windows", "macos"], "pricingUrl": "https://www.descript.com/pricing" },
     { "name": "CapCut", "url": "https://www.capcut.com/", "categories": ["video-editing"], "webApp": true, "platforms": ["windows", "macos", "android", "ios"] },
     { "name": "OpusClip", "url": "https://www.opus.pro/", "categories": ["video-editing", "marketing"], "webApp": true, "pricingUrl": "https://www.opus.pro/pricing" },
