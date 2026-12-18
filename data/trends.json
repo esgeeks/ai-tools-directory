@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
+    {
+      "id": "github:el4cteo/rust-blender-mcp",
+      "kind": "github_stars",
+      "delta": 938,
+      "from": 655,
+      "to": 1593,
+      "days": 11,
+      "rate": 35.32712376855587
+    },
     {
       "id": "github:beautifulrem/forge-neo-remi",
       "kind": "github_stars",
@@ -57,6 +66,15 @@
       "rate": 10.454553883393002
     },
     {
+      "id": "github:frigadehq/yogurt",
+      "kind": "github_stars",
+      "delta": 679,
+      "from": 4342,
+      "to": 5021,
+      "days": 11,
+      "rate": 10.24562859381168
+    },
+    {
       "id": "github:microsoft/tokeneconomizer",
       "kind": "github_stars",
       "delta": 932,
@@ -64,6 +82,15 @@
       "to": 9295,
       "days": 12,
       "rate": 10.16109397349239
+    },
+    {
+      "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
+      "kind": "hf_likes",
+      "delta": 107,
+      "from": 62,
+      "to": 169,
+      "days": 12,
+      "rate": 10.110549652996827
     },
     {
       "id": "huggingface:trl-lib/trl-recipes",
@@ -100,6 +127,15 @@
       "to": 12016,
       "days": 11,
       "rate": 7.977024534065013
+    },
+    {
+      "id": "huggingface:ekam/libra-tts",
+      "kind": "hf_likes",
+      "delta": 67,
+      "from": 43,
+      "to": 110,
+      "days": 12,
+      "rate": 6.947576354693849
     },
     {
       "id": "github:anil-matcha/open-generative-ai",
@@ -181,42 +217,6 @@
       "to": 10859,
       "days": 11,
       "rate": 4.210542672083238
-    },
-    {
-      "id": "github:javis603/token-monitor",
-      "kind": "github_stars",
-      "delta": 254,
-      "from": 4105,
-      "to": 4359,
-      "days": 11,
-      "rate": 3.9404716070746213
-    },
-    {
-      "id": "github:comfy-org/comfyui",
-      "kind": "github_stars",
-      "delta": 1440,
-      "from": 149907,
-      "to": 151347,
-      "days": 11,
-      "rate": 3.718597049473276
-    },
-    {
-      "id": "github:n1neman/sapper-v2",
-      "kind": "github_stars",
-      "delta": 178,
-      "from": 2897,
-      "to": 3075,
-      "days": 11,
-      "rate": 3.2789133078641517
-    },
-    {
-      "id": "github:can1357/oh-my-pi",
-      "kind": "github_stars",
-      "delta": 650,
-      "from": 40564,
-      "to": 41214,
-      "days": 11,
-      "rate": 3.2253397902690293
     }
   ]
 }
