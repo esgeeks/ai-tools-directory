@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -19,6 +19,15 @@
       "to": 4038,
       "days": 11,
       "rate": 33.9889794497873
+    },
+    {
+      "id": "huggingface:coherelabs/cohere-transcribe-2.0",
+      "kind": "hf_likes",
+      "delta": 172,
+      "from": 13,
+      "to": 185,
+      "days": 12,
+      "rate": 21.669963119195693
     },
     {
       "id": "huggingface:webml-community/qwen4-webgpu",
@@ -55,15 +64,6 @@
       "to": 4592,
       "days": 11,
       "rate": 10.975912161332166
-    },
-    {
-      "id": "github:jackwener/opencli",
-      "kind": "github_stars",
-      "delta": 1860,
-      "from": 31603,
-      "to": 33463,
-      "days": 11,
-      "rate": 10.454553883393002
     },
     {
       "id": "github:frigadehq/yogurt",
@@ -201,15 +201,6 @@
       "rate": 4.752258911055799
     },
     {
-      "id": "github:cattmonkey/chaosintelligence",
-      "kind": "github_stars",
-      "delta": 89,
-      "from": 383,
-      "to": 472,
-      "days": 11,
-      "rate": 4.2770670488566935
-    },
-    {
       "id": "github:openfilm/openfilm",
       "kind": "github_stars",
       "delta": 431,
@@ -217,6 +208,15 @@
       "to": 10859,
       "days": 11,
       "rate": 4.210542672083238
+    },
+    {
+      "id": "github:kenkaiii/roamies",
+      "kind": "github_stars",
+      "delta": 88,
+      "from": 572,
+      "to": 660,
+      "days": 12,
+      "rate": 3.528478534964352
     }
   ]
 }
