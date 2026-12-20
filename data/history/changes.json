@@ -2,151 +2,6 @@
   "events": [
     {
       "date": "2026-11-06",
-      "id": "github:yolow92/pagesift",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "huggingface:jonathancoletti/qwen3.8-27b-uncensored-demo",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:linbei0/ecomgen",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:banan1cee/whale_gril",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "huggingface:briaai/fibo-2.0-editing",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:inulute/ai-gate",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:alibaba/qz-browser-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:mkthingshq/mkagent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:lwh0630/tokenbar",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:weworker/weworker",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "huggingface:hugging-apps/minimax-h3-flashgen-4step",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:faixiang/moodle-mcp",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:yucezerey/turkish-anti-ai-skill",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "huggingface:amisima/qwen-2.1-turbo",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:panzeyu2013/dsh-chamber",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:aqbor888/alphagpt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:zeokeel/zeokeel-harness",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:jweokk/book2advisor",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:nolangrant556/awaken",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:zcx960/deepseek-desktop",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:thatguysam/prefillprompt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:daeshawnballard/dexthemes",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:pirate/codex-structured-steering",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:ducksss/lifehack-2026",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:luoziyan100/lumen",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:modole/botcf-agent",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:barni007-pro/ollama_desktop_client",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:alaala-daka/meecode-find_your_code",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:getdynamoi/dynamoi",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-06",
       "id": "github:bugwhispererchen/aiyichat",
       "type": "review"
     },
@@ -12919,6 +12774,191 @@
         "urls.download",
         "localExecution"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:arpitg1304/robotics-agent-skills",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:yyexee/stocks-agent",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:carm1ne6/jailbreak-every-ai",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:polygonswordsmankink/gpt-crawler-site-knowledge",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:anygork/qwen-image-2.1-uncensored-aio-loras-2",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:unisper/krea2t-revamped-unrestricted",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:ppxxyy/krea-2-turbo_v2",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:mhh7icc/h3eros",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:geovannyv3008/minimax-h3",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:cereeenn120/minimax-h3-turbo-lora-unrestricted-fl2va",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:zenx122/krea2t-revamped",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:gcsagroup/codebuddy-v1",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:ayaankranthi/quickchat",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:r-unic/ccx",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "web:orca.dev",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:1jehuang/jcode",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:23blocks-os/ai-maestro",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:agent-of-empires/agent-of-empires",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:agent-sh/agnix",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:agenta-ai/agenta",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:barbcabbieconform/chatgpt-ultimate-tools",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:coverageruntime9286/stable-diffusion-webui",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:harnessrouter/harnessrouter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:justhil/pi-app",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:maotoumao/cebian",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "github:michaellod/byoky",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:amisima/wan_2.2_i2v_studio",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:goldhub/yue2-rs-ftw-4.6b-ring",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": "huggingface:wank3r/h3eros",
+      "type": "unpublished"
     }
   ]
 }
