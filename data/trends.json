@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
+    {
+      "id": "github:erkamyaman/sleepytoken",
+      "kind": "github_stars",
+      "delta": 1995,
+      "from": 505,
+      "to": 2500,
+      "days": 13,
+      "rate": 84.68303381561276
+    },
     {
       "id": "github:purpledoubled/locally-uncensored",
       "kind": "github_stars",
@@ -19,15 +28,6 @@
       "to": 468,
       "days": 25,
       "rate": 59.75671014019816
-    },
-    {
-      "id": "github:el4cteo/rust-blender-mcp",
-      "kind": "github_stars",
-      "delta": 938,
-      "from": 655,
-      "to": 1593,
-      "days": 11,
-      "rate": 35.32712376855587
     },
     {
       "id": "huggingface:coherelabs/cohere-transcribe-2.0",
@@ -48,31 +48,58 @@
       "rate": 15.428735254700335
     },
     {
-      "id": "github:frigadehq/yogurt",
+      "id": "github:michaelzhao9/cms-harness",
       "kind": "github_stars",
-      "delta": 679,
-      "from": 4342,
-      "to": 5021,
-      "days": 11,
-      "rate": 10.24562859381168
+      "delta": 167,
+      "from": 126,
+      "to": 293,
+      "days": 13,
+      "rate": 12.588098636121632
     },
     {
-      "id": "huggingface:hikaridawn/codecopsd-h3-ref2va",
-      "kind": "hf_likes",
-      "delta": 107,
-      "from": 62,
-      "to": 169,
-      "days": 12,
-      "rate": 10.110549652996827
+      "id": "github:whitetowerai/ohmygame",
+      "kind": "github_stars",
+      "delta": 662,
+      "from": 5991,
+      "to": 6653,
+      "days": 13,
+      "rate": 8.517331911476148
     },
     {
-      "id": "huggingface:ekam/libra-tts",
+      "id": "github:n8n-io/nod",
+      "kind": "github_stars",
+      "delta": 630,
+      "from": 7276,
+      "to": 7906,
+      "days": 13,
+      "rate": 7.360496190944207
+    },
+    {
+      "id": "huggingface:prashant-ai-ml/wan-2.2-pro-superb",
       "kind": "hf_likes",
-      "delta": 67,
-      "from": 43,
-      "to": 110,
-      "days": 12,
-      "rate": 6.947576354693849
+      "delta": 76,
+      "from": 105,
+      "to": 181,
+      "days": 13,
+      "rate": 6.104466899658991
+    },
+    {
+      "id": "huggingface:minimaxai/minimax-h3-image",
+      "kind": "hf_likes",
+      "delta": 151,
+      "from": 572,
+      "to": 723,
+      "days": 13,
+      "rate": 6.054548395222922
+    },
+    {
+      "id": "github:tencent/loopforge",
+      "kind": "github_stars",
+      "delta": 482,
+      "from": 6571,
+      "to": 7053,
+      "days": 13,
+      "rate": 5.923593450912724
     },
     {
       "id": "huggingface:upsampler/wan-2-2-14b-image-to-video",
@@ -138,22 +165,13 @@
       "rate": 3.528478534964352
     },
     {
-      "id": "huggingface:xyzanonimous5/qwen-image-2.1-studio",
+      "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",
       "kind": "hf_likes",
-      "delta": 44,
-      "from": 112,
-      "to": 156,
-      "days": 12,
-      "rate": 3.456966485800899
-    },
-    {
-      "id": "github:sandbox-quantum/switch",
-      "kind": "github_stars",
-      "delta": 248,
-      "from": 5201,
-      "to": 5449,
-      "days": 12,
-      "rate": 3.4223992470722484
+      "delta": 36,
+      "from": 56,
+      "to": 92,
+      "days": 13,
+      "rate": 3.496629104486151
     },
     {
       "id": "github:1jehuang/jcode",
@@ -163,6 +181,15 @@
       "to": 22860,
       "days": 12,
       "rate": 3.1172843974976274
+    },
+    {
+      "id": "github:w01fb0ss/pibot",
+      "kind": "github_stars",
+      "delta": 96,
+      "from": 934,
+      "to": 1030,
+      "days": 13,
+      "rate": 3.0603682227040236
     },
     {
       "id": "huggingface:ivannm/qwen-image-edit-2509-loras-fast2-copy",
@@ -183,40 +210,13 @@
       "rate": 2.9371526469766245
     },
     {
-      "id": "github:capture0x/redwitness",
+      "id": "github:innei/ryugi",
       "kind": "github_stars",
-      "delta": 34,
-      "from": 150,
-      "to": 184,
-      "days": 11,
-      "rate": 2.4041630560342613
-    },
-    {
-      "id": "huggingface:webml-community/bonsai-image-webgpu",
-      "kind": "hf_likes",
-      "delta": 46,
-      "from": 367,
-      "to": 413,
+      "delta": 89,
+      "from": 1200,
+      "to": 1289,
       "days": 13,
-      "rate": 2.252629691622202
-    },
-    {
-      "id": "github:qingyuna/answer-me-with-html",
-      "kind": "github_stars",
-      "delta": 183,
-      "from": 6882,
-      "to": 7065,
-      "days": 13,
-      "rate": 2.19797026443119
-    },
-    {
-      "id": "huggingface:inclusionai/ming-image-0.2-design-layer",
-      "kind": "hf_likes",
-      "delta": 17,
-      "from": 13,
-      "to": 30,
-      "days": 13,
-      "rate": 2.141798680385621
+      "rate": 2.517300141024109
     }
   ]
 }

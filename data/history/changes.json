@@ -1,159 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-06",
-      "id": "github:pacifio/atlas",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:pbek/qownnotes",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:purpledoubled/locally-uncensored",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:qingyuna/answer-me-with-html",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:qwenlm/qwen-code",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "pricing",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:raullenchai/rapid-mlx",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:rlaope/oh-my-hermes",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:ruvnet/ruflo",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:sno-ai/sno-station-skills",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "id": "github:thclaws/thclaws",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:xingangpan/draggan",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:black-forest-labs/flux",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:openbyteinc/quantdinger",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:ap123/illusiondiffusion",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:black-forest-labs/flux.1-schnell",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:facebook/musicgen",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:klingteam/liveportrait",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:instantx/instantid",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:tencent/hunyuan3d-2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:akhaliq/anycoder",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:mukaist/midjourney",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:pharmapsychotic/clip-interrogator",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:not-lain/background-removal",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:mrfakename/e2-f5-tts",
-      "type": "added"
-    },
-    {
       "date": "2026-11-07",
       "id": "huggingface:openai/whisper",
       "type": "review"
@@ -12959,6 +12806,163 @@
       "type": "updated",
       "fields": [
         "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:nexu-io/opentv",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:yushu-ing/macoverseas",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:biomklfasery/decepticon",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:zhu-j-faceonlive/chotu-tts",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:joker-x-dev/defthand",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:scorp1o117/plinth",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:wangjue520/wwy-launcher",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:multipleaimodels/multimodels-python-script",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:starmexxx/rip-gpt-6.3-astra",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "huggingface:nvidia/nemotron-labs-cascade-3-30b-a3b",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "huggingface:amisima1/wan_2.2_i2v_studio",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:1while1/worldnovel",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "curated:studyarena.com",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:erkamyaman/sleepytoken",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:fnnx-ai/scikit-llm",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:fnnx-ai/scikit-llm",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.official",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:innei/ryugi",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:n8n-io/nod",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:rigel-prometheus/auto-resume-for-codex",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:tencent/loopforge",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:thclaws/thclaws",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:w01fb0ss/pibot",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "github:whitetowerai/ohmygame",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
       ]
     }
   ]
