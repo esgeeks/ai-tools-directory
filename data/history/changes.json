@@ -2,136 +2,6 @@
   "events": [
     {
       "date": "2026-11-07",
-      "id": "huggingface:openai/whisper",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:sanchit-gandhi/whisper-jax",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:humanaigc/outfitanyone",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:prithivmlmods/qwen-image-edit-2511-loras-fast",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:multimodalart/qwen-image-multiple-angles-3d-camera",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:tonyassi/voice-clone",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:fffiloni/diffusers-image-outpaint",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:minimaxai/minimax-h3-turbo-lora",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:phips/upscaler",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:banan1cee/whale_girl",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:alexsergivan/kwant",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:linoyts/qwen-image-2-1-realtime",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:speridlabs/idol",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:kulkas2pintu/kv-i2v",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:vesaias/jobnavigator",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:maotoumao/cebian",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:fishaudio/drama-3",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:stablecanvas/comfyui-client",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:7sen1ot/clawgod_y",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:shaitrish/37studio",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:dlouapre/nlp-before-llms",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:liquidai/lfm3-omni-2b-webgpu",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:drawthingsai/local-code-community",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:gradium/phonon",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:siutin/stable-diffusion-webui-docker",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:kogutt999/pro-realism-edit-studio",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
       "id": "github:edrisranjbar/lifeos",
       "type": "added"
     },
@@ -12963,6 +12833,156 @@
       "fields": [
         "platforms",
         "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "curated:heygen.com",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:composiohq/composio",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:thom-heinrich/piratecontextprotocol",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:casoukmilert/strata",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:nickhuuu/offerbuddy",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:charles-grove/grove",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:cis-lmu/glotlid-space",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:neuphonic/neutts-mini-1",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:openbmb/cpm-o-desktop",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:mwsjr419/qwen-image-edit-rapid-aio-loras-plus",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:betyapetya/h3eros",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:levelup1x2000/pi-h3",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:kargaranamir/language-identification",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:hugging-apps/ideogram-46-restore-lora",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:jerpelhan/geco3",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "web:photoai.com/ai-avatars",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:dicseek/gemlatch",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:sohzm/cheating-daddy",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:thinkoffapp/tensorfold-iphone",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:thinkoffapp/tensorfold-iphone",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:ysunyang4/nexus",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:zanllp/infinite-image-browsing",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "github:zeroclaw-labs/zeroclaw",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:adventists-ai/sophon-realtime-v2",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "huggingface:speech-uk/vad-marblenet",
+      "type": "updated",
+      "fields": [
+        "description.original"
       ]
     }
   ]

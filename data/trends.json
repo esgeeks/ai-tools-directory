@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
+    {
+      "id": "github:51bodila/all-uncensored-ai",
+      "kind": "github_stars",
+      "delta": 7768,
+      "from": 713,
+      "to": 8481,
+      "days": 13,
+      "rate": 281.2204817770291
+    },
     {
       "id": "github:erkamyaman/sleepytoken",
       "kind": "github_stars",
@@ -28,15 +37,6 @@
       "to": 468,
       "days": 25,
       "rate": 59.75671014019816
-    },
-    {
-      "id": "huggingface:coherelabs/cohere-transcribe-2.0",
-      "kind": "hf_likes",
-      "delta": 172,
-      "from": 13,
-      "to": 185,
-      "days": 12,
-      "rate": 21.669963119195693
     },
     {
       "id": "huggingface:lakonik/pi-h3",
@@ -147,6 +147,15 @@
       "rate": 4.203894298472224
     },
     {
+      "id": "huggingface:rjwittams/earshot",
+      "kind": "hf_likes",
+      "delta": 38,
+      "from": 38,
+      "to": 76,
+      "days": 14,
+      "rate": 4.050813610756598
+    },
+    {
       "id": "github:rlaope/oh-my-hermes",
       "kind": "github_stars",
       "delta": 312,
@@ -154,15 +163,6 @@
       "to": 6836,
       "days": 13,
       "rate": 3.8480414735593795
-    },
-    {
-      "id": "github:kenkaiii/roamies",
-      "kind": "github_stars",
-      "delta": 88,
-      "from": 572,
-      "to": 660,
-      "days": 12,
-      "rate": 3.528478534964352
     },
     {
       "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",
@@ -210,13 +210,13 @@
       "rate": 2.9371526469766245
     },
     {
-      "id": "github:innei/ryugi",
-      "kind": "github_stars",
-      "delta": 89,
-      "from": 1200,
-      "to": 1289,
-      "days": 13,
-      "rate": 2.517300141024109
+      "id": "huggingface:rchoks/wan555",
+      "kind": "hf_likes",
+      "delta": 46,
+      "from": 274,
+      "to": 320,
+      "days": 14,
+      "rate": 2.5555555555555554
     }
   ]
 }
