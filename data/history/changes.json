@@ -2,136 +2,6 @@
   "events": [
     {
       "date": "2026-11-07",
-      "id": "github:edrisranjbar/lifeos",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:woniu9524/open-web-bridge",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:baka999/minimax-h3-turbo-lora-uncensored",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:guaryn/qwen-image-2.1-uncensored-aio-loras",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "huggingface:fastvideo/fasth3-omni",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:fwerkor/local-shell-mcp",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:joshua-holloway/note-taker",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:vipxer/maxolla",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:lilsynnofficial/synthesis",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:aman-abeb/judge-caliper",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:hofd/learnwordwebapp",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:miazym/simasistant",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:mar-alf/mattress-advisor",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:rubyoubarn91/ai-meal-plan-generator",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:naritaroad/earcue",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:omara32/youtube-rag-summarizer-with-llms-",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:germancata2023/ocr-ai-shell",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:sbeuvadyarik67/neolauncher-",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:sulejmanovdamir057-alt/vanguard_os",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:craiyon.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:stability.ai/dreamstudio",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:getalpaca.io",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:patience.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:genshare.io",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:modyfi.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:clipdrop.co",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
       "id": "web:prisma-ai.com/lensa",
       "type": "review"
     },
@@ -12980,6 +12850,139 @@
     {
       "date": "2026-12-23",
       "id": "huggingface:speech-uk/vad-marblenet",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:cherryhq/cherry-studio",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:arcreel/arcreel",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:erfanzar/inferrax",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:zeeekh35k/deepseek-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:bharinosha/deepseek-harness-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:rna4219/nemosand",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:hawerjamon/gpt-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:casoukmilert/codex-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:yyexee/fanzhongli-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:khang99kl/antigravity-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:binkljinokef/claude-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:perplexityai/perplexity",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:chen-luckymax/classmate",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:usmanghani996/wan-nsfw-i2v-demo",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:memoraxai/memorax-w1-technical-report",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:covai-labs/jobfoundry",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:chirag127/bookmark-mind-bs-ext",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:ghjkjhjhgfsdgh/krea-2-turbo_v2",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:townbox/gnm-v4-mask",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:wafflebr/qwen_edit_image",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:hugging-apps/gnm-mesh-regressor",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:linoyts/gnm-face-expression-editor",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "web:colossyan.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "github:jackson-cmd/risk-aware-trading-agents",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "huggingface:observantdistressed/minimax-h3-turbo",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "web:hyperframes.heygen.com",
       "type": "updated",
       "fields": [
         "description.original"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -174,15 +174,6 @@
       "rate": 3.496629104486151
     },
     {
-      "id": "github:1jehuang/jcode",
-      "kind": "github_stars",
-      "delta": 467,
-      "from": 22393,
-      "to": 22860,
-      "days": 12,
-      "rate": 3.1172843974976274
-    },
-    {
       "id": "github:w01fb0ss/pibot",
       "kind": "github_stars",
       "delta": 96,
@@ -190,15 +181,6 @@
       "to": 1030,
       "days": 13,
       "rate": 3.0603682227040236
-    },
-    {
-      "id": "huggingface:ivannm/qwen-image-edit-2509-loras-fast2-copy",
-      "kind": "hf_likes",
-      "delta": 38,
-      "from": 109,
-      "to": 147,
-      "days": 13,
-      "rate": 3.0135960257289476
     },
     {
       "id": "huggingface:joelniklaus/harness-optimization",
@@ -217,6 +199,24 @@
       "to": 320,
       "days": 14,
       "rate": 2.5555555555555554
+    },
+    {
+      "id": "github:innei/ryugi",
+      "kind": "github_stars",
+      "delta": 89,
+      "from": 1200,
+      "to": 1289,
+      "days": 13,
+      "rate": 2.517300141024109
+    },
+    {
+      "id": "github:qingyuna/answer-me-with-html",
+      "kind": "github_stars",
+      "delta": 183,
+      "from": 6882,
+      "to": 7065,
+      "days": 13,
+      "rate": 2.19797026443119
     }
   ]
 }

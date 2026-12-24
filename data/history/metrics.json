@@ -10884,6 +10884,10 @@
       [
         "2026-12-10",
         2145
+      ],
+      [
+        "2026-12-24",
+        2147
       ]
     ]
   },
@@ -14568,6 +14572,10 @@
       [
         "2026-12-10",
         24
+      ],
+      [
+        "2026-12-24",
+        24
       ]
     ]
   },
@@ -15748,6 +15756,10 @@
       [
         "2026-12-10",
         88
+      ],
+      [
+        "2026-12-24",
+        86
       ]
     ]
   },
@@ -16556,6 +16568,10 @@
       [
         "2026-12-10",
         20
+      ],
+      [
+        "2026-12-24",
+        29
       ]
     ]
   },
@@ -19056,6 +19072,86 @@
       [
         "2026-12-23",
         7
+      ]
+    ]
+  },
+  "github:cherryhq/cherry-studio": {
+    "github_stars": [
+      [
+        "2026-12-24",
+        54773
+      ]
+    ]
+  },
+  "github:erfanzar/inferrax": {
+    "github_stars": [
+      [
+        "2026-12-24",
+        588
+      ]
+    ]
+  },
+  "huggingface:usmanghani996/wan-nsfw-i2v-demo": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        106
+      ]
+    ]
+  },
+  "github:covai-labs/jobfoundry": {
+    "github_stars": [
+      [
+        "2026-12-24",
+        13
+      ]
+    ]
+  },
+  "github:chirag127/bookmark-mind-bs-ext": {
+    "github_stars": [
+      [
+        "2026-12-24",
+        12
+      ]
+    ]
+  },
+  "huggingface:ghjkjhjhgfsdgh/krea-2-turbo_v2": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        11
+      ]
+    ]
+  },
+  "huggingface:townbox/gnm-v4-mask": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        10
+      ]
+    ]
+  },
+  "huggingface:wafflebr/qwen_edit_image": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        8
+      ]
+    ]
+  },
+  "huggingface:hugging-apps/gnm-mesh-regressor": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        8
+      ]
+    ]
+  },
+  "huggingface:linoyts/gnm-face-expression-editor": {
+    "hf_likes": [
+      [
+        "2026-12-24",
+        8
       ]
     ]
   }
