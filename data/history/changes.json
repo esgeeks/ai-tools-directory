@@ -2,212 +2,6 @@
   "events": [
     {
       "date": "2026-11-07",
-      "id": "web:prisma-ai.com/lensa",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:rundiffusion.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:bing.com/images/create",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:creator.nightcafe.studio",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:magnific.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "web:brandmark.io",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:aientech/dossier",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:androoagi/starnet",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:asheshgoplani/agent-deck",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:can1357/oh-my-pi",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:comet-ml/opik",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:copilotkit/copilotkit",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:dagucloud/dagu",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:dragonked2/alphacode",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:ekkolearnai/ekko-studio",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:farion1231/cc-switch",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:feder-cr/invisible_dots",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:feder-cr/jobs_applier_ai_agent_aihawk",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "categories"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:generalaction/emdash",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:giancarloerra/socraticode",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:juneyaooo/rea-video",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:juneyaooo/rea-video",
-      "type": "updated",
-      "fields": [
-        "platforms"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:openlit/openlit",
-      "type": "updated",
-      "fields": [
-        "name",
-        "description.original",
-        "urls.official"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:opensec-git/pi-bolt",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:sahenjp/rustxng",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:sirmalloc/ccstatusline",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:skyline-e/local-ai-route",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:skyline-e/local-ai-route",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
       "id": "github:strelov1/freehire",
       "type": "updated",
       "fields": [
@@ -12987,6 +12781,184 @@
       "fields": [
         "description.original"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:wshobson/agents",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:leejet/stable-diffusion.cpp",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:zeeekh35k/firecrawl",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:zeeekh35k/moli",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:flufy3d/memkernel",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:quanliew28/baremetal.llm",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:lioisme/hermes-router",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:tseringyuu/potto",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:bgub/pokka-tts",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:david-ayrapetiann/pi32",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "web:resemble.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:horace-maxwell/factpack",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:itsflownium/mercury-hermes-rust-rewrite",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:jhlee0409/omnilogue",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:josssphzhou/poki",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:manmay01-bug/local-llm-chat-ui",
+      "type": "updated",
+      "fields": [
+        "name",
+        "urls.download",
+        "offline"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:openbyteinc/quantdinger",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:openlit/openlit",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:opensec-git/pi-bolt",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:phineas1500/onhand",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:pionxzh/chatgpt-exporter",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:racketlon/corebytes",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "github:yeahhe365/gemini-nexus",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:jaxk49/krea-2-turbo_v2",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:jeyasekhar/qwen_edit_image",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "huggingface:stabilityai/stable-diffusion-3.5-large",
+      "type": "unpublished"
     }
   ]
 }

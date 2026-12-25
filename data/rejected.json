@@ -1,230 +1,4 @@
 {
-  "github:suno-ai/bark": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"pretrained model\""
-    ],
-    "name": "Bark",
-    "source": "https://github.com/suno-ai/bark",
-    "rules": "2026-11-01.2"
-  },
-  "github:nvidia-nemo/speech": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"pre-trained model\""
-    ],
-    "name": "Speech",
-    "source": "https://github.com/NVIDIA-NeMo/Speech",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:aimeebingmouqu/protectbirds": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "ProtectBirds",
-    "source": "https://huggingface.co/spaces/AimeeBingmouQu/ProtectBirds",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:bigcode/bigcode-models-leaderboard": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (bigcode/bigcode-models-leaderboard)"
-    ],
-    "name": "Big Code Models Leaderboard",
-    "source": "https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:deepfloyd/if": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (PAUSED)"
-    ],
-    "name": "IF",
-    "source": "https://huggingface.co/spaces/DeepFloyd/IF",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:ali-vilab/modelscope-text-to-video-synthesis": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
-    ],
-    "name": "ModelScope Text To Video Synthesis",
-    "source": "https://huggingface.co/spaces/ali-vilab/modelscope-text-to-video-synthesis",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:vinthony/sadtalker": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (BUILD_ERROR)"
-    ],
-    "name": "SadTalker",
-    "source": "https://huggingface.co/spaces/vinthony/SadTalker",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:zcxu-eric/magicanimate": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
-    ],
-    "name": "MagicAnimate",
-    "source": "https://huggingface.co/spaces/zcxu-eric/magicanimate",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:nihalgazi/flux-unlimited": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA",
-      "RECHAZO spaceRunning: Space no en ejecución (PAUSED)"
-    ],
-    "name": "FLUX Unlimited",
-    "source": "https://huggingface.co/spaces/NihalGazi/FLUX-Unlimited",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:dream2589632147/dream-wan2-2-faster-pro": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
-    ],
-    "name": "Dream-wan2-2-faster-Pro",
-    "source": "https://huggingface.co/spaces/dream2589632147/Dream-wan2-2-faster-Pro",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:tabarena/leaderboard": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (TabArena/leaderboard)"
-    ],
-    "name": "TabArena",
-    "source": "https://huggingface.co/spaces/TabArena/leaderboard",
-    "rules": "2026-11-01.2"
-  },
-  "github:omnijev/flide": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO notLibrary: parece una biblioteca/framework (lib:inference engine)"
-    ],
-    "name": "Flide",
-    "source": "https://github.com/OmniJev/Flide",
-    "rules": "2026-11-01.2"
-  },
-  "github:fujc683/gpt-image-2-6-free-tier": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GPT image 2 6 free tier",
-    "source": "https://github.com/fujc683/gpt-image-2-6-free-tier",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:lampyy/qwen-image-edit": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\""
-    ],
-    "name": "Qwen Image 2.1 Uncensored",
-    "source": "https://huggingface.co/spaces/Lampyy/qwen-image-edit",
-    "rules": "2026-11-01.2"
-  },
-  "web:d-id.com": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "D-ID",
-    "source": "https://www.d-id.com/",
-    "rules": "2026-11-01.2"
-  },
-  "web:resemble.ai": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Resemble AI",
-    "source": "https://www.resemble.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "web:wisprflow.ai": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Wispr Flow",
-    "source": "https://wisprflow.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "web:thewh1teagle.github.io/vibe": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Vibe Transcribe",
-    "source": "https://thewh1teagle.github.io/vibe/",
-    "rules": "2026-11-01.2"
-  },
-  "web:mubert.com": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Mubert",
-    "source": "https://mubert.com/",
-    "rules": "2026-11-01.2"
-  },
-  "web:google-research.github.io/seanet/musiclm/examples": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "MusicLM",
-    "source": "https://google-research.github.io/seanet/musiclm/examples/",
-    "rules": "2026-11-01.2"
-  },
-  "web:stability.ai/stable-audio": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Stable Audio",
-    "source": "https://stability.ai/stable-audio",
-    "rules": "2026-11-01.2"
-  },
-  "web:aiva.ai": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "AIVA",
-    "source": "https://www.aiva.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "web:suno.com": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno AI",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "web:udio.com": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "web:thisimagedoesnotexist.com": {
-    "at": "2026-11-09",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "This Image Does Not Exist",
-    "source": "https://thisimagedoesnotexist.com/",
-    "rules": "2026-11-01.2"
-  },
   "github:openai/openai-cookbook": {
     "at": "2026-11-10",
     "reasons": [
@@ -482,7 +256,7 @@
     "rules": "2026-11-01.2"
   },
   "github:chenfei-wu/taskmatrix": {
-    "at": "2026-12-24",
+    "at": "2026-12-25",
     "reasons": [
       "RECHAZO isTool: no es una herramienta: \"paper:\""
     ],
@@ -491,7 +265,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/chatbot": {
-    "at": "2026-12-24",
+    "at": "2026-12-25",
     "reasons": [
       "RECHAZO notFork: fork o plantilla"
     ],
@@ -500,7 +274,7 @@
     "rules": "2026-11-01.2"
   },
   "github:opencx-labs/openchat": {
-    "at": "2026-12-24",
+    "at": "2026-12-25",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -817,7 +591,7 @@
     "rules": "2026-11-01.2"
   },
   "github:mayooear/ai-pdf-chatbot-langchain": {
-    "at": "2026-12-24",
+    "at": "2026-12-25",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -826,7 +600,7 @@
     "rules": "2026-11-01.2"
   },
   "github:myreader-io/mygptreader": {
-    "at": "2026-12-24",
+    "at": "2026-12-25",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -3615,123 +3389,6 @@
     "source": "https://www.figurelabs.ai/",
     "rules": "2026-11-01.2"
   },
-  "curated:photoroom.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Photoroom",
-    "source": "https://www.photoroom.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:synthesia.io": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Synthesia",
-    "source": "https://www.synthesia.io/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:descript.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Descript",
-    "source": "https://www.descript.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:opus.pro": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "OpusClip",
-    "source": "https://www.opus.pro/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:suno.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:udio.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:podcast.adobe.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Adobe Podcast",
-    "source": "https://podcast.adobe.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:grammarly.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Grammarly",
-    "source": "https://www.grammarly.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:copy.ai": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Copy.ai",
-    "source": "https://www.copy.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:notion.com/product/ai": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Notion AI",
-    "source": "https://www.notion.com/product/ai",
-    "rules": "2026-11-01.2"
-  },
-  "curated:elicit.com": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Elicit",
-    "source": "https://elicit.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:bolt.new": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Bolt.new",
-    "source": "https://bolt.new/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:upscayl.org": {
-    "at": "2026-12-24",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Upscayl",
-    "source": "https://upscayl.org/",
-    "rules": "2026-11-01.2"
-  },
   "github:ikaijua/awesome-aitools": {
     "at": "2026-12-24",
     "reasons": [
@@ -3883,6 +3540,376 @@
     ],
     "name": "MaxVideoAI",
     "source": "https://maxvideoai.com/examples",
+    "rules": "2026-11-01.2"
+  },
+  "curated:photoroom.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Photoroom",
+    "source": "https://www.photoroom.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:synthesia.io": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Synthesia",
+    "source": "https://www.synthesia.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:descript.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Descript",
+    "source": "https://www.descript.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:opus.pro": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "OpusClip",
+    "source": "https://www.opus.pro/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:suno.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:udio.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:podcast.adobe.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Adobe Podcast",
+    "source": "https://podcast.adobe.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:grammarly.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Grammarly",
+    "source": "https://www.grammarly.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:copy.ai": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Copy.ai",
+    "source": "https://www.copy.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:notion.com/product/ai": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Notion AI",
+    "source": "https://www.notion.com/product/ai",
+    "rules": "2026-11-01.2"
+  },
+  "curated:elicit.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Elicit",
+    "source": "https://elicit.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:bolt.new": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Bolt.new",
+    "source": "https://bolt.new/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:upscayl.org": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Upscayl",
+    "source": "https://upscayl.org/",
+    "rules": "2026-11-01.2"
+  },
+  "github:suno-ai/bark": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO isTool: no es una herramienta: \"pretrained model\""
+    ],
+    "name": "Bark",
+    "source": "https://github.com/suno-ai/bark",
+    "rules": "2026-11-01.2"
+  },
+  "github:nvidia-nemo/speech": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO isTool: no es una herramienta: \"pre-trained model\""
+    ],
+    "name": "Speech",
+    "source": "https://github.com/NVIDIA-NeMo/Speech",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:bigcode/bigcode-models-leaderboard": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (bigcode/bigcode-models-leaderboard)"
+    ],
+    "name": "Big Code Models Leaderboard",
+    "source": "https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:deepfloyd/if": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO spaceRunning: Space no en ejecución (PAUSED)"
+    ],
+    "name": "IF",
+    "source": "https://huggingface.co/spaces/DeepFloyd/IF",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:ali-vilab/modelscope-text-to-video-synthesis": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
+    ],
+    "name": "ModelScope Text To Video Synthesis",
+    "source": "https://huggingface.co/spaces/ali-vilab/modelscope-text-to-video-synthesis",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:vinthony/sadtalker": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO spaceRunning: Space no en ejecución (BUILD_ERROR)"
+    ],
+    "name": "SadTalker",
+    "source": "https://huggingface.co/spaces/vinthony/SadTalker",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:zcxu-eric/magicanimate": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
+    ],
+    "name": "MagicAnimate",
+    "source": "https://huggingface.co/spaces/zcxu-eric/magicanimate",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:nihalgazi/flux-unlimited": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA",
+      "RECHAZO spaceRunning: Space no en ejecución (PAUSED)"
+    ],
+    "name": "FLUX Unlimited",
+    "source": "https://huggingface.co/spaces/NihalGazi/FLUX-Unlimited",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:dream2589632147/dream-wan2-2-faster-pro": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
+    ],
+    "name": "Dream-wan2-2-faster-Pro",
+    "source": "https://huggingface.co/spaces/dream2589632147/Dream-wan2-2-faster-Pro",
+    "rules": "2026-11-01.2"
+  },
+  "github:bharinosha/espectre": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "espectre",
+    "source": "https://github.com/bharinosha/espectre",
+    "rules": "2026-11-01.2"
+  },
+  "github:joranemla/reverse-api-engineer": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "reverse-api-engineer",
+    "source": "https://github.com/joranemla/reverse-api-engineer",
+    "rules": "2026-11-01.2"
+  },
+  "github:bharinosha/gnm": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "GNM",
+    "source": "https://github.com/bharinosha/gnm",
+    "rules": "2026-11-01.2"
+  },
+  "github:binkljinokef/strix": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Strix",
+    "source": "https://github.com/binkljinokef/strix",
+    "rules": "2026-11-01.2"
+  },
+  "github:yyexee/nautilus-trader": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "NautilusTrader",
+    "source": "https://github.com/yyexee/nautilus-trader",
+    "rules": "2026-11-01.2"
+  },
+  "github:yyexee/xerj": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "xerj",
+    "source": "https://github.com/yyexee/xerj",
+    "rules": "2026-11-01.2"
+  },
+  "github:zeeekh35k/data-brokers-optout": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Data Brokers Opt-Out",
+    "source": "https://github.com/zeeekh35k/data-brokers-optout",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:deepfakeshield/deepfake-detection-image-video-face-liveness": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "DeepFakeShield – Deepfake Detection & Face Liveness",
+    "source": "https://huggingface.co/spaces/DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:telperionai/capabilities-index": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Telperion Capabilities Index",
+    "source": "https://huggingface.co/spaces/TelperionAI/capabilities-index",
+    "rules": "2026-11-01.2"
+  },
+  "web:d-id.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "D-ID",
+    "source": "https://www.d-id.com/",
+    "rules": "2026-11-01.2"
+  },
+  "web:wisprflow.ai": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Wispr Flow",
+    "source": "https://wisprflow.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "web:thewh1teagle.github.io/vibe": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Vibe Transcribe",
+    "source": "https://thewh1teagle.github.io/vibe/",
+    "rules": "2026-11-01.2"
+  },
+  "web:mubert.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Mubert",
+    "source": "https://mubert.com/",
+    "rules": "2026-11-01.2"
+  },
+  "web:google-research.github.io/seanet/musiclm/examples": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "MusicLM",
+    "source": "https://google-research.github.io/seanet/musiclm/examples/",
+    "rules": "2026-11-01.2"
+  },
+  "web:stability.ai/stable-audio": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Stable Audio",
+    "source": "https://stability.ai/stable-audio",
+    "rules": "2026-11-01.2"
+  },
+  "web:aiva.ai": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "AIVA",
+    "source": "https://www.aiva.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "web:suno.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno AI",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "web:udio.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "web:thisimagedoesnotexist.com": {
+    "at": "2026-12-25",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "This Image Does Not Exist",
+    "source": "https://thisimagedoesnotexist.com/",
     "rules": "2026-11-01.2"
   }
 }
