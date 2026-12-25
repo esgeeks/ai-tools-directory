@@ -58,6 +58,7 @@
     { "name": "Jan", "url": "https://www.jan.ai/", "categories": ["local-ai", "assistants"], "platforms": ["windows", "macos", "linux"], "githubUrl": "https://github.com/janhq/jan" },
     { "name": "GPT4All", "url": "https://www.nomic.ai/gpt4all", "categories": ["local-ai", "assistants"], "platforms": ["windows", "macos", "linux"], "githubUrl": "https://github.com/nomic-ai/gpt4all" },
     { "name": "Upscayl", "url": "https://upscayl.org/", "categories": ["photo-editing", "local-ai"], "platforms": ["windows", "macos", "linux"], "githubUrl": "https://github.com/upscayl/upscayl" },
-    { "name": "Mozilla Llamafile", "url": "https://llamafile.ai/", "categories": ["local-ai"], "platforms": ["cli"], "githubUrl": "https://github.com/Mozilla-Ocho/llamafile" }
+    { "name": "Mozilla Llamafile", "url": "https://llamafile.ai/", "categories": ["local-ai"], "platforms": ["cli"], "githubUrl": "https://github.com/Mozilla-Ocho/llamafile" },
+    { "name": "Health Vietnam", "url": "https://github.com/healthvietnam/healthvietnam.com", "categories": ["research", "education"], "webApp": true, "githubUrl": "https://github.com/healthvietnam/healthvietnam.com" }
   ]
 }
