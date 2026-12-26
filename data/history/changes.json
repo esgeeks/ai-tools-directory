@@ -1,145 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-07",
-      "id": "github:strelov1/freehire",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:tracer-cloud/opensre",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:unslothai/unsloth",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:wangzan101/mika",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:win4r/aisuperdomain",
-      "type": "updated",
-      "fields": [
-        "urls.official"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "id": "github:youssofal/mtplx",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:comfy-org/comfyui",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:digitalsamba/claude-code-video-toolkit",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:sczhou/codeformer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:suno/bark",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:ai4editing/magicquill",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:linoyts/qwen-image-edit-angles",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:finegrain/finegrain-image-enhancer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:r3gm/wan2-2-fp8da-aoti-preview2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:yisol/idm-vton",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:ggml-org/gguf-my-repo",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:yanze/pulid-flux",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:gustavosta/magicprompt-stable-diffusion",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:mediasynthesismuseum/stable-video-diffusion",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:stabilityai/stable-diffusion-3.5-large",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:deepseek-ai/janus-pro-7b",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:huggingface-projects/qr-code-ai-art-generator",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:tencentarc/photomaker",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:tongyi-mai/z-image-turbo",
-      "type": "review"
-    },
-    {
       "date": "2026-11-08",
       "id": "huggingface:fancyfeast/joy-caption-alpha-two",
       "type": "review"
@@ -12959,6 +12820,179 @@
       "date": "2026-12-25",
       "id": "huggingface:stabilityai/stable-diffusion-3.5-large",
       "type": "unpublished"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:cscsearching/ai-api-price-calculator",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:thefrizzy1/the_frizzy1-workflows",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:zaserbinomk/image-generation",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:abdulrafay11/virtual-try-on",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:raminhyong/qwen-image-21-aio-studio",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:mantes/chotu-tts",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:hugging-apps/minimax-h3-image-pose-transfer",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:harma-boutique-2026/auramovie",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:theja07/flito",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "web:adriankrebs.ch/hn-lab-sentiment",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:danielmiessler/fabric",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:gogoymh/ontology-anything",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "platforms",
+        "pricing",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:masscodeio/masscode",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:phil-haderer/pxc",
+      "type": "updated",
+      "fields": [
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:razzant/claudexor",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:significant-gravitas/autogpt",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:simplexai-labs/linger",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:strelov1/freehire",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:synthetic-sciences/openscience",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:tabularisdb/tabularis",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:thinkinaixyz/deepchat",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:tracer-cloud/opensre",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "github:twigpine/openclaude",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "huggingface:weikaih/blip-3d",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
     }
   ]
 }
