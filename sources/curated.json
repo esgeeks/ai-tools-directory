@@ -49,6 +49,7 @@
     { "name": "Replit", "url": "https://replit.com/", "categories": ["programming", "web-development"], "webApp": true, "platforms": ["windows", "macos", "ios", "android"], "pricingUrl": "https://replit.com/pricing" },
     { "name": "Bolt.new", "url": "https://bolt.new/", "categories": ["web-development", "programming"], "webApp": true },
     { "name": "Lovable", "url": "https://lovable.dev/", "categories": ["web-development", "programming"], "webApp": true, "pricingUrl": "https://lovable.dev/pricing" },
+    { "name": "Kunavo", "url": "https://kunavo.com/", "categories": ["programming"], "webApp": true, "pricingUrl": "https://kunavo.com/pricing" },
     { "name": "v0", "url": "https://v0.app/", "categories": ["web-development", "programming"], "webApp": true, "pricingUrl": "https://v0.app/pricing" },
     { "name": "Zapier", "url": "https://zapier.com/", "categories": ["automation", "business"], "webApp": true, "pricingUrl": "https://zapier.com/pricing" },
     { "name": "Make", "url": "https://www.make.com/", "categories": ["automation", "business"], "webApp": true, "pricingUrl": "https://www.make.com/en/pricing" },
