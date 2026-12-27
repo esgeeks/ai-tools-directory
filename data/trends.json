@@ -1,15 +1,24 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
-      "id": "github:51bodila/all-uncensored-ai",
+      "id": "github:codewithnitish01/openultron",
       "kind": "github_stars",
-      "delta": 7768,
-      "from": 713,
-      "to": 8481,
-      "days": 13,
-      "rate": 281.2204817770291
+      "delta": 4961,
+      "from": 210,
+      "to": 5171,
+      "days": 14,
+      "rate": 307.6681591485316
+    },
+    {
+      "id": "github:mirabase/mirabase",
+      "kind": "github_stars",
+      "delta": 1595,
+      "from": 176,
+      "to": 1771,
+      "days": 14,
+      "rate": 106.09782178541943
     },
     {
       "id": "github:gogoymh/ontology-anything",
@@ -19,6 +28,15 @@
       "to": 1909,
       "days": 14,
       "rate": 76.7859419578411
+    },
+    {
+      "id": "github:wzc520pyfm/open-intelligent-ui",
+      "kind": "github_stars",
+      "delta": 944,
+      "from": 658,
+      "to": 1602,
+      "days": 14,
+      "rate": 35.47769252173352
     },
     {
       "id": "github:sherwinvishesh/intelligent-model-router",
@@ -57,6 +75,15 @@
       "rate": 8.6186498071329
     },
     {
+      "id": "github:wangzan101/mika",
+      "kind": "github_stars",
+      "delta": 855,
+      "from": 11355,
+      "to": 12210,
+      "days": 14,
+      "rate": 8.00605316807966
+    },
+    {
       "id": "github:josssphzhou/poki",
       "kind": "github_stars",
       "delta": 368,
@@ -64,6 +91,15 @@
       "to": 2938,
       "days": 14,
       "rate": 7.189474919513985
+    },
+    {
+      "id": "github:unslothai/unsloth",
+      "kind": "github_stars",
+      "delta": 1772,
+      "from": 83642,
+      "to": 85414,
+      "days": 15,
+      "rate": 6.125220739818614
     },
     {
       "id": "github:itsflownium/mercury-hermes-rust-rewrite",
@@ -93,13 +129,22 @@
       "rate": 4.426422973348012
     },
     {
-      "id": "huggingface:rjwittams/earshot",
-      "kind": "hf_likes",
-      "delta": 38,
-      "from": 38,
-      "to": 76,
+      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
+      "kind": "github_stars",
+      "delta": 571,
+      "from": 20812,
+      "to": 21383,
       "days": 14,
-      "rate": 4.050813610756598
+      "rate": 3.953285119313962
+    },
+    {
+      "id": "github:vincentwei1021/anything2explainer",
+      "kind": "github_stars",
+      "delta": 249,
+      "from": 4076,
+      "to": 4325,
+      "days": 14,
+      "rate": 3.8764548970772466
     },
     {
       "id": "github:strelov1/freehire",
@@ -118,15 +163,6 @@
       "to": 14662,
       "days": 14,
       "rate": 2.743286445894776
-    },
-    {
-      "id": "huggingface:rchoks/wan555",
-      "kind": "hf_likes",
-      "delta": 46,
-      "from": 274,
-      "to": 320,
-      "days": 14,
-      "rate": 2.5555555555555554
     },
     {
       "id": "github:tabularisdb/tabularis",
@@ -165,6 +201,15 @@
       "rate": 1.8246862110472932
     },
     {
+      "id": "github:zackriya-solutions/meetily",
+      "kind": "github_stars",
+      "delta": 291,
+      "from": 33478,
+      "to": 33769,
+      "days": 14,
+      "rate": 1.5892388205152757
+    },
+    {
       "id": "huggingface:briaai/fibo-2.0-editing",
       "kind": "hf_likes",
       "delta": 26,
@@ -172,51 +217,6 @@
       "to": 304,
       "days": 14,
       "rate": 1.435609838973005
-    },
-    {
-      "id": "huggingface:arandomcoder2026/qwen_img_space",
-      "kind": "hf_likes",
-      "delta": 21,
-      "from": 164,
-      "to": 185,
-      "days": 13,
-      "rate": 1.4355304467517929
-    },
-    {
-      "id": "github:sous-labs/songe",
-      "kind": "github_stars",
-      "delta": 50,
-      "from": 1317,
-      "to": 1367,
-      "days": 14,
-      "rate": 1.3523395425995721
-    },
-    {
-      "id": "huggingface:geovannyv3008/pro-realism-edit-studio",
-      "kind": "hf_likes",
-      "delta": 11,
-      "from": 44,
-      "to": 55,
-      "days": 13,
-      "rate": 1.1345633708846727
-    },
-    {
-      "id": "huggingface:prithivmlmods/flux-3-image-klein-loras-fast",
-      "kind": "hf_likes",
-      "delta": 11,
-      "from": 53,
-      "to": 64,
-      "days": 14,
-      "rate": 1.0838622059807226
-    },
-    {
-      "id": "huggingface:upsampler/relayvsr",
-      "kind": "hf_likes",
-      "delta": 9,
-      "from": 20,
-      "to": 29,
-      "days": 14,
-      "rate": 1.0757057484009542
     }
   ]
 }

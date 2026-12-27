@@ -2,136 +2,6 @@
   "events": [
     {
       "date": "2026-11-08",
-      "id": "huggingface:fancyfeast/joy-caption-alpha-two",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:nari-labs/dia-1.6b",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:nihalgazi/text-to-speech-unlimited",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:resembleai/chatterbox",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:jasperai/flux.1-dev-controlnet-upscaler",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:multimodalart/stable-cascade",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:fffiloni/expression-editor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:black-forest-labs/flux.1-kontext-dev",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:prithivmlmods/firered-image-edit-1.0-fast",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:stabilityai/stable-diffusion-3-medium",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:huggingfacefw/blogpost-fineweb-v1",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:linoyts/flux2-klein-face-swap",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:minimaxai/minimax-music3",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:rchoks/wan555",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:0xcoach/taosheng",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:rehydra-ai/rehydra-sdk",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:litmers-dev/litpage",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:yamadashy/github-deepwiki-button",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:rookiestar28/comfyui-rookieui",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:aaaa33311/wan2-2-fp8da-aoti-preview-2c-finishing",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:nicosuave/comradex",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:wiseria-ai-labs/pie-ai-agent",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:pika-labs/pika-h3-flex",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:kobshobe/qy_translate",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:yoannchb-pro/moodlegpt",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:harness-hub/harness-lens",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
       "id": "huggingface:intruzo/krea-2-turbo_v2",
       "type": "added"
     },
@@ -12993,6 +12863,166 @@
       "fields": [
         "description.original"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:pyckamil/skyfall",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:kriswuli006/k-graph-saas",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:cybertofue/superintelligence-1",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:mukicheung/symhost",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:poipoi300/auto-sd-krita-ext-xl",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:auctmartsfairing/uncensored-image-to-video-alchemist",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:maltabarbearia1/qwen-image-21-studio",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:gugugagaxsemicolon/free-ai-face-swap-head-swap",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:tuimoty/abliterated-models",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:anuragk23/uncensored-ai-models",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:djangelmoises/uncensored-api",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:bis2me/uncensored-hackercoding-gpt",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:thaidaev/zsp",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:existed-name/personal-blogs",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:adityapagare619/swarna-vana-meme-express",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:codewithnitish01/openultron",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "categories"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:mirabase/mirabase",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:unslothai/unsloth",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:wangzan101/mika",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:wici-ai/inferssd",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:youssofal/mtplx",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "github:zackriya-solutions/meetily",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:ai-coustics/voicefocus",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:ksyja/minimax-h3-4step-dmad",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "huggingface:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "type": "unpublished"
     }
   ]
 }

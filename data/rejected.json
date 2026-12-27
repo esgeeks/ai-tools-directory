@@ -8,133 +8,6 @@
     "source": "https://github.com/f/prompts.chat",
     "rules": "2026-11-01.2"
   },
-  "github:ai-collection/ai-collection": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "AI Collection",
-    "source": "https://github.com/ai-collection/ai-collection",
-    "rules": "2026-11-01.2"
-  },
-  "github:humanloop/awesome-chatgpt": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (humanloop/awesome-chatgpt)"
-    ],
-    "name": "Awesome ChatGPT",
-    "source": "https://github.com/humanloop/awesome-chatgpt",
-    "rules": "2026-11-01.2"
-  },
-  "github:sindresorhus/awesome-chatgpt": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (sindresorhus/awesome-chatgpt)"
-    ],
-    "name": "Awesome chatgpt",
-    "source": "https://github.com/sindresorhus/awesome-chatgpt",
-    "rules": "2026-11-01.2"
-  },
-  "github:filipecalegario/awesome-generative-ai": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (filipecalegario/awesome-generative-ai)"
-    ],
-    "name": "Awesome Generative AI",
-    "source": "https://github.com/filipecalegario/awesome-generative-ai",
-    "rules": "2026-11-01.2"
-  },
-  "github:travistangvh/chatgpt-data-science-prompts": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (travistangvh/ChatGPT-Data-Science-Prompts)"
-    ],
-    "name": "ChatGPT Data Science Prompts",
-    "source": "https://github.com/travistangvh/ChatGPT-Data-Science-Prompts",
-    "rules": "2026-11-01.2"
-  },
-  "github:aspirincode/papers-for-molecular-design-using-dl": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (AspirinCode/papers-for-molecular-design-using-DL)"
-    ],
-    "name": "Papers for molecular design using DL",
-    "source": "https://github.com/AspirinCode/papers-for-molecular-design-using-DL",
-    "rules": "2026-11-01.2"
-  },
-  "github:joylarkin/awesome-ai-market-maps": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (joylarkin/Awesome-AI-Market-Maps)"
-    ],
-    "name": "Awesome AI Market Maps",
-    "source": "https://github.com/joylarkin/Awesome-AI-Market-Maps",
-    "rules": "2026-11-01.2"
-  },
-  "github:yigtwxx/awesome-rag-production": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (Yigtwxx/awesome-rag-production)"
-    ],
-    "name": "Awesome RAG Production",
-    "source": "https://github.com/Yigtwxx/awesome-rag-production",
-    "rules": "2026-11-01.2"
-  },
-  "github:joeseesun/xnews": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "X News",
-    "source": "https://github.com/joeseesun/xnews",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:akhaliq/minimax-h3-image-2step": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\""
-    ],
-    "name": "MiniMax-H3-Image · 2-Step (pDMD)",
-    "source": "https://huggingface.co/spaces/akhaliq/minimax-h3-image-2step",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:viggle/viggle-remake": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\""
-    ],
-    "name": "Viggle Remake",
-    "source": "https://huggingface.co/spaces/Viggle/viggle-remake",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:fat-pig/moe-blogpost-zh": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "MoE 训练手册（简体中文）",
-    "source": "https://huggingface.co/spaces/fat-pig/moe-blogpost-zh",
-    "rules": "2026-11-01.2"
-  },
-  "github:steven2358/awesome-music-ai": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA",
-      "RECHAZO isTool: nombre de colección/recurso (steven2358/awesome-music-ai)"
-    ],
-    "name": "Awesome Music AI",
-    "source": "https://github.com/steven2358/awesome-music-ai",
-    "rules": "2026-11-01.2"
-  },
-  "web:apps.apple.com/app/id6446047813": {
-    "at": "2026-11-11",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Petey",
-    "source": "https://apps.apple.com/app/id6446047813",
-    "rules": "2026-11-01.2"
-  },
   "github:nutlope/roomgpt": {
     "at": "2026-11-12",
     "reasons": [
@@ -182,7 +55,7 @@
     "rules": "2026-11-01.2"
   },
   "github:chenfei-wu/taskmatrix": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO isTool: no es una herramienta: \"paper:\""
     ],
@@ -191,7 +64,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/chatbot": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO notFork: fork o plantilla"
     ],
@@ -200,7 +73,7 @@
     "rules": "2026-11-01.2"
   },
   "github:opencx-labs/openchat": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -517,7 +390,7 @@
     "rules": "2026-11-01.2"
   },
   "github:mayooear/ai-pdf-chatbot-langchain": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -526,7 +399,7 @@
     "rules": "2026-11-01.2"
   },
   "github:myreader-io/mygptreader": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -662,7 +535,7 @@
     "rules": "2026-11-01.2"
   },
   "github:transitive-bullshit/agentic": {
-    "at": "2026-12-26",
+    "at": "2026-12-27",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -3721,123 +3594,6 @@
     "source": "https://thisimagedoesnotexist.com/",
     "rules": "2026-11-01.2"
   },
-  "curated:photoroom.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Photoroom",
-    "source": "https://www.photoroom.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:synthesia.io": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Synthesia",
-    "source": "https://www.synthesia.io/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:descript.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Descript",
-    "source": "https://www.descript.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:opus.pro": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "OpusClip",
-    "source": "https://www.opus.pro/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:suno.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:udio.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:podcast.adobe.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Adobe Podcast",
-    "source": "https://podcast.adobe.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:grammarly.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Grammarly",
-    "source": "https://www.grammarly.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:copy.ai": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Copy.ai",
-    "source": "https://www.copy.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:notion.com/product/ai": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Notion AI",
-    "source": "https://www.notion.com/product/ai",
-    "rules": "2026-11-01.2"
-  },
-  "curated:elicit.com": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Elicit",
-    "source": "https://elicit.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:bolt.new": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Bolt.new",
-    "source": "https://bolt.new/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:upscayl.org": {
-    "at": "2026-12-26",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Upscayl",
-    "source": "https://upscayl.org/",
-    "rules": "2026-11-01.2"
-  },
   "github:openai/openai-cookbook": {
     "at": "2026-12-26",
     "reasons": [
@@ -3946,6 +3702,358 @@
     ],
     "name": "AnimatedLLM",
     "source": "https://animatedllm.github.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:photoroom.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Photoroom",
+    "source": "https://www.photoroom.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:synthesia.io": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Synthesia",
+    "source": "https://www.synthesia.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:descript.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Descript",
+    "source": "https://www.descript.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:opus.pro": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "OpusClip",
+    "source": "https://www.opus.pro/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:suno.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:udio.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:podcast.adobe.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Adobe Podcast",
+    "source": "https://podcast.adobe.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:grammarly.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Grammarly",
+    "source": "https://www.grammarly.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:copy.ai": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Copy.ai",
+    "source": "https://www.copy.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:notion.com/product/ai": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Notion AI",
+    "source": "https://www.notion.com/product/ai",
+    "rules": "2026-11-01.2"
+  },
+  "curated:elicit.com": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Elicit",
+    "source": "https://elicit.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:bolt.new": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Bolt.new",
+    "source": "https://bolt.new/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:upscayl.org": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Upscayl",
+    "source": "https://upscayl.org/",
+    "rules": "2026-11-01.2"
+  },
+  "github:ai-collection/ai-collection": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: tema excluido: awesome"
+    ],
+    "name": "AI Collection",
+    "source": "https://github.com/ai-collection/ai-collection",
+    "rules": "2026-11-01.2"
+  },
+  "github:humanloop/awesome-chatgpt": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (humanloop/awesome-chatgpt)"
+    ],
+    "name": "Awesome ChatGPT",
+    "source": "https://github.com/humanloop/awesome-chatgpt",
+    "rules": "2026-11-01.2"
+  },
+  "github:sindresorhus/awesome-chatgpt": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (sindresorhus/awesome-chatgpt)"
+    ],
+    "name": "Awesome chatgpt",
+    "source": "https://github.com/sindresorhus/awesome-chatgpt",
+    "rules": "2026-11-01.2"
+  },
+  "github:filipecalegario/awesome-generative-ai": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (filipecalegario/awesome-generative-ai)"
+    ],
+    "name": "Awesome Generative AI",
+    "source": "https://github.com/filipecalegario/awesome-generative-ai",
+    "rules": "2026-11-01.2"
+  },
+  "github:travistangvh/chatgpt-data-science-prompts": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (travistangvh/ChatGPT-Data-Science-Prompts)"
+    ],
+    "name": "ChatGPT Data Science Prompts",
+    "source": "https://github.com/travistangvh/ChatGPT-Data-Science-Prompts",
+    "rules": "2026-11-01.2"
+  },
+  "github:aspirincode/papers-for-molecular-design-using-dl": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (AspirinCode/papers-for-molecular-design-using-DL)"
+    ],
+    "name": "Papers for molecular design using DL",
+    "source": "https://github.com/AspirinCode/papers-for-molecular-design-using-DL",
+    "rules": "2026-11-01.2"
+  },
+  "github:joylarkin/awesome-ai-market-maps": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (joylarkin/Awesome-AI-Market-Maps)"
+    ],
+    "name": "Awesome AI Market Maps",
+    "source": "https://github.com/joylarkin/Awesome-AI-Market-Maps",
+    "rules": "2026-11-01.2"
+  },
+  "github:yigtwxx/awesome-rag-production": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (Yigtwxx/awesome-rag-production)"
+    ],
+    "name": "Awesome RAG Production",
+    "source": "https://github.com/Yigtwxx/awesome-rag-production",
+    "rules": "2026-11-01.2"
+  },
+  "github:eynaexp/reva": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "REVA",
+    "source": "https://github.com/EynaExp/reva",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:zveren001/ltx-2.3-10eros": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "LTX 2.3 10Eros Image-to-Video",
+    "source": "https://huggingface.co/spaces/Zveren001/LTX-2.3-10Eros",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:gugugagaxsemicolon/catfish-check": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Catfish Check",
+    "source": "https://huggingface.co/spaces/gugugagaXsemicolon/Catfish-Check",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:moullbac2027sm/my-photo-check": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "My Photo Check",
+    "source": "https://huggingface.co/spaces/Moullbac2027sm/My-Photo-Check",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:barlu1980/ai-image-deepfake-detector": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "AI Image & Deepfake Detector",
+    "source": "https://huggingface.co/spaces/barlu1980/ai-image-deepfake-detector",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:gracie1234/safe-deal-check": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Safe Deal Check",
+    "source": "https://huggingface.co/spaces/gracie1234/Safe-Deal-Check",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:selam22/face-recognition": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Face Recognition",
+    "source": "https://huggingface.co/spaces/selam22/face-recognition",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:scourged/face-recognition-search": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Face Recognition Search",
+    "source": "https://huggingface.co/spaces/Scourged/face-recognition-search",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:4475nagga/online-face-search-service": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Online Face Search Service",
+    "source": "https://huggingface.co/spaces/4475nagga/online-face-search-service",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:ayushasdasd/ltx-video-0-9-8-13b-distilled": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "LTX Video 0.9.8 13B Distilled",
+    "source": "https://huggingface.co/spaces/ayushasdasd/ltx-video-0-9-8-13b-distilled",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:ademarfj/face-search-online": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Reverse Face Search — Find Anyone by Photo",
+    "source": "https://huggingface.co/spaces/ademarfj/Face-Search-Online",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:mano14/omni-video-factory": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Omni-Video-Factory",
+    "source": "https://huggingface.co/spaces/mano14/omni-video-factory",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:kgoldtherapy/fast-4-steps-wan-2-2-i2v-14b-lightning-lora": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Fast 4 steps Wan 2.2 I2V (14B) with Lightning LoRA",
+    "source": "https://huggingface.co/spaces/kgoldtherapy/fast-4-steps-wan-2-2-i2v-14b-lightning-lora",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:aaster/uncensored-image-to-video-alchemist": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Uncensored Image-to-Video Alchemist",
+    "source": "https://huggingface.co/spaces/Aaster/uncensored-image-to-video-alchemist",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:theja07/keemon-evolution-voices": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Keemon Evolution Voices",
+    "source": "https://huggingface.co/spaces/theja07/keemon-evolution-voices",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:theja07/zero-human-video-rsi": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Zero-Human Video Inference Optimization",
+    "source": "https://huggingface.co/spaces/theja07/zero-human-video-rsi",
+    "rules": "2026-11-01.2"
+  },
+  "github:steven2358/awesome-music-ai": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA",
+      "RECHAZO isTool: nombre de colección/recurso (steven2358/awesome-music-ai)"
+    ],
+    "name": "Awesome Music AI",
+    "source": "https://github.com/steven2358/awesome-music-ai",
+    "rules": "2026-11-01.2"
+  },
+  "web:apps.apple.com/app/id6446047813": {
+    "at": "2026-12-27",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Petey",
+    "source": "https://apps.apple.com/app/id6446047813",
     "rules": "2026-11-01.2"
   }
 }
