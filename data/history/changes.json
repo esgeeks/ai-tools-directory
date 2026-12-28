@@ -2,81 +2,6 @@
   "events": [
     {
       "date": "2026-11-08",
-      "id": "huggingface:intruzo/krea-2-turbo_v2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:tristmeister/heiss-ui",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:ashleykleynhans/stable-diffusion-docker",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:opencues/opencues",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "huggingface:observantdistressed/minimax-h3-turbo",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:strnad/heartmuse",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:lexica.art",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:openart.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:prompthero.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:promptbase.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:civitai.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:rentry.org/sdmodels",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:stablehorde.net",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:diffusiondb.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:publicprompts.art",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
       "id": "web:fliki.ai",
       "type": "review"
     },
@@ -13023,6 +12948,86 @@
       "date": "2026-12-27",
       "id": "huggingface:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
       "type": "unpublished"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:gentleman-programming/gentle-shell-gpui",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:oy-ai/konyok",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:sherwinvishesh/bungee",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:joranemla/dsh-pojia",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:khang99kl/claude-skills-zh",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:bharinosha/voice-clone",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:binkljinokef/claude-code-skills",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:kriswuli006/ecommerce-product-image-skill",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:suchyue/ai-video-object-remover",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:xelvi/ai-face-expression-editor",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:memaybeo/ai-360-panorama-generator",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:speridlabs/iris-360",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "github:covai-labs/decant",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:unisper/krea2_studio_next",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "huggingface:fastgpu/vram-and-gpu-cost-calculator",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "categories"
+      ]
     }
   ]
 }

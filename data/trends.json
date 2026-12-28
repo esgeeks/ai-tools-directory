@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -57,6 +57,15 @@
       "rate": 17.428425057933374
     },
     {
+      "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
+      "kind": "hf_likes",
+      "delta": 226,
+      "from": 283,
+      "to": 509,
+      "days": 15,
+      "rate": 12.384723710336916
+    },
+    {
       "id": "github:horace-maxwell/factpack",
       "kind": "github_stars",
       "delta": 151,
@@ -91,6 +100,15 @@
       "to": 2938,
       "days": 14,
       "rate": 7.189474919513985
+    },
+    {
+      "id": "huggingface:hugging-apps/bfs-best-face-swap",
+      "kind": "hf_likes",
+      "delta": 258,
+      "from": 1326,
+      "to": 1584,
+      "days": 15,
+      "rate": 6.955213871621778
     },
     {
       "id": "github:unslothai/unsloth",
@@ -165,6 +183,15 @@
       "rate": 2.743286445894776
     },
     {
+      "id": "huggingface:baka999/minimax-h3-turbo-lora-uncensored",
+      "kind": "hf_likes",
+      "delta": 42,
+      "from": 222,
+      "to": 264,
+      "days": 15,
+      "rate": 2.546624062881496
+    },
+    {
       "id": "github:tabularisdb/tabularis",
       "kind": "github_stars",
       "delta": 168,
@@ -190,33 +217,6 @@
       "to": 329,
       "days": 14,
       "rate": 2.000730860612738
-    },
-    {
-      "id": "github:theoperatorlogs/operator-clipper",
-      "kind": "github_stars",
-      "delta": 24,
-      "from": 123,
-      "to": 147,
-      "days": 14,
-      "rate": 1.8246862110472932
-    },
-    {
-      "id": "github:zackriya-solutions/meetily",
-      "kind": "github_stars",
-      "delta": 291,
-      "from": 33478,
-      "to": 33769,
-      "days": 14,
-      "rate": 1.5892388205152757
-    },
-    {
-      "id": "huggingface:briaai/fibo-2.0-editing",
-      "kind": "hf_likes",
-      "delta": 26,
-      "from": 278,
-      "to": 304,
-      "days": 14,
-      "rate": 1.435609838973005
     }
   ]
 }
