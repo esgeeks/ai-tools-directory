@@ -1,256 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-08",
-      "id": "web:fliki.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:pictory.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:kling.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:hailuoai.video",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:labs.google/fx/tools/flow",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "web:seed.bytedance.com/en/seedance2_0",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:23blocks-os/ai-maestro",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:agent-of-empires/agent-of-empires",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:agenta-ai/agenta",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:alibaba/qz-browser-agent",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:banan1cee/whale_gril",
-      "type": "updated",
-      "fields": [
-        "name",
-        "description.original",
-        "categories",
-        "platforms",
-        "pricing",
-        "license.spdx",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:ivanmurzak/unity-mcp",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:jackwener/opencli",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:janhq/jan",
-      "type": "updated",
-      "fields": [
-        "name"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:javis603/token-monitor",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:jetbrains/thinkrail",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "categories"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:kizuna-ai-lab/sokuji",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:kortix-ai/suna",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:learningcircuit/local-deep-research",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:lexmount/moli",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:lidge-jun/opencodex",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:michael-a-kuykendall/shimmy",
-      "type": "updated",
-      "fields": [
-        "description.original",
-        "categories",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:microsoft/tokeneconomizer",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:microsoft/tokeneconomizer",
-      "type": "updated",
-      "fields": [
-        "platforms"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:modelflare-ai/anymodelbot",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:netease-youdao/lobsterai",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:nocobase/nocobase",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:open-webui/open-webui",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:openagents-org/openagents",
-      "type": "updated",
-      "fields": [
-        "description.original"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:openfilm/openfilm",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:openinterpreter/openinterpreter",
-      "type": "unpublished"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "github:pbek/qownnotes",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:ggml-org/whisper.cpp",
-      "type": "added"
-    },
-    {
       "date": "2026-11-09",
       "id": "github:neonbjb/tortoise-tts",
       "type": "review"
@@ -13028,6 +12778,252 @@
         "description.original",
         "categories"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:alesha-pro/tundra",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:yyexee/prompt-injection",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "huggingface:final-bench/backpropagation-free-challenge",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "huggingface:nichoo5/ai-voice-isolator",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "huggingface:akash1hf/ideaquest",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "huggingface:lenangdung/trieu-loc-meet",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "web:mutable.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:ashleykleynhans/stable-diffusion-docker",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:barni007-pro/ollama_desktop_client",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:blue-idea/liorui",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:clipy-recorder/video-to-markdown",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:comfy-org/comfyui",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:digitalsamba/claude-code-video-toolkit",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:gradiated/grad",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:isair/jarvis",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:ivanmurzak/unity-mcp",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:jackwener/opencli",
+      "type": "updated",
+      "fields": [
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:janhq/jan",
+      "type": "updated",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:javis603/token-monitor",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:jetbrains/thinkrail",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:jhlee0409/claude-code-history-viewer",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:kizuna-ai-lab/sokuji",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:kobshobe/qy_translate",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:kortix-ai/suna",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:kunagent/kun",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:langfuse/langfuse",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:learningcircuit/local-deep-research",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:leemysw/yovoice",
+      "type": "updated",
+      "fields": [
+        "name",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:leon-ai/leon",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:leon-ai/leon",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:lexmount/moli",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:sahenjp/rustxng",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "github:yusufkaraaslan/skill_seekers",
+      "type": "unpublished"
     }
   ]
 }
