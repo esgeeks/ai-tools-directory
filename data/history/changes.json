@@ -2,181 +2,6 @@
   "events": [
     {
       "date": "2026-11-09",
-      "id": "github:neonbjb/tortoise-tts",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:rsxdalv/tts-webui",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:multimodalart/wan2-1-fast",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:lightricks/ltx-video-distilled",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:tencentarc/instantmesh",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:multimodalart/flux-lora-the-explorer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:timbrooks/instruct-pix2pix",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:coherelabs/c4ai-command",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:ysharma/chatgpt4",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:fancyfeast/joy-caption-pre-alpha",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:osanseviero/instantcoder",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:jamesliu1217/easycontrol_ghibli",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:compvis/stable-diffusion-license",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:asahina2k/animagine-xl-3.1",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:gokaygokay/flux-prompt-generator",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:softcatala/whisper-ctranslate2",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:shinyobjectz/raea",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:dongbumlee/ontosmith",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:yc-software/minecraft-agent-harness",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:m3st3rj4k3l/flux.2-klein-multi-lora-v2",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:fanhuayishiy/ai-crew-pass",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:umaircxnd/minimax-h3-turbo-lora-uncensored-workflow",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:prunaai/p-h3-image",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:silveroxides/dlss-5-anything-w-prompt",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:manho/panelize",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:azoo92i/autoapplymax",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:dcspark/shinkai-node",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:simarsinghrayat/linux-shortcut-center",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:nvidia/nemotron-transcribe",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:ppxxyy/h3-turbo-lora",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:cumasystem/omni-videos-custom",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:ghostrider761/qwen-image-2.1-uncensored-gguf",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:townbox/ava",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:horry0214/sideask",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "github:acorderob/sd-webui-prompt-postprocessor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-09",
       "id": "github:prism-shadow/travel-agent",
       "type": "added"
     },
@@ -13024,6 +12849,250 @@
       "date": "2026-12-29",
       "id": "github:yusufkaraaslan/skill_seekers",
       "type": "unpublished"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:yigitkonur/cli-continues",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:wellmade-play/deepseek-jailbreak-proxy",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:tencent/hunyuan3d-2mv",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:colombo-77/trapman",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:simeronai/marlin",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:riksarkivet/htr_demo",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:prithivmlmods/wan2.2-fast",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:mrfakename/tinyasr",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:glebmang/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:zrg-team/memorall",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:lakh45vinder4679/lakhmind",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:yasuogg/kasbahtts-v1",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:aura-studio/auramovie",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:vaistudio/photo-to-3d-head",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:abstracta/browser-copilot",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:adityaarsharma/sitewalk",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:agentes-chat/agentes-chat",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:aientech/dossier",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:alexsergivan/kwant",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:amrdab/clawdcursor",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:androoagi/starnet",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:anil-matcha/open-generative-ai",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:anus-dev/anus",
+      "type": "updated",
+      "fields": [
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:apache/maka",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.official"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:asheshgoplani/agent-deck",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:atomicbot-ai/atomic-chat",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:av/harbor",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:awslabs/cli-agent-orchestrator",
+      "type": "updated",
+      "fields": [
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:lidge-jun/opencodex",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:linshenkx/prompt-optimizer",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:lszl84/gritcode",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "github:open-legal-products/mike",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:linoyts/smart-character-swap-flux2-klein",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:multimodalart/minimax-h3-audio-to-video",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "huggingface:prunaai/p-h3-image",
+      "type": "published-after-review"
     }
   ]
 }

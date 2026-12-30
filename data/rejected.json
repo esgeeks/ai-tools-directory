@@ -1,6 +1,6 @@
 {
   "github:f/prompts.chat": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO isTool: tema excluido: awesome-list"
     ],
@@ -9,7 +9,7 @@
     "rules": "2026-11-01.2"
   },
   "github:chenfei-wu/taskmatrix": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO isTool: no es una herramienta: \"paper:\""
     ],
@@ -18,7 +18,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/chatbot": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notFork: fork o plantilla"
     ],
@@ -27,57 +27,12 @@
     "rules": "2026-11-01.2"
   },
   "github:opencx-labs/openchat": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
     "name": "OpenChat",
     "source": "https://github.com/opencx-labs/OpenChat",
-    "rules": "2026-11-01.2"
-  },
-  "github:nutlope/twitterbio": {
-    "at": "2026-11-14",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Twitterbio",
-    "source": "https://github.com/Nutlope/twitterbio",
-    "rules": "2026-11-01.2"
-  },
-  "github:talkingwallace/chatgpt-paper-reader": {
-    "at": "2026-11-14",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (talkingwallace/ChatGPT-Paper-Reader)"
-    ],
-    "name": "ChatGPT Paper Reader",
-    "source": "https://github.com/talkingwallace/ChatGPT-Paper-Reader",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:pixelsmile/pixelsmile-demo": {
-    "at": "2026-11-14",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (BUILD_ERROR)"
-    ],
-    "name": "PixelSmile Demo",
-    "source": "https://huggingface.co/spaces/PixelSmile/PixelSmile-Demo",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:imstevenpmwork/lerobot-adoption-dashboard": {
-    "at": "2026-11-14",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "LeRobot Project Pulse",
-    "source": "https://huggingface.co/spaces/imstevenpmwork/lerobot-adoption-dashboard",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:tomaarsen/pixel-art-atlas-search": {
-    "at": "2026-11-14",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model weights\""
-    ],
-    "name": "Pixel Atlas",
-    "source": "https://huggingface.co/spaces/tomaarsen/pixel-art-atlas-search",
     "rules": "2026-11-01.2"
   },
   "github:trackboatwrightplan/github-copilot-app": {
@@ -299,7 +254,7 @@
     "rules": "2026-11-01.2"
   },
   "github:mayooear/ai-pdf-chatbot-langchain": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -308,7 +263,7 @@
     "rules": "2026-11-01.2"
   },
   "github:myreader-io/mygptreader": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -444,7 +399,7 @@
     "rules": "2026-11-01.2"
   },
   "github:transitive-bullshit/agentic": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -499,7 +454,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/ai": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -535,7 +490,7 @@
     "rules": "2026-11-01.2"
   },
   "github:richardgill/llm-ui": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -3912,123 +3867,6 @@
     "source": "https://easychat-ai.app/",
     "rules": "2026-11-01.2"
   },
-  "curated:photoroom.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Photoroom",
-    "source": "https://www.photoroom.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:synthesia.io": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Synthesia",
-    "source": "https://www.synthesia.io/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:descript.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Descript",
-    "source": "https://www.descript.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:opus.pro": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "OpusClip",
-    "source": "https://www.opus.pro/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:suno.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:udio.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:podcast.adobe.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Adobe Podcast",
-    "source": "https://podcast.adobe.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:grammarly.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Grammarly",
-    "source": "https://www.grammarly.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:copy.ai": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Copy.ai",
-    "source": "https://www.copy.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:notion.com/product/ai": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Notion AI",
-    "source": "https://www.notion.com/product/ai",
-    "rules": "2026-11-01.2"
-  },
-  "curated:elicit.com": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Elicit",
-    "source": "https://elicit.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:bolt.new": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Bolt.new",
-    "source": "https://bolt.new/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:upscayl.org": {
-    "at": "2026-12-29",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Upscayl",
-    "source": "https://upscayl.org/",
-    "rules": "2026-11-01.2"
-  },
   "github:opengvlab/ask-anything": {
     "at": "2026-12-29",
     "reasons": [
@@ -4081,6 +3919,195 @@
     ],
     "name": "AI Red Lines",
     "source": "https://yourairedlines.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:photoroom.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Photoroom",
+    "source": "https://www.photoroom.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:synthesia.io": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Synthesia",
+    "source": "https://www.synthesia.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:descript.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Descript",
+    "source": "https://www.descript.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:opus.pro": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "OpusClip",
+    "source": "https://www.opus.pro/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:suno.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:udio.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:podcast.adobe.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Adobe Podcast",
+    "source": "https://podcast.adobe.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:grammarly.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Grammarly",
+    "source": "https://www.grammarly.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:copy.ai": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Copy.ai",
+    "source": "https://www.copy.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:notion.com/product/ai": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Notion AI",
+    "source": "https://www.notion.com/product/ai",
+    "rules": "2026-11-01.2"
+  },
+  "curated:elicit.com": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Elicit",
+    "source": "https://elicit.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:bolt.new": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Bolt.new",
+    "source": "https://bolt.new/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:upscayl.org": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Upscayl",
+    "source": "https://upscayl.org/",
+    "rules": "2026-11-01.2"
+  },
+  "github:nutlope/twitterbio": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Twitterbio",
+    "source": "https://github.com/Nutlope/twitterbio",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:faceonlive/face-search-online": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Reverse Face Search — Find Anyone by Photo",
+    "source": "https://huggingface.co/spaces/FaceOnLive/Face-Search-Online",
+    "rules": "2026-11-01.2"
+  },
+  "github:talkingwallace/chatgpt-paper-reader": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (talkingwallace/ChatGPT-Paper-Reader)"
+    ],
+    "name": "ChatGPT Paper Reader",
+    "source": "https://github.com/talkingwallace/ChatGPT-Paper-Reader",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:hide1/moss-image-character-catalog": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "MOSS-Image Character & Style Catalog",
+    "source": "https://huggingface.co/spaces/hide1/MOSS-Image-Character-Catalog",
+    "rules": "2026-11-01.2"
+  },
+  "github:avaray/stable-diffusion-simple-wildcards": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO isTool: tema excluido: prompts"
+    ],
+    "name": "Stable diffusion simple wildcards",
+    "source": "https://github.com/Avaray/stable-diffusion-simple-wildcards",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:darkc0de/iamawake": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "AWAKE",
+    "source": "https://huggingface.co/spaces/darkc0de/IAMAWAKE",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:kantoarilala/isscan-ia": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "ISSCAN - Projet IA",
+    "source": "https://huggingface.co/spaces/kantoarilala/isscan-ia",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:olivbernardo/analise_sicor_4": {
+    "at": "2026-12-30",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "SICOR Consulta CPF CNPJ",
+    "source": "https://huggingface.co/spaces/olivbernardo/analise_sicor_4",
     "rules": "2026-11-01.2"
   }
 }
