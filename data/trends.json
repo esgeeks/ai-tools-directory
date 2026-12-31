@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
-    {
-      "id": "github:codewithnitish01/openultron",
-      "kind": "github_stars",
-      "delta": 4961,
-      "from": 210,
-      "to": 5171,
-      "days": 14,
-      "rate": 307.6681591485316
-    },
-    {
-      "id": "github:mirabase/mirabase",
-      "kind": "github_stars",
-      "delta": 1595,
-      "from": 176,
-      "to": 1771,
-      "days": 14,
-      "rate": 106.09782178541943
-    },
     {
       "id": "github:stanislavv01/pdfctx",
       "kind": "github_stars",
@@ -48,15 +30,6 @@
       "rate": 38.13564205571533
     },
     {
-      "id": "github:wzc520pyfm/open-intelligent-ui",
-      "kind": "github_stars",
-      "delta": 944,
-      "from": 658,
-      "to": 1602,
-      "days": 14,
-      "rate": 35.47769252173352
-    },
-    {
       "id": "github:clipy-recorder/video-to-markdown",
       "kind": "github_stars",
       "delta": 747,
@@ -64,6 +37,24 @@
       "to": 1165,
       "days": 14,
       "rate": 34.53008721502051
+    },
+    {
+      "id": "github:beautifulrem/forge-neo-remi",
+      "kind": "github_stars",
+      "delta": 1810,
+      "from": 4038,
+      "to": 5848,
+      "days": 15,
+      "rate": 28.308908930815914
+    },
+    {
+      "id": "github:nexu-io/openmotion",
+      "kind": "github_stars",
+      "delta": 1781,
+      "from": 20071,
+      "to": 21852,
+      "days": 15,
+      "rate": 12.555648209991508
     },
     {
       "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
@@ -84,6 +75,15 @@
       "rate": 11.611393111451337
     },
     {
+      "id": "github:nano-muse/nanomuse",
+      "kind": "github_stars",
+      "delta": 587,
+      "from": 4592,
+      "to": 5179,
+      "days": 15,
+      "rate": 8.615600111053727
+    },
+    {
       "id": "github:anil-matcha/open-generative-ai",
       "kind": "github_stars",
       "delta": 1646,
@@ -91,15 +91,6 @@
       "to": 40710,
       "days": 14,
       "rate": 8.32268993571293
-    },
-    {
-      "id": "github:wangzan101/mika",
-      "kind": "github_stars",
-      "delta": 855,
-      "from": 11355,
-      "to": 12210,
-      "days": 14,
-      "rate": 8.00605316807966
     },
     {
       "id": "huggingface:apuapi2020/qwen-image-2.1-uncensored-aio-loras",
@@ -138,13 +129,13 @@
       "rate": 6.183537348265986
     },
     {
-      "id": "github:unslothai/unsloth",
+      "id": "github:makecindy/cindy",
       "kind": "github_stars",
-      "delta": 1772,
-      "from": 83642,
-      "to": 85414,
+      "delta": 643,
+      "from": 11242,
+      "to": 11885,
       "days": 15,
-      "rate": 6.125220739818614
+      "rate": 6.050977501883743
     },
     {
       "id": "github:aientech/dossier",
@@ -156,22 +147,31 @@
       "rate": 5.381577750225041
     },
     {
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
+      "id": "github:can1357/oh-my-pi",
       "kind": "github_stars",
-      "delta": 571,
-      "from": 20812,
-      "to": 21383,
-      "days": 14,
-      "rate": 3.953285119313962
+      "delta": 1090,
+      "from": 41214,
+      "to": 42304,
+      "days": 15,
+      "rate": 5.365878510623551
     },
     {
-      "id": "github:vincentwei1021/anything2explainer",
+      "id": "github:microsoft/tokeneconomizer",
       "kind": "github_stars",
-      "delta": 249,
-      "from": 4076,
-      "to": 4325,
-      "days": 14,
-      "rate": 3.8764548970772466
+      "delta": 517,
+      "from": 9295,
+      "to": 9812,
+      "days": 15,
+      "rate": 5.348116883549481
+    },
+    {
+      "id": "github:netease-youdao/lobsterai",
+      "kind": "github_stars",
+      "delta": 323,
+      "from": 6760,
+      "to": 7083,
+      "days": 15,
+      "rate": 3.914073406494106
     },
     {
       "id": "github:agentes-chat/agentes-chat",
@@ -181,6 +181,24 @@
       "to": 2527,
       "days": 14,
       "rate": 3.846358625452973
+    },
+    {
+      "id": "github:n1neman/sapper-v2",
+      "kind": "github_stars",
+      "delta": 193,
+      "from": 3075,
+      "to": 3268,
+      "days": 15,
+      "rate": 3.4524889572596753
+    },
+    {
+      "id": "github:clipcat-ai/clipcat-skill",
+      "kind": "github_stars",
+      "delta": 92,
+      "from": 674,
+      "to": 766,
+      "days": 15,
+      "rate": 3.419153072736965
     },
     {
       "id": "github:digitalsamba/claude-code-video-toolkit",
@@ -199,24 +217,6 @@
       "to": 25679,
       "days": 14,
       "rate": 3.135177335781248
-    },
-    {
-      "id": "github:linshenkx/prompt-optimizer",
-      "kind": "github_stars",
-      "delta": 624,
-      "from": 43679,
-      "to": 44303,
-      "days": 15,
-      "rate": 2.984006856504237
-    },
-    {
-      "id": "github:langfuse/langfuse",
-      "kind": "github_stars",
-      "delta": 575,
-      "from": 38608,
-      "to": 39183,
-      "days": 14,
-      "rate": 2.9244766208012893
     }
   ]
 }

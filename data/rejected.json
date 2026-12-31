@@ -1,6 +1,6 @@
 {
   "github:f/prompts.chat": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO isTool: tema excluido: awesome-list"
     ],
@@ -9,7 +9,7 @@
     "rules": "2026-11-01.2"
   },
   "github:chenfei-wu/taskmatrix": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO isTool: no es una herramienta: \"paper:\""
     ],
@@ -18,7 +18,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/chatbot": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notFork: fork o plantilla"
     ],
@@ -27,7 +27,7 @@
     "rules": "2026-11-01.2"
   },
   "github:opencx-labs/openchat": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -35,226 +35,8 @@
     "source": "https://github.com/opencx-labs/OpenChat",
     "rules": "2026-11-01.2"
   },
-  "github:trackboatwrightplan/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/trackboatwrightplan/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:trapaccountant/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TrapAccountant/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:trackersnailgrip/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/trackersnailgrip/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:toppatronweave/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/toppatronweave/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:tradesmanrecord/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TradesmanRecord/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:trapbladesmith/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TrapBladesmith/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:turquoiseconsultant/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TurquoiseConsultant/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:turkeydesignate/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TurkeyDesignate/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:webbookkeeper/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/WebBookkeeper/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:tealplesense/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/Tealplesense/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:topconstableinlet67/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/topconstableinlet67/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:unitsenseimonitor/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/unitsenseimonitor/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:trapkrostride/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/Trapkrostride/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:truedefenderrouter/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TrueDefenderRouter/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:tarantulacorrect/github-copilot-app": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: tema excluido: awesome"
-    ],
-    "name": "GitHub Copilot app",
-    "source": "https://github.com/TarantulaCorrect/GitHub-Copilot-app",
-    "rules": "2026-11-01.2"
-  },
-  "github:dylanjcastillo/shell-genie": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA",
-      "RECHAZO notArchived: repositorio archivado o deshabilitado"
-    ],
-    "name": "Shell Genie",
-    "source": "https://github.com/dylanjcastillo/shell-genie",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:fabrice-tiercelin/supir": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO spaceRunning: Space no en ejecución (RUNTIME_ERROR)"
-    ],
-    "name": "Wan Alpha I2V (WIP)",
-    "source": "https://huggingface.co/spaces/Fabrice-TIERCELIN/SUPIR",
-    "rules": "2026-11-01.2"
-  },
-  "github:clevercli/clevercli": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO notArchived: repositorio archivado o deshabilitado"
-    ],
-    "name": "Clevercli",
-    "source": "https://github.com/clevercli/clevercli",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:huggingai4engineering/cadgenbench": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA",
-      "RECHAZO isTool: no es una herramienta: \"leaderboard\""
-    ],
-    "name": "CADGenBench Leaderboard",
-    "source": "https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench",
-    "rules": "2026-11-01.2"
-  },
-  "github:mountaineerbr/shellchatgpt": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO notLibrary: parece una biblioteca/framework (lib:wrapper for)"
-    ],
-    "name": "shellChatGPT",
-    "source": "https://github.com/mountaineerbr/shellChatGPT",
-    "rules": "2026-11-01.2"
-  },
-  "github:dejorrit/commit-assist": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO notArchived: repositorio archivado o deshabilitado"
-    ],
-    "name": "CommitAssist",
-    "source": "https://github.com/dejorrit/commit-assist",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:megapotatoai/face-enhancer": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "AI Face Restoration",
-    "source": "https://huggingface.co/spaces/MegaPotatoAI/Face-Enhancer",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:jgkwak/solv3r": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model weights\""
-    ],
-    "name": "Solv3R",
-    "source": "https://huggingface.co/spaces/jgkwak/solv3r",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:juiceb0xc0de/byogguf": {
-    "at": "2026-11-15",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\""
-    ],
-    "name": "BYOGGUF",
-    "source": "https://huggingface.co/spaces/juiceb0xc0de/BYOGGUF",
-    "rules": "2026-11-01.2"
-  },
   "github:mayooear/ai-pdf-chatbot-langchain": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -263,7 +45,7 @@
     "rules": "2026-11-01.2"
   },
   "github:myreader-io/mygptreader": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -399,7 +181,7 @@
     "rules": "2026-11-01.2"
   },
   "github:transitive-bullshit/agentic": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -454,7 +236,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/ai": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -490,7 +272,7 @@
     "rules": "2026-11-01.2"
   },
   "github:richardgill/llm-ui": {
-    "at": "2026-12-30",
+    "at": "2026-12-31",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -3921,123 +3703,6 @@
     "source": "https://yourairedlines.com/",
     "rules": "2026-11-01.2"
   },
-  "curated:photoroom.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Photoroom",
-    "source": "https://www.photoroom.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:synthesia.io": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Synthesia",
-    "source": "https://www.synthesia.io/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:descript.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Descript",
-    "source": "https://www.descript.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:opus.pro": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "OpusClip",
-    "source": "https://www.opus.pro/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:suno.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:udio.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:podcast.adobe.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Adobe Podcast",
-    "source": "https://podcast.adobe.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:grammarly.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Grammarly",
-    "source": "https://www.grammarly.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:copy.ai": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Copy.ai",
-    "source": "https://www.copy.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:notion.com/product/ai": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Notion AI",
-    "source": "https://www.notion.com/product/ai",
-    "rules": "2026-11-01.2"
-  },
-  "curated:elicit.com": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Elicit",
-    "source": "https://elicit.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:bolt.new": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Bolt.new",
-    "source": "https://bolt.new/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:upscayl.org": {
-    "at": "2026-12-30",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Upscayl",
-    "source": "https://upscayl.org/",
-    "rules": "2026-11-01.2"
-  },
   "github:nutlope/twitterbio": {
     "at": "2026-12-30",
     "reasons": [
@@ -4108,6 +3773,196 @@
     ],
     "name": "SICOR Consulta CPF CNPJ",
     "source": "https://huggingface.co/spaces/olivbernardo/analise_sicor_4",
+    "rules": "2026-11-01.2"
+  },
+  "curated:photoroom.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Photoroom",
+    "source": "https://www.photoroom.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:synthesia.io": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Synthesia",
+    "source": "https://www.synthesia.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:descript.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Descript",
+    "source": "https://www.descript.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:opus.pro": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "OpusClip",
+    "source": "https://www.opus.pro/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:suno.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:udio.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:podcast.adobe.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Adobe Podcast",
+    "source": "https://podcast.adobe.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:grammarly.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Grammarly",
+    "source": "https://www.grammarly.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:copy.ai": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Copy.ai",
+    "source": "https://www.copy.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:notion.com/product/ai": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Notion AI",
+    "source": "https://www.notion.com/product/ai",
+    "rules": "2026-11-01.2"
+  },
+  "curated:elicit.com": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Elicit",
+    "source": "https://elicit.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:bolt.new": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Bolt.new",
+    "source": "https://bolt.new/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:upscayl.org": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Upscayl",
+    "source": "https://upscayl.org/",
+    "rules": "2026-11-01.2"
+  },
+  "github:mahseema/awesome-ai-tools": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (mahseema/awesome-ai-tools)"
+    ],
+    "name": "Awesome AI Tools",
+    "source": "https://github.com/mahseema/awesome-ai-tools",
+    "rules": "2026-11-01.2"
+  },
+  "github:dylanjcastillo/shell-genie": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA",
+      "RECHAZO notArchived: repositorio archivado o deshabilitado"
+    ],
+    "name": "Shell Genie",
+    "source": "https://github.com/dylanjcastillo/shell-genie",
+    "rules": "2026-11-01.2"
+  },
+  "github:zeeekh35k/ai-jailbreak": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "ai-jailbreak",
+    "source": "https://github.com/zeeekh35k/ai-jailbreak",
+    "rules": "2026-11-01.2"
+  },
+  "github:clevercli/clevercli": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO notArchived: repositorio archivado o deshabilitado"
+    ],
+    "name": "Clevercli",
+    "source": "https://github.com/clevercli/clevercli",
+    "rules": "2026-11-01.2"
+  },
+  "github:mountaineerbr/shellchatgpt": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO notLibrary: parece una biblioteca/framework (lib:wrapper for)"
+    ],
+    "name": "shellChatGPT",
+    "source": "https://github.com/mountaineerbr/shellChatGPT",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:ezegalllardo/creative-product-ads-genads-studio": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Creative Product Ads — GenAds Studio",
+    "source": "https://huggingface.co/spaces/EzeGalllardo/creative-product-ads-genads-studio",
+    "rules": "2026-11-01.2"
+  },
+  "github:dejorrit/commit-assist": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO notArchived: repositorio archivado o deshabilitado"
+    ],
+    "name": "CommitAssist",
+    "source": "https://github.com/dejorrit/commit-assist",
+    "rules": "2026-11-01.2"
+  },
+  "github:myk-mykoala-ai/mercurius": {
+    "at": "2026-12-31",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Mercurius",
+    "source": "https://github.com/MYK-MYKOALA-AI/Mercurius",
     "rules": "2026-11-01.2"
   }
 }
