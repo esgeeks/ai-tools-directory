@@ -1,130 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-09",
-      "id": "github:yolow92/pagesift",
-      "type": "updated",
-      "fields": [
-        "urls.official",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:amisima/qwen-2.1-turbo",
-      "type": "published-after-review"
-    },
-    {
-      "date": "2026-11-09",
-      "id": "huggingface:amisima/qwen-2.1-turbo",
-      "type": "updated",
-      "fields": [
-        "name",
-        "description.original",
-        "categories"
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:dair-ai/prompt-engineering-guide",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:ebony-vinyl/eac-design-world",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:runanywhereai/trnrt",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:danielgross/teleprompter",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:thea2026/image-to-video",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:dodaios/ste80-humanizer",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:zaxiu88888/issue-rag",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:daankular/h3eros",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:eyuputku57-ops/-coregold---global-virtual-card-platform-for-media-buying-ai-saas-cross-border-payments",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:onlyreadai/onlyread",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:townbox/motionbricks-playground",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:abdallahmagdy15/mudriknow",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:kazekaze93/sd-webui-style-organizer",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:edge0/audio8-tts-realistic-air",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:hclivess/ollama-batch-processor",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:zebbern/agent-collab",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:fastgpu/vram-and-gpu-cost-calculator",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:phineas1500/onhand",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:ashfordeou/grasp",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:alzwded/openaudiobookify",
-      "type": "added"
-    },
-    {
       "date": "2026-11-10",
       "id": "huggingface:hyz317/hairdeck",
       "type": "added"
@@ -13127,6 +13003,181 @@
       "fields": [
         "pricing",
         "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:soulteary/docker-prompt-generator",
+      "type": "review"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:opencrabs/opencrabs",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:tianyucodings/nanoskydive",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "huggingface:alexnasa/outoflipsync",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "huggingface:saifsilverhand/iraqi-speech-to-text",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "huggingface:amisima1/ltx-2.3-studio",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "web:omalled.com/projects/apps/uncraq",
+      "type": "review"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "curated:deepl.com",
+      "type": "unpublished"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:ayaankranthi/multi-model-assistant",
+      "type": "unpublished"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:litmers-dev/litpage",
+      "type": "unpublished"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:nickjvandyke/opencode.nvim",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:nicosuave/comradex",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:nimbalyst/nimbalyst",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:ningbainb/deepseek-harness-desktop",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:nomadamas/cozyclay",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:off-grid-ai/ogam",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:officecli/officedex",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:pqthangv/autointernshipclaude",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:roe69/prompter",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "license.spdx",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:walidboulanouar/freefall",
+      "type": "updated",
+      "fields": [
+        "platforms",
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:weftcut/weftcut",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "github:yungsnat/reformed-agent",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "huggingface:ciaochris/humantouch",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms"
       ]
     }
   ]

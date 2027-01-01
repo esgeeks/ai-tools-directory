@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "tools": [
     {
       "id": "curated:canva.com",
@@ -845,7 +845,7 @@
       },
       "metrics": [],
       "validation": {
-        "status": "published",
+        "status": "review",
         "checks": {
           "identifiableSource": true,
           "aiEvidence": true,
@@ -861,9 +861,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): RECHAZO aiEvidence: sin evidencia de uso de IA"
+          "DESPUBLICADA tras 3 verificaciones fallidas: RECHAZO aiEvidence: sin evidencia de uso de IA"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -2589,11 +2589,11 @@
       },
       "related": [
         "github:tristmeister/heiss-ui",
+        "huggingface:amisima1/ltx-2.3-studio",
         "github:anil-matcha/open-generative-ai",
         "huggingface:prunaai/p-bench",
         "github:sankaiai/twitcanva-video-workflow",
-        "huggingface:suchyue/ai-video-object-remover",
-        "huggingface:asahina2k/animagine-xl-3.1"
+        "huggingface:suchyue/ai-video-object-remover"
       ],
       "dates": {
         "discovered": "2026-11-26",
@@ -4185,12 +4185,12 @@
         "en": []
       },
       "related": [
-        "curated:deepl.com",
         "github:strelov1/freehire",
         "github:win4r/aisuperdomain",
         "huggingface:ghostai1/audio-translator",
         "huggingface:weikaih/blip-3d",
-        "github:michaellod/byoky"
+        "github:michaellod/byoky",
+        "github:licon/ez-translate"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -6130,9 +6130,9 @@
         "github:fpawakening/kaelvik",
         "github:gh05tcrew/pentestagent",
         "github:capture0x/redwitness",
-        "github:yungsnat/reformed-agent",
         "github:racketlon/corebytes",
-        "github:edmen12/deskmcp"
+        "github:edmen12/deskmcp",
+        "github:iflytek/astron-rpa"
       ],
       "dates": {
         "discovered": "2026-11-07",
@@ -7717,9 +7717,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (33/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 32
+        "consecutiveFailures": 33
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -8953,8 +8953,8 @@
         "github:ekkolearnai/ekko-studio",
         "github:fuxicodex/fuxi",
         "github:riponcm/gemtype",
-        "github:rtk-ai/rtk",
-        "github:fnnx-ai/scikit-llm"
+        "github:officecli/officedex",
+        "github:rtk-ai/rtk"
       ],
       "dates": {
         "discovered": "2026-12-18",
@@ -9829,9 +9829,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (3/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -10316,9 +10316,9 @@
         "github:unslothai/unsloth",
         "github:off-grid-ai/ogam",
         "github:c4rohan/lampline",
+        "github:opencrabs/opencrabs",
         "github:codewithnitish01/openultron",
-        "github:licyk/sd-webui-all-in-one",
-        "github:holgertkey/tagent"
+        "github:licyk/sd-webui-all-in-one"
       ],
       "dates": {
         "discovered": "2026-11-19",
@@ -13932,9 +13932,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -14493,9 +14493,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -14949,9 +14949,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15081,9 +15081,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15352,9 +15352,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15484,9 +15484,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -15616,9 +15616,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -17226,9 +17226,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (43/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (44/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 43
+        "consecutiveFailures": 44
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -17358,9 +17358,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -18096,9 +18096,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -18643,7 +18643,7 @@
         }
       ],
       "validation": {
-        "status": "published",
+        "status": "review",
         "checks": {
           "identifiableSource": true,
           "aiEvidence": true,
@@ -18663,9 +18663,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): repositorio no encontrado (HTTP 404)"
+          "DESPUBLICADA tras 3 verificaciones fallidas: repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -20460,9 +20460,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -20592,9 +20592,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -21292,9 +21292,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -21778,10 +21778,10 @@
       "related": [
         "github:digitalsamba/claude-code-video-toolkit",
         "github:c4rohan/lampline",
+        "github:opencrabs/opencrabs",
         "github:codewithnitish01/openultron",
         "github:alexrudall/ruby-openai",
-        "github:licyk/sd-webui-all-in-one",
-        "github:holgertkey/tagent"
+        "github:licyk/sd-webui-all-in-one"
       ],
       "dates": {
         "discovered": "2026-12-28",
@@ -23184,9 +23184,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -23888,9 +23888,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -24020,9 +24020,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -24292,9 +24292,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (35/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (36/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 35
+        "consecutiveFailures": 36
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -25421,9 +25421,9 @@
         "github:unslothai/unsloth",
         "github:zackriya-solutions/meetily",
         "github:osmantic/ods",
+        "github:opencrabs/opencrabs",
         "github:codewithnitish01/openultron",
-        "github:alexrudall/ruby-openai",
-        "github:holgertkey/tagent"
+        "github:alexrudall/ruby-openai"
       ],
       "dates": {
         "discovered": "2026-11-05",
@@ -26319,13 +26319,13 @@
       "slug": "chaos-intelligence",
       "name": "Chaos Intelligence",
       "description": {
-        "original": "把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.\n\nhttps://github.com/user-attachments/assets/b3def22d-53de-4867-9644-0367949d7a06",
-        "originalLang": "en",
+        "original": "把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.\n\n把 main.chaos 最后一行的 await report(20) 改成 await report(30)，保存并重新运行。候选的输出从 61 变为 91，磁盘上的原函数仍返回输入本身。实验可离线运行，无需大模型密钥。",
+        "originalLang": "unknown",
         "es": null,
-        "en": "把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.\n\nhttps://github.com/user-attachments/assets/b3def22d-53de-4867-9644-0367949d7a06",
+        "en": null,
         "status": {
-          "es": "failed",
-          "en": "original"
+          "es": "pending",
+          "en": "pending"
         }
       },
       "categories": [
@@ -26357,10 +26357,10 @@
       "localExecution": null,
       "offline": null,
       "urls": {
-        "official": null,
+        "official": "https://chaosl.starsatai.com/",
         "github": "https://github.com/Cattmonkey/ChaosIntelligence",
         "huggingface": null,
-        "download": "https://github.com/Cattmonkey/ChaosIntelligence/releases/tag/v0.154.4",
+        "download": "https://github.com/Cattmonkey/ChaosIntelligence/releases/tag/v0.159.0",
         "docs": null,
         "pricing": null
       },
@@ -26390,9 +26390,9 @@
       "dates": {
         "discovered": "2026-11-06",
         "added": "2026-11-06",
-        "sourceUpdated": "2026-10-24",
-        "lastVerified": "2026-12-15",
-        "lastChangeDetected": null
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -26405,25 +26405,26 @@
       "provenance": {
         "name": "github:cattmonkey/chaosintelligence",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release v0.154.4",
+        "urls.download": "GitHub release v0.159.0",
         "platforms": "cli: descripción/temas: CLI",
         "categories": "automation: automation, workflow, agentic",
         "pricing": "sin evidencia de precio",
         "aiEvidence": "ai, llm, generative, agent, agents",
-        "worksEvidence": "release v0.154.4"
+        "worksEvidence": "release v0.159.0; sitio/demo accesible",
+        "urls.official": "GitHub: homepage del repositorio"
       },
       "metrics": [
         {
-          "value": 472,
+          "value": 451,
           "kind": "github_stars",
           "source": "GitHub API (Cattmonkey/ChaosIntelligence)",
-          "at": "2026-12-15"
+          "at": "2027-01-01"
         },
         {
           "value": 0,
           "kind": "github_forks",
           "source": "GitHub API (Cattmonkey/ChaosIntelligence)",
-          "at": "2026-12-15"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -26440,16 +26441,16 @@
           "appEvidence": true,
           "worksEvidence": true,
           "descriptionSufficient": true,
-          "languageSupported": true,
+          "languageSupported": false,
           "platformEvidence": true,
           "categoryEvidence": true,
           "recentActivity": true,
           "hasName": true
         },
         "reasons": [
-          "DESPUBLICADA tras 3 verificaciones fallidas: REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
+          "REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
         ],
-        "consecutiveFailures": 3
+        "consecutiveFailures": 0
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -27704,9 +27705,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -29879,9 +29880,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -30229,10 +30230,10 @@
       "related": [
         "github:demondamon/agenticx",
         "github:learningcircuit/local-deep-research",
+        "github:opencrabs/opencrabs",
         "github:comet-ml/opik",
         "github:yolow92/pagesift",
-        "github:stanislavv01/pdfctx",
-        "huggingface:fishaudio/drama-3"
+        "github:stanislavv01/pdfctx"
       ],
       "dates": {
         "discovered": "2026-12-15",
@@ -30578,9 +30579,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -30710,9 +30711,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -31105,7 +31106,7 @@
         "github:leon-ai/leon",
         "github:zackriya-solutions/meetily",
         "github:osmantic/ods",
-        "github:tover0314-w/opentypeless"
+        "github:opencrabs/opencrabs"
       ],
       "dates": {
         "discovered": "2026-11-16",
@@ -33431,9 +33432,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (20/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (21/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 20
+        "consecutiveFailures": 21
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -33568,9 +33569,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (28/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (29/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 28
+        "consecutiveFailures": 29
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -37098,9 +37099,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -38700,9 +38701,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 22
+        "consecutiveFailures": 23
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -40613,12 +40614,12 @@
         "en": []
       },
       "related": [
-        "github:yungsnat/reformed-agent",
         "github:racketlon/corebytes",
         "github:capture0x/redwitness",
         "github:splx-ai/agentic-radar",
         "github:iflytek/astron-rpa",
-        "github:michaellod/byoky"
+        "github:michaellod/byoky",
+        "github:vinaykolupula/contxtai"
       ],
       "dates": {
         "discovered": "2026-11-11",
@@ -41676,9 +41677,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -46510,9 +46511,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -49616,9 +49617,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -49849,7 +49850,7 @@
         "github:chirag127/bookmark-mind-bs-ext",
         "github:michaellod/byoky",
         "github:chatgptbox-dev/chatgptbox",
-        "github:dcc123456/browser-copilot"
+        "github:chanx88/cogflo"
       ],
       "dates": {
         "discovered": "2026-12-21",
@@ -51523,12 +51524,12 @@
         ]
       },
       "related": [
+        "github:opencrabs/opencrabs",
         "github:codewithnitish01/openultron",
         "github:unslothai/unsloth",
         "github:bitslix/blxvoice",
         "github:isair/jarvis",
-        "github:leon-ai/leon",
-        "github:zackriya-solutions/meetily"
+        "github:leon-ai/leon"
       ],
       "dates": {
         "discovered": "2026-11-09",
@@ -53995,9 +53996,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -55241,9 +55242,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): RECHAZO aiEvidence: sin evidencia de uso de IA"
+          "fallo temporal (2/3): RECHAZO aiEvidence: sin evidencia de uso de IA"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -56151,9 +56152,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -57108,9 +57109,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (39/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 39
+        "consecutiveFailures": 40
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -57469,10 +57470,10 @@
       "related": [
         "github:kizuna-ai-lab/sokuji",
         "github:hclivess/ollama-batch-processor",
+        "github:opencrabs/opencrabs",
         "github:codewithnitish01/openultron",
         "github:unslothai/unsloth",
-        "github:ggml-org/whisper.cpp",
-        "github:bitslix/blxvoice"
+        "github:ggml-org/whisper.cpp"
       ],
       "dates": {
         "discovered": "2026-11-12",
@@ -58347,9 +58348,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -59491,9 +59492,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (25/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (26/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 25
+        "consecutiveFailures": 26
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -66660,9 +66661,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (10/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 10
+        "consecutiveFailures": 11
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -67489,9 +67490,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -67896,11 +67897,11 @@
       },
       "related": [
         "github:michaellod/byoky",
-        "curated:deepl.com",
         "github:licon/ez-translate",
         "github:riponcm/gemtype",
         "web:hyperwriteai.com",
-        "github:mengxi-ream/read-frog"
+        "github:mengxi-ream/read-frog",
+        "github:kizuna-ai-lab/sokuji"
       ],
       "dates": {
         "discovered": "2026-11-08",
@@ -68093,9 +68094,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (12/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (13/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 12
+        "consecutiveFailures": 13
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -68937,9 +68938,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (21/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 21
+        "consecutiveFailures": 22
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -69634,7 +69635,7 @@
         "github:leon-ai/leon",
         "github:zackriya-solutions/meetily",
         "github:osmantic/ods",
-        "github:tover0314-w/opentypeless"
+        "github:opencrabs/opencrabs"
       ],
       "dates": {
         "discovered": "2026-11-03",
@@ -70912,8 +70913,8 @@
       },
       "related": [
         "github:unslothai/unsloth",
-        "github:alexrudall/ruby-openai",
         "github:off-grid-ai/ogam",
+        "github:alexrudall/ruby-openai",
         "github:receyuki/stable-diffusion-prompt-reader",
         "github:tristmeister/heiss-ui",
         "github:zackriya-solutions/meetily"
@@ -71310,9 +71311,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (13/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (14/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 13
+        "consecutiveFailures": 14
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -71683,8 +71684,8 @@
         "github:aientech/dossier",
         "github:beautifulrem/forge-neo-remi",
         "github:alexsergivan/kwant",
-        "github:litmers-dev/litpage",
-        "github:mkthingshq/mkagent"
+        "github:mkthingshq/mkagent",
+        "github:chatgptnextweb/nextchat"
       ],
       "dates": {
         "discovered": "2026-11-06",
@@ -72314,7 +72315,7 @@
         }
       ],
       "validation": {
-        "status": "published",
+        "status": "review",
         "checks": {
           "identifiableSource": true,
           "aiEvidence": true,
@@ -72334,9 +72335,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (2/3): RECHAZO aiEvidence: sin evidencia de uso de IA"
+          "DESPUBLICADA tras 3 verificaciones fallidas: RECHAZO aiEvidence: sin evidencia de uso de IA"
         ],
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -72888,9 +72889,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (32/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -74390,9 +74391,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -78102,9 +78103,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (21/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 21
+        "consecutiveFailures": 22
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -79264,10 +79265,10 @@
       "related": [
         "github:cerlancism/chatgpt-subtitle-translator",
         "github:michaellod/byoky",
-        "curated:deepl.com",
         "github:licon/ez-translate",
         "github:riponcm/gemtype",
-        "web:hyperwriteai.com"
+        "web:hyperwriteai.com",
+        "github:yoannchb-pro/moodlegpt"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -80721,7 +80722,7 @@
         "github:chirag127/bookmark-mind-bs-ext",
         "github:michaellod/byoky",
         "github:chatgptbox-dev/chatgptbox",
-        "github:dcc123456/browser-copilot"
+        "github:chanx88/cogflo"
       ],
       "dates": {
         "discovered": "2026-11-05",
@@ -82498,9 +82499,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (1/3): REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
+          "fallo temporal (2/3): REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
         ],
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -83289,7 +83290,7 @@
         "github:leon-ai/leon",
         "github:zackriya-solutions/meetily",
         "github:osmantic/ods",
-        "github:tover0314-w/opentypeless"
+        "github:opencrabs/opencrabs"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -83616,9 +83617,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (17/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (18/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 17
+        "consecutiveFailures": 18
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -85804,8 +85805,8 @@
       "related": [
         "github:dragonked2/alphacode",
         "github:edmon02/bookmark-ai-organizer",
-        "github:dcc123456/browser-copilot",
         "github:chanx88/cogflo",
+        "github:dcc123456/browser-copilot",
         "github:vesaias/jobnavigator",
         "github:jatinkrmalik/llmfeeder"
       ],
@@ -86733,9 +86734,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (46/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (47/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 46
+        "consecutiveFailures": 47
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -88313,12 +88314,12 @@
       "slug": "opencode-nvim",
       "name": "opencode.nvim",
       "description": {
-        "original": "Neovim OpenCode in the flow that you already know.\n\nNeovim plugin that integrates with OpenCode to keep you in the flow that you already know.",
+        "original": "Neovim OpenCode, in the flow that you already know.\n\nNeovim plugin that bridges Neovim and OpenCode with standard editor primitives. Push exact locations to OpenCode using Neovim motions, and pull OpenCode's edits back into Neovim's quickfix list for non-blocking review. It composes with the navigation and diff tools you already use, so you keep your environment, your config, and your flow.",
         "originalLang": "en",
-        "es": "Neovim OpenCode en el flujo que ya conoces. Neovim plugin que se integra con OpenCode para mantenerte en el flujo que ya conoces.",
-        "en": "Neovim OpenCode in the flow that you already know.\n\nNeovim plugin that integrates with OpenCode to keep you in the flow that you already know.",
+        "es": null,
+        "en": "Neovim OpenCode, in the flow that you already know.\n\nNeovim plugin that bridges Neovim and OpenCode with standard editor primitives. Push exact locations to OpenCode using Neovim motions, and pull OpenCode's edits back into Neovim's quickfix list for non-blocking review. It composes with the navigation and diff tools you already use, so you keep your environment, your config, and your flow.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
@@ -88362,23 +88363,9 @@
       },
       "screenshots": [],
       "features": {
-        "original": [
-          "Connect to any OpenCode server, or start an integrated instance",
-          "Inject editor context (cursor, selection, buffer, etc.)",
-          "Input prompts with completions and highlights",
-          "Select from built-in and custom prompts",
-          "Execute OpenCode commands",
-          "Accept/reject and reload OpenCode edits"
-        ],
+        "original": [],
         "es": null,
-        "en": [
-          "Connect to any OpenCode server, or start an integrated instance",
-          "Inject editor context (cursor, selection, buffer, etc.)",
-          "Input prompts with completions and highlights",
-          "Select from built-in and custom prompts",
-          "Execute OpenCode commands",
-          "Accept/reject and reload OpenCode edits"
-        ]
+        "en": []
       },
       "requirements": {
         "original": [],
@@ -88396,9 +88383,9 @@
       "dates": {
         "discovered": "2026-11-02",
         "added": "2026-11-02",
-        "sourceUpdated": "2026-12-12",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-30",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -88414,7 +88401,7 @@
         "urls.download": "GitHub release v1.0.2",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "cli: descripción/temas: CLI",
-        "categories": "programming: readme:pair programmer, neovim",
+        "categories": "programming: neovim",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "features": "README: sección de funciones",
         "aiEvidence": "ai, agents",
@@ -88422,16 +88409,16 @@
       },
       "metrics": [
         {
-          "value": 3942,
+          "value": 3957,
           "kind": "github_stars",
           "source": "GitHub API (nickjvandyke/opencode.nvim)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 161,
+          "value": 163,
           "kind": "github_forks",
           "source": "GitHub API (nickjvandyke/opencode.nvim)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -88517,7 +88504,7 @@
         "discovered": "2026-11-15",
         "added": "2026-11-15",
         "sourceUpdated": "2022-12-17",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -88541,13 +88528,13 @@
           "value": 118,
           "kind": "github_stars",
           "source": "GitHub API (nicolaballotta/gpt3-wordpress-post-generator)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
           "value": 28,
           "kind": "github_forks",
           "source": "GitHub API (nicolaballotta/gpt3-wordpress-post-generator)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -88584,23 +88571,30 @@
       "slug": "comradex",
       "name": "Comradex",
       "description": {
-        "original": "A gateway to use Claude + Codex with multiple accounts and Claude + Antigravity inside Codex CLI + App\n\nComradex is an alternate Codex app-server implementation and a local account-pooling relay in one Rust binary. It routes Codex Desktop sessions to native Codex, Claude Code, or an ACP harness such as Antigravity (agy). The relay pools ChatGPT subscriptions for Codex and Claude subscriptions for Claude Code.",
+        "original": "Run Codex, Claude Code and Antigravity together. Delegate work across agents via MCP from ChatGPT, Claude or your terminal. Pool subscriptions and use any harness in Codex Desktop.",
         "originalLang": "en",
-        "es": "Una puerta de entrada para usar Claude + Codex con múltiples cuentas y Claude + Antigravidad dentro de Codex CLI + App Comradex es una aplicación alternativa de servicio de aplicaciones Codex y un relé de cuenta local en un binario Rust. It route Codex Desktop sessions to native Codex, Claude Code, or an ACP harness such as Antigravity (agy). Las suscripciones ChatGPT para las suscripciones Codex y Claude para el código Claude.",
-        "en": "A gateway to use Claude + Codex with multiple accounts and Claude + Antigravity inside Codex CLI + App\n\nComradex is an alternate Codex app-server implementation and a local account-pooling relay in one Rust binary. It routes Codex Desktop sessions to native Codex, Claude Code, or an ACP harness such as Antigravity (agy). The relay pools ChatGPT subscriptions for Codex and Claude subscriptions for Claude Code.",
+        "es": null,
+        "en": "Run Codex, Claude Code and Antigravity together. Delegate work across agents via MCP from ChatGPT, Claude or your terminal. Pool subscriptions and use any harness in Codex Desktop.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
       "categories": [
-        "other"
+        "local-ai"
       ],
       "tags": [
+        "acp-client",
+        "antigravity",
+        "chatgpt",
         "chatgpt-app",
         "claude",
         "claude-code",
-        "codex"
+        "codex",
+        "codex-app-server",
+        "mcp",
+        "mcp-server",
+        "multi-agent"
       ],
       "platforms": [
         "linux",
@@ -88613,13 +88607,13 @@
         "openSource": null
       },
       "pricing": "unverified",
-      "localExecution": null,
+      "localExecution": true,
       "offline": null,
       "urls": {
         "official": null,
         "github": "https://github.com/nicosuave/comradex",
         "huggingface": null,
-        "download": "https://github.com/nicosuave/comradex/releases/tag/v0.20.4",
+        "download": "https://github.com/nicosuave/comradex/releases/tag/v0.25.0",
         "docs": null,
         "pricing": null
       },
@@ -88638,13 +88632,20 @@
         "es": null,
         "en": []
       },
-      "related": [],
+      "related": [
+        "github:agent-of-empires/agent-of-empires",
+        "github:agent-sh/agnix",
+        "github:23blocks-os/ai-maestro",
+        "github:dragonked2/alphacode",
+        "github:innei/ryugi",
+        "github:atomicbot-ai/atomic-agent"
+      ],
       "dates": {
         "discovered": "2026-11-08",
         "added": "2026-11-08",
-        "sourceUpdated": "2026-12-12",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2026-12-29",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -88656,26 +88657,27 @@
       ],
       "provenance": {
         "name": "github:nicosuave/comradex",
-        "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release v0.20.4",
-        "platforms": "linux: release: comradex-0.20.4-linux-arm64.tar.gz | macos: release: comradex-0.20.4-macos-arm64.tar.gz | cli: descripción/temas: CLI",
-        "categories": "sin palabras clave de categoría",
+        "description": "GitHub: descripción del repositorio",
+        "urls.download": "GitHub release v0.25.0",
+        "platforms": "linux: release: comradex-0.25.0-linux-arm64.tar.gz | macos: release: comradex-0.25.0-macos-arm64.tar.gz | cli: descripción/temas: CLI",
+        "categories": "local-ai: runs-locally",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "chatgpt, claude",
-        "worksEvidence": "release v0.20.4; README: instrucciones de instalación; README: sección de instalación/uso"
+        "aiEvidence": "chatgpt, claude, agent, agents",
+        "worksEvidence": "release v0.25.0; README: instrucciones de instalación; README: sección de instalación/uso",
+        "localExecution": "texto: \"on your machine\""
       },
       "metrics": [
         {
-          "value": 95,
+          "value": 96,
           "kind": "github_stars",
           "source": "GitHub API (nicosuave/comradex)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 6,
+          "value": 8,
           "kind": "github_forks",
           "source": "GitHub API (nicosuave/comradex)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -88887,7 +88889,7 @@
         "official": "https://nimbalyst.com/",
         "github": "https://github.com/nimbalyst/nimbalyst",
         "huggingface": null,
-        "download": "https://github.com/nimbalyst/nimbalyst/releases/tag/v0.86.4",
+        "download": "https://github.com/nimbalyst/nimbalyst/releases/tag/v0.88.1",
         "docs": null,
         "pricing": null
       },
@@ -88938,9 +88940,9 @@
       "dates": {
         "discovered": "2026-11-03",
         "added": "2026-11-03",
-        "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2026-12-31",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -88954,27 +88956,27 @@
         "name": "github:nimbalyst/nimbalyst",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.86.4",
+        "urls.download": "GitHub release v0.88.1",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "linux: release: alpha-linux.yml | macos: release: alpha-mac.yml | windows: release: Nimbalyst-Windows-arm64.exe",
         "categories": "automation: readme:workflows, agentic",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "features": "README: sección de funciones",
         "aiEvidence": "ai, claude, agent, agents",
-        "worksEvidence": "release v0.86.4; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v0.88.1; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 2194,
+          "value": 2316,
           "kind": "github_stars",
           "source": "GitHub API (nimbalyst/nimbalyst)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 365,
+          "value": 386,
           "kind": "github_forks",
           "source": "GitHub API (nimbalyst/nimbalyst)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -89051,7 +89053,7 @@
         "official": "https://1521003.xyz/",
         "github": "https://github.com/ningbainb/deepseek-harness-desktop",
         "huggingface": null,
-        "download": "https://github.com/ningbainb/deepseek-harness-desktop/releases/tag/desktop-v8.0.0",
+        "download": "https://github.com/ningbainb/deepseek-harness-desktop/releases/tag/desktop-v9.1.0",
         "docs": null,
         "pricing": null
       },
@@ -89081,9 +89083,9 @@
       "dates": {
         "discovered": "2026-11-04",
         "added": "2026-11-04",
-        "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2026-12-31",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -89097,26 +89099,26 @@
         "name": "github:ningbainb/deepseek-harness-desktop",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release desktop-v8.0.0",
+        "urls.download": "GitHub release desktop-v9.1.0",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "linux: release: DeepSeek-Harness-Desktop-8.0.0-amd64.deb | macos: release: DeepSeek-Harness-Desktop-8.0.0-arm64.dmg | windows: release: DeepSeek-Harness-Desktop-Setup-8.0.0-x64.exe",
+        "platforms": "linux: release: DeepSeek-Harness-Desktop-9.1.0-amd64.deb | macos: release: DeepSeek-Harness-Desktop-9.1.0-arm64.dmg | windows: release: DeepSeek-Harness-Desktop-Setup-9.1.0-x64.exe",
         "categories": "automation: automation, workflows",
         "pricing": "licencia open source BSD-3-Clause, sin planes de pago en la fuente",
         "aiEvidence": "ai, agent",
-        "worksEvidence": "release desktop-v8.0.0; sitio/demo accesible"
+        "worksEvidence": "release desktop-v9.1.0; sitio/demo accesible"
       },
       "metrics": [
         {
-          "value": 1001,
+          "value": 1008,
           "kind": "github_stars",
           "source": "GitHub API (ningbainb/deepseek-harness-desktop)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
           "value": 33,
           "kind": "github_forks",
           "source": "GitHub API (ningbainb/deepseek-harness-desktop)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -89356,7 +89358,7 @@
         "discovered": "2026-11-01",
         "added": "2026-11-01",
         "sourceUpdated": "2026-08-12",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -89380,13 +89382,13 @@
           "value": 1227,
           "kind": "github_stars",
           "source": "GitHub API (NoDataFound/hackGPT)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
           "value": 312,
           "kind": "github_forks",
           "source": "GitHub API (NoDataFound/hackGPT)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -89485,7 +89487,7 @@
         "discovered": "2026-11-06",
         "added": "2026-11-06",
         "sourceUpdated": "2026-11-06",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -89512,13 +89514,13 @@
           "value": 10,
           "kind": "github_stars",
           "source": "GitHub API (NolanGrant556/Awaken)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
           "value": 1,
           "kind": "github_forks",
           "source": "GitHub API (NolanGrant556/Awaken)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -89554,17 +89556,16 @@
       "slug": "cozyclay",
       "name": "CozyClay",
       "description": {
-        "original": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
+        "original": "The 3D environment made for coding agents. A Three.js editor with a built-in MCP server: tell Claude Code or Codex a scene, adjust it by hand, export the film. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
         "originalLang": "en",
-        "es": "Software de previs de código abierto en el navegador: bloquear una escena, plantear personajes, mover cámara de autor y cortes, luego tomar los mismos disparos a un modelo de vídeo IA.",
-        "en": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
+        "es": null,
+        "en": "The 3D environment made for coding agents. A Three.js editor with a built-in MCP server: tell Claude Code or Codex a scene, adjust it by hand, export the film. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
       "categories": [
-        "video-generation",
         "web-development"
       ],
       "tags": [
@@ -89582,8 +89583,7 @@
         "previz"
       ],
       "platforms": [
-        "windows",
-        "macos"
+        "windows"
       ],
       "license": {
         "spdx": "AGPL-3.0",
@@ -89597,7 +89597,7 @@
         "official": "https://cozyclay.org/",
         "github": "https://github.com/HaD0Yun/CozyClay",
         "huggingface": null,
-        "download": "https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10",
+        "download": "https://github.com/HaD0Yun/CozyClay/releases/tag/v4.0.2",
         "docs": null,
         "pricing": null
       },
@@ -89617,19 +89617,19 @@
         "en": []
       },
       "related": [
-        "github:openfilm/openfilm",
         "github:ba4rnj/3pi-desk-for-claude-code",
+        "github:daveschumaker/artbot-for-stable-diffusion",
         "github:bitslix/blxvoice",
         "github:makecindy/cindy",
-        "github:tristmeister/heiss-ui",
-        "web:hyperframes.heygen.com"
+        "github:aientech/dossier",
+        "github:kiroshi-app/kiroshi-monorepo"
       ],
       "dates": {
         "discovered": "2026-11-01",
         "added": "2026-11-01",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -89649,26 +89649,26 @@
         "name": "github:had0yun/cozyclay",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v3.3.10",
+        "urls.download": "GitHub release v4.0.2",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "windows: texto: varias menciones con instalación/soporte | macos: texto: varias menciones con instalación/soporte",
-        "categories": "video-generation: ai video | web-development: react",
+        "platforms": "windows: texto: varias menciones con instalación/soporte",
+        "categories": "web-development: react",
         "pricing": "licencia open source AGPL-3.0, sin planes de pago en la fuente",
-        "worksEvidence": "release v3.3.10; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
-        "aiEvidence": "ai, llm, agent"
+        "worksEvidence": "release v4.0.2; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
+        "aiEvidence": "ai, llm, claude, agent, agents"
       },
       "metrics": [
         {
-          "value": 1904,
+          "value": 1867,
           "kind": "github_stars",
           "source": "GitHub API (HaD0Yun/CozyClay)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 228,
+          "value": 236,
           "kind": "github_forks",
           "source": "GitHub API (HaD0Yun/CozyClay)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -90060,7 +90060,7 @@
         "github:pqthangv/autointernshipclaude",
         "github:edmon02/bookmark-ai-organizer",
         "github:imshaikot/browsentic",
-        "github:dcc123456/browser-copilot"
+        "github:chanx88/cogflo"
       ],
       "dates": {
         "discovered": "2026-11-05",
@@ -90171,7 +90171,7 @@
         "official": null,
         "github": "https://github.com/nottelabs/notte",
         "huggingface": null,
-        "download": "https://github.com/nottelabs/notte/releases/tag/v1.10.36",
+        "download": "https://github.com/nottelabs/notte/releases/tag/v1.10.55",
         "docs": null,
         "pricing": null
       },
@@ -90194,9 +90194,9 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -90209,26 +90209,26 @@
       "provenance": {
         "name": "github:nottelabs/notte",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release v1.10.36",
+        "urls.download": "GitHub release v1.10.55",
         "platforms": "sin evidencia",
         "localExecution": "texto: \"on your machine\"",
         "categories": "automation: automation, readme:workflows, readme:ai agents | local-ai: readme:ollama, runs-locally",
         "pricing": "sin evidencia de precio",
         "aiEvidence": "ai, llm, openai, agent, agents",
-        "worksEvidence": "release v1.10.36; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v1.10.55; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 2128,
+          "value": 2158,
           "kind": "github_stars",
           "source": "GitHub API (nottelabs/notte)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 193,
+          "value": 194,
           "kind": "github_forks",
           "source": "GitHub API (nottelabs/notte)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -90629,7 +90629,7 @@
         "discovered": "2026-11-15",
         "added": "2026-11-15",
         "sourceUpdated": "2026-10-27",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -90654,16 +90654,16 @@
       },
       "metrics": [
         {
-          "value": 9133,
+          "value": 9137,
           "kind": "github_stars",
           "source": "GitHub API (Nutlope/aicommits)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 483,
+          "value": 484,
           "kind": "github_forks",
           "source": "GitHub API (Nutlope/aicommits)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -90755,10 +90755,10 @@
       "related": [
         "github:cerlancism/chatgpt-subtitle-translator",
         "github:lynote-ai/humanize-text",
+        "huggingface:ciaochris/humantouch",
         "github:hclivess/ollama-batch-processor",
         "github:fnnx-ai/scikit-llm",
-        "github:holgertkey/tagent",
-        "huggingface:ghostai1/audio-translator"
+        "github:holgertkey/tagent"
       ],
       "dates": {
         "discovered": "2026-12-07",
@@ -91233,12 +91233,12 @@
       "slug": "ogam",
       "name": "OGAM",
       "description": {
-        "original": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
+        "original": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone and your computer (Mac, Windows, Linux) — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
         "originalLang": "en",
-        "es": "The Swiss Army Knife of Offline IA. Chat, ver, hablar y generar imágenes en su teléfono o Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, llamadas de herramientas y servidores de red local. Corre en su CPU, GPU, o NPU. Sin cuenta, sin tecla API, cero datos deja tu dispositivo.",
-        "en": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
+        "es": null,
+        "en": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone and your computer (Mac, Windows, Linux) — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
@@ -91264,7 +91264,8 @@
       "platforms": [
         "android",
         "ios",
-        "macos"
+        "windows",
+        "linux"
       ],
       "license": {
         "spdx": "MIT",
@@ -91278,7 +91279,7 @@
         "official": "https://getoffgridai.co/pro?utm_ref=github",
         "github": "https://github.com/off-grid-ai/OGAM",
         "huggingface": null,
-        "download": "https://github.com/off-grid-ai/OGAM/releases/tag/v0.0.130",
+        "download": "https://github.com/off-grid-ai/OGAM/releases/tag/v0.0.136",
         "docs": null,
         "pricing": null
       },
@@ -91300,17 +91301,17 @@
       "related": [
         "github:unslothai/unsloth",
         "github:alexrudall/ruby-openai",
-        "github:shifthackz/stable-diffusion-kmp",
         "github:bitslix/blxvoice",
-        "github:sohzm/cheating-daddy",
-        "github:comfy-org/comfyui"
+        "github:comfy-org/comfyui",
+        "github:tristmeister/heiss-ui",
+        "github:isair/jarvis"
       ],
       "dates": {
         "discovered": "2026-11-02",
         "added": "2026-11-02",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -91324,27 +91325,27 @@
         "name": "github:off-grid-ai/ogam",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.0.130",
+        "urls.download": "GitHub release v0.0.136",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "android: release: OffgridMobile-0.0.130-beta.2.apk | ios: enlace: https://apps.apple.com/us/app/off-grid-local-ai/id6759299882 | macos: texto: varias menciones con instalación/soporte",
+        "platforms": "android: release: OffgridMobile-0.0.136-beta.4.apk | ios: enlace: https://apps.apple.com/us/app/off-grid-local-ai/id6759299882 | windows: texto: varias menciones con instalación/soporte | linux: texto: varias menciones con instalación/soporte",
         "localExecution": "texto: \"gguf\"",
         "categories": "local-ai: readme:local llm, readme:locally, readme:on-device | image-generation: readme:image generation, generate images, stable diffusion | voice-transcription: speech-to-text, readme:transcription, whisper",
         "pricing": "open source con menciones de planes de pago: no verificable",
         "aiEvidence": "ai, llm, llms, llama, whisper, stable diffusion",
-        "worksEvidence": "release v0.0.130; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v0.0.136; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 3902,
+          "value": 4030,
           "kind": "github_stars",
           "source": "GitHub API (off-grid-ai/OGAM)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 404,
+          "value": 422,
           "kind": "github_forks",
           "source": "GitHub API (off-grid-ai/OGAM)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -91378,12 +91379,12 @@
       "slug": "officedex",
       "name": "OfficeDex",
       "description": {
-        "original": "Open-source AI Office agent for Word, Excel & PowerPoint (DOCX, XLSX, PPTX). Local-first desktop editor for macOS & Windows.\n\nOpen-source AI desktop workspace for creating and editing Word (DOCX), Excel (XLSX), and PowerPoint (PPTX) files on macOS and Windows.",
+        "original": "Free, open-source AI Office desktop workspace for macOS & Windows. A local-first Microsoft Office alternative for Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). Edit native files with BYOK & hosted runtime options. Automate with OfficeCLI & Agent Skills.",
         "originalLang": "en",
-        "es": "Agente de oficina de código abierto para Word, Excel & PowerPoint (DOCX, XLSX, PPTX). Editor de escritorio local para macOS & Windows. Espacio de trabajo de escritorio IA de código abierto para crear y editar archivos Word (DOCX), Excel (XLSX), y PowerPoint (PPTX) en macOS y Windows.",
-        "en": "Open-source AI Office agent for Word, Excel & PowerPoint (DOCX, XLSX, PPTX). Local-first desktop editor for macOS & Windows.\n\nOpen-source AI desktop workspace for creating and editing Word (DOCX), Excel (XLSX), and PowerPoint (PPTX) files on macOS and Windows.",
+        "es": null,
+        "en": "Free, open-source AI Office desktop workspace for macOS & Windows. A local-first Microsoft Office alternative for Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). Edit native files with BYOK & hosted runtime options. Automate with OfficeCLI & Agent Skills.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
@@ -91393,36 +91394,37 @@
         "local-ai"
       ],
       "tags": [
-        "agent",
-        "ai",
+        "agent-skills",
         "ai-agents",
         "ai-office",
+        "ai-presentation",
+        "byok",
+        "claude-code",
+        "codex",
+        "cursor",
         "desktop-app",
         "docx",
-        "electron",
-        "excel",
-        "llm",
-        "local-first",
-        "microsoft-office",
-        "office"
+        "libreoffice-alternative",
+        "local-first"
       ],
       "platforms": [
         "macos",
-        "windows"
+        "windows",
+        "cli"
       ],
       "license": {
         "spdx": "GPL-3.0",
         "name": "GNU General Public License v3.0",
         "openSource": true
       },
-      "pricing": "free",
+      "pricing": "unverified",
       "localExecution": true,
       "offline": null,
       "urls": {
         "official": "https://officedex.ai/",
         "github": "https://github.com/officecli/officedex",
         "huggingface": null,
-        "download": "https://github.com/officecli/officedex/releases/tag/v1.2.0",
+        "download": "https://github.com/officecli/officedex/releases/tag/v1.2.1",
         "docs": null,
         "pricing": null
       },
@@ -91443,18 +91445,18 @@
       },
       "related": [
         "github:innei/ryugi",
-        "github:significant-gravitas/autogpt",
-        "github:balanov/baiagent-director",
         "github:dagucloud/dagu",
         "github:ekkolearnai/ekko-studio",
-        "github:zylon-ai/private-gpt"
+        "github:tabularisdb/tabularis",
+        "github:mixpeek/amux",
+        "github:significant-gravitas/autogpt"
       ],
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-21",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -91466,29 +91468,29 @@
       ],
       "provenance": {
         "name": "github:officecli/officedex",
-        "description": "GitHub: descripción del repositorio + primer párrafo del README",
+        "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v1.2.0",
+        "urls.download": "GitHub release v1.2.1",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "macos: release: OfficeDex-1.2.0-mac-arm64.dmg | windows: texto: varias menciones con instalación/soporte",
+        "platforms": "macos: release: OfficeDex-1.2.1-mac-arm64.dmg | windows: texto: varias menciones con instalación/soporte | cli: README: instalación y uso por terminal",
         "localExecution": "texto: \"local-first\"",
-        "categories": "business: readme:sales, presentation, spreadsheet | data-analysis: readme:charts, spreadsheet, excel | local-ai: readme:offline, readme:self-hosted, readme:ollama",
-        "pricing": "licencia open source GPL-3.0, sin planes de pago en la fuente",
-        "aiEvidence": "ai, llm, agent, agents",
-        "worksEvidence": "release v1.2.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "categories": "business: readme:sales, presentation, readme:slides | data-analysis: readme:charts, spreadsheet, excel | local-ai: readme:ollama, local-first, runs-locally",
+        "pricing": "open source con menciones de planes de pago: no verificable",
+        "aiEvidence": "ai, claude, agent, agents",
+        "worksEvidence": "release v1.2.1; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 997,
+          "value": 1009,
           "kind": "github_stars",
           "source": "GitHub API (officecli/officedex)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
           "value": 102,
           "kind": "github_forks",
           "source": "GitHub API (officecli/officedex)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -91585,7 +91587,7 @@
         "discovered": "2026-11-01",
         "added": "2026-11-01",
         "sourceUpdated": "2026-12-05",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-11-26"
       },
       "sources": [
@@ -91609,16 +91611,16 @@
       },
       "metrics": [
         {
-          "value": 3361,
+          "value": 3458,
           "kind": "github_stars",
           "source": "GitHub API (oil-oil/oil-motion)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 247,
+          "value": 256,
           "kind": "github_forks",
           "source": "GitHub API (oil-oil/oil-motion)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -91788,9 +91790,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (16/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (17/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 16
+        "consecutiveFailures": 17
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -94054,7 +94056,7 @@
         "official": "https://openclaw.ai/",
         "github": "https://github.com/openclaw/openclaw",
         "huggingface": null,
-        "download": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+        "download": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.26",
         "docs": null,
         "pricing": null
       },
@@ -94084,9 +94086,9 @@
       "dates": {
         "discovered": "2026-11-17",
         "added": "2026-11-17",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -94106,27 +94108,27 @@
         "name": "github:openclaw/openclaw",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v2026.12.13",
+        "urls.download": "GitHub release v2026.12.26",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "linux: release: OpenClaw-2026.12.13-amd64.AppImage | macos: release: OpenClaw-2026.12.13-arm64.dmg | windows: README: sección dedicada | cli: README: instalación y uso por terminal",
+        "platforms": "linux: release: OpenClaw-2026.12.26-amd64.AppImage | macos: release: OpenClaw-2026.12.26-arm64.dmg | windows: README: sección dedicada | cli: README: instalación y uso por terminal",
         "localExecution": "texto: \"on your own computer\"",
         "categories": "assistants: ai assistant | local-ai: runs-locally",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, claude",
-        "worksEvidence": "release v2026.12.13; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v2026.12.26; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 396303,
+          "value": 397238,
           "kind": "github_stars",
           "source": "GitHub API (openclaw/openclaw)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 83223,
+          "value": 83362,
           "kind": "github_forks",
           "source": "GitHub API (openclaw/openclaw)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -94152,6 +94154,153 @@
         "reasons": [
           "RECHAZO aiEvidence: sin evidencia de uso de IA"
         ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "github:opencrabs/opencrabs",
+      "slug": "opencrabs",
+      "name": "OpenCrabs",
+      "description": {
+        "original": "Free, open-source (MIT) Rust AI agent & harness with TUI, CLI, daemon, and native desktop GUI. Built-in keyless free AI tokens, BYOK, local LLMs, zero telemetry.",
+        "originalLang": "en",
+        "es": null,
+        "en": "Free, open-source (MIT) Rust AI agent & harness with TUI, CLI, daemon, and native desktop GUI. Built-in keyless free AI tokens, BYOK, local LLMs, zero telemetry.",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "local-ai",
+        "automation",
+        "voice-transcription"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-harness",
+        "desktop-app",
+        "free-ai",
+        "free-image-generation",
+        "free-llm",
+        "free-text",
+        "free-vision",
+        "gui",
+        "local-llm",
+        "local-stt",
+        "local-tts"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cli"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "openSource": true
+      },
+      "pricing": "unverified",
+      "localExecution": true,
+      "offline": true,
+      "urls": {
+        "official": "https://opencrabs.com/",
+        "github": "https://github.com/opencrabs/opencrabs",
+        "huggingface": null,
+        "download": "https://github.com/opencrabs/opencrabs/releases/tag/v0.7.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/264491811?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:osmantic/ods",
+        "github:screenpipe/screenpipe",
+        "github:23blocks-os/ai-maestro",
+        "github:dragonked2/alphacode",
+        "github:atomicbot-ai/atomic-agent",
+        "github:dagucloud/dagu"
+      ],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "opencrabs/opencrabs",
+          "url": "https://github.com/opencrabs/opencrabs",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "github:opencrabs/opencrabs",
+        "description": "GitHub: descripción del repositorio",
+        "urls.official": "GitHub: homepage del repositorio",
+        "urls.download": "GitHub release v0.7.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "linux: release: opencrabs-v0.7.0-linux-amd64.tar.gz | macos: release: opencrabs-v0.7.0-macos-amd64.tar.gz | windows: release: opencrabs-v0.7.0-windows-amd64.pdb.zip | cli: descripción/temas: CLI",
+        "localExecution": "texto: \"local llms\"",
+        "offline": "texto: \"works offline\"",
+        "categories": "local-ai: local llms, ollama, runs-locally | automation: readme:workflows, ai agent | voice-transcription: tts",
+        "pricing": "open source con menciones de planes de pago: no verificable",
+        "aiEvidence": "ai, llm, llms, ollama, tts, agent",
+        "worksEvidence": "release v0.7.0; sitio/demo accesible; README: sección de instalación/uso"
+      },
+      "metrics": [
+        {
+          "value": 1072,
+          "kind": "github_stars",
+          "source": "GitHub API (opencrabs/opencrabs)",
+          "at": "2027-01-01"
+        },
+        {
+          "value": 112,
+          "kind": "github_forks",
+          "source": "GitHub API (opencrabs/opencrabs)",
+          "at": "2027-01-01"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
         "consecutiveFailures": 0
       },
       "sponsored": false,
@@ -94366,9 +94515,9 @@
         "github:purpledoubled/locally-uncensored",
         "github:justhil/pi-app",
         "github:faqfirebase/pi-desktop",
-        "github:nomadamas/cozyclay",
         "curated:windsurf.com",
-        "github:digitalsamba/claude-code-video-toolkit"
+        "github:digitalsamba/claude-code-video-toolkit",
+        "github:useapi/muse-api"
       ],
       "dates": {
         "discovered": "2026-11-02",
@@ -95516,12 +95665,12 @@
         "en": []
       },
       "related": [
+        "github:opencrabs/opencrabs",
         "github:screenpipe/screenpipe",
         "github:agentes-chat/agentes-chat",
         "github:mintplex-labs/anything-llm",
         "github:significant-gravitas/autogpt",
-        "github:dagucloud/dagu",
-        "github:dodaios/dodaios"
+        "github:dagucloud/dagu"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -97441,9 +97590,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (21/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 21
+        "consecutiveFailures": 22
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -98462,9 +98611,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -100039,8 +100188,8 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-31",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -100065,16 +100214,16 @@
       },
       "metrics": [
         {
-          "value": 2475,
+          "value": 14237,
           "kind": "github_stars",
           "source": "GitHub API (PopostAI/popost)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 260,
+          "value": 962,
           "kind": "github_forks",
           "source": "GitHub API (PopostAI/popost)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -100110,12 +100259,12 @@
       "slug": "autointernshipclaude",
       "name": "AutoInternshipClaude",
       "description": {
-        "original": "Claude and ChatGPT (beta) skills that find internships, tailor your resume, fill applications and track them\n\nAutoInternshipClaude Apply to internships with Claude: a tailored resume for every posting, the form filled for you, every application tracked.",
+        "original": "Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.\n\nAutoInternshipClaude Apply to internships with Claude: a tailored resume for every posting, the form filled for you, every application tracked.",
         "originalLang": "en",
-        "es": "Claude y ChatGPT (beta) habilidades que encuentran pasantías, adaptar su curriculum vitae, rellenar aplicaciones y rastrearlos AutoInternshipClaude Aplicar a las prácticas con Claude: un curriculum vitae a medida para cada publicación, el formulario lleno para usted, cada aplicación rastreada.",
-        "en": "Claude and ChatGPT (beta) skills that find internships, tailor your resume, fill applications and track them\n\nAutoInternshipClaude Apply to internships with Claude: a tailored resume for every posting, the form filled for you, every application tracked.",
+        "es": null,
+        "en": "Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.\n\nAutoInternshipClaude Apply to internships with Claude: a tailored resume for every posting, the form filled for you, every application tracked.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
@@ -100151,7 +100300,7 @@
         "official": null,
         "github": "https://github.com/pqthangv/AutoInternshipClaude",
         "huggingface": null,
-        "download": "https://github.com/pqthangv/AutoInternshipClaude/releases/tag/v1.1.21",
+        "download": "https://github.com/pqthangv/AutoInternshipClaude/releases/tag/v1.2.4",
         "docs": null,
         "pricing": null
       },
@@ -100175,15 +100324,15 @@
         "github:azoo92i/autoapplymax",
         "github:edmon02/bookmark-ai-organizer",
         "github:imshaikot/browsentic",
-        "github:dcc123456/browser-copilot",
-        "github:chanx88/cogflo"
+        "github:chanx88/cogflo",
+        "github:dcc123456/browser-copilot"
       ],
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -100196,26 +100345,26 @@
       "provenance": {
         "name": "github:pqthangv/autointernshipclaude",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release v1.1.21",
+        "urls.download": "GitHub release v1.2.4",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "browser-extension: enlace: https://chromewebstore.google.com/detail/autointernship/cdfkbdkmandhnmaejaknimdh",
         "categories": "automation: automation",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, llm, chatgpt, claude, agent",
-        "worksEvidence": "release v1.1.21; README: sección de instalación/uso"
+        "worksEvidence": "release v1.2.4; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 411,
+          "value": 482,
           "kind": "github_stars",
           "source": "GitHub API (pqthangv/AutoInternshipClaude)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 32,
+          "value": 36,
           "kind": "github_forks",
           "source": "GitHub API (pqthangv/AutoInternshipClaude)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -100697,9 +100846,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -102635,12 +102784,12 @@
         "en": []
       },
       "related": [
-        "github:yungsnat/reformed-agent",
         "github:edmen12/deskmcp",
         "github:capture0x/redwitness",
         "github:splx-ai/agentic-radar",
         "github:iflytek/astron-rpa",
-        "github:ashfordeou/grasp"
+        "github:ashfordeou/grasp",
+        "github:michaellod/byoky"
       ],
       "dates": {
         "discovered": "2026-12-02",
@@ -103671,7 +103820,7 @@
         "github:dragonked2/alphacode",
         "github:edmon02/bookmark-ai-organizer",
         "github:michaellod/byoky",
-        "github:dcc123456/browser-copilot"
+        "github:chanx88/cogflo"
       ],
       "dates": {
         "discovered": "2026-11-08",
@@ -104179,9 +104328,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (16/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (17/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 16
+        "consecutiveFailures": 17
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -105300,9 +105449,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (11/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (12/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 11
+        "consecutiveFailures": 12
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -105642,18 +105791,18 @@
         "cli"
       ],
       "license": {
-        "spdx": "MIT",
-        "name": "MIT License",
-        "openSource": true
+        "spdx": null,
+        "name": null,
+        "openSource": null
       },
-      "pricing": "free",
+      "pricing": "unverified",
       "localExecution": true,
       "offline": null,
       "urls": {
         "official": "https://roe69.github.io/prompter/",
         "github": "https://github.com/roe69/prompter",
         "huggingface": null,
-        "download": "https://github.com/roe69/prompter/releases/tag/v0.1.52",
+        "download": "https://github.com/roe69/prompter/releases/tag/v0.1.68",
         "docs": null,
         "pricing": null
       },
@@ -105704,9 +105853,9 @@
       "dates": {
         "discovered": "2026-12-04",
         "added": "2026-12-04",
-        "sourceUpdated": "2026-12-14",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": "2026-12-16"
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -105720,14 +105869,14 @@
         "name": "github:roe69/prompter",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.1.52",
+        "urls.download": "GitHub release v0.1.68",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "linux: release: PrompterInstaller-arm64.AppImage | macos: release: PrompterInstaller-arm64.dmg | windows: release: PrompterInstaller-arm64.exe | cli: descripción/temas: CLI",
         "localExecution": "texto: \"on your computer\"",
         "categories": "local-ai: ollama, runs-locally | programming: readme:code review, ai coding, readme:vs code",
-        "pricing": "licencia open source MIT, sin planes de pago en la fuente",
+        "pricing": "sin evidencia de precio",
         "aiEvidence": "ai, llm, claude, gemini, ollama, agent",
-        "worksEvidence": "release v0.1.52; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
+        "worksEvidence": "release v0.1.68; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
         "features": "README: sección de funciones"
       },
       "metrics": [
@@ -105735,13 +105884,13 @@
           "value": 4,
           "kind": "github_stars",
           "source": "GitHub API (roe69/prompter)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 1,
+          "value": 2,
           "kind": "github_forks",
           "source": "GitHub API (roe69/prompter)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -107975,9 +108124,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (21/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (22/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 21
+        "consecutiveFailures": 22
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -108562,10 +108711,9 @@
           "hasName": true
         },
         "reasons": [
-          "REVISIÓN worksEvidence: sin evidencia de funcionamiento (release, sitio/demo o instrucciones de instalación)",
-          "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+          "fallo temporal (1/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -109257,9 +109405,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -109356,11 +109504,11 @@
       },
       "related": [
         "github:osmantic/ods",
+        "github:opencrabs/opencrabs",
         "github:agentes-chat/agentes-chat",
         "github:23blocks-os/ai-maestro",
         "github:dragonked2/alphacode",
-        "github:mintplex-labs/anything-llm",
-        "github:atomicbot-ai/atomic-agent"
+        "github:mintplex-labs/anything-llm"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -109713,9 +109861,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -113940,6 +114088,137 @@
         },
         "reasons": [
           "REVISIÓN recentActivity: sin actividad en 540 días (posible abandono)"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "github:soulteary/docker-prompt-generator",
+      "slug": "docker-prompt-generator",
+      "name": "Docker Prompt Generator",
+      "description": {
+        "original": "Using a Model to generate prompts for Model applications. / 使用模型来生成作图咒语的偷懒工具，支持 MidJourney、Stable Diffusion 等。",
+        "originalLang": "unknown",
+        "es": null,
+        "en": null,
+        "status": {
+          "es": "pending",
+          "en": "pending"
+        }
+      },
+      "categories": [
+        "image-generation",
+        "local-ai"
+      ],
+      "tags": [
+        "midjourney",
+        "midjourney-app",
+        "prompt",
+        "prompt-tool",
+        "stable-diffusion",
+        "stable-diffusion-webui"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "openSource": true
+      },
+      "pricing": "free",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": "https://soulteary.com/2023/04/05/eighty-lines-of-code-to-implement-the-open-source-midjourney-and-stable-diffusion-spell-drawing-tool.html",
+        "github": "https://github.com/soulteary/docker-prompt-generator",
+        "huggingface": null,
+        "download": "https://github.com/soulteary/docker-prompt-generator/releases/tag/v0.1.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/1500781?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": null
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "soulteary/docker-prompt-generator",
+          "url": "https://github.com/soulteary/docker-prompt-generator",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "github:soulteary/docker-prompt-generator",
+        "description": "GitHub: descripción del repositorio",
+        "urls.official": "GitHub: homepage del repositorio",
+        "urls.download": "GitHub release v0.1.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "web: descripción: interfaz web",
+        "localExecution": "texto: \"on your hardware\"",
+        "categories": "image-generation: stable diffusion, readme:diffusion model, midjourney | local-ai: readme:offline, runs-locally",
+        "pricing": "licencia open source MIT, sin planes de pago en la fuente",
+        "aiEvidence": "stable diffusion, diffusion",
+        "worksEvidence": "release v0.1.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+      },
+      "metrics": [
+        {
+          "value": 1152,
+          "kind": "github_stars",
+          "source": "GitHub API (soulteary/docker-prompt-generator)",
+          "at": "2027-01-01"
+        },
+        {
+          "value": 107,
+          "kind": "github_forks",
+          "source": "GitHub API (soulteary/docker-prompt-generator)",
+          "at": "2027-01-01"
+        }
+      ],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": false,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [
+          "REVISIÓN languageSupported: idioma de la descripción no soportado (solo es/en)"
         ],
         "consecutiveFailures": 0
       },
@@ -118730,9 +119009,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (29/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 29
+        "consecutiveFailures": 30
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -119164,9 +119443,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -121253,6 +121532,142 @@
       "affiliateUrl": null
     },
     {
+      "id": "github:tianyucodings/nanoskydive",
+      "slug": "nanoskydive",
+      "name": "NanoSkydive",
+      "description": {
+        "original": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "originalLang": "en",
+        "es": null,
+        "en": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "local-ai"
+      ],
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "llm",
+        "macos",
+        "mujoco",
+        "robotics",
+        "vision-language-model"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "openSource": true
+      },
+      "pricing": "unverified",
+      "localExecution": true,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": "https://github.com/TianyuCodings/NanoSkydive",
+        "huggingface": null,
+        "download": "https://github.com/TianyuCodings/NanoSkydive/releases/tag/v0.1.0",
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://avatars.githubusercontent.com/u/48460209?s=128",
+        "origin": "github-avatar"
+      },
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:ba4rnj/3pi-desk-for-claude-code",
+        "github:ace-music/ace-music-v1-flash",
+        "github:agent-of-empires/agent-of-empires",
+        "github:agentes-chat/agentes-chat",
+        "github:agent-sh/agnix",
+        "github:23blocks-os/ai-maestro"
+      ],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2026-12-15",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "github",
+          "externalId": "tianyucodings/nanoskydive",
+          "url": "https://github.com/TianyuCodings/NanoSkydive",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "github:tianyucodings/nanoskydive",
+        "description": "GitHub: descripción del repositorio",
+        "urls.download": "GitHub release v0.1.0",
+        "license": "GitHub API (license.spdx_id)",
+        "platforms": "macos: README: sección dedicada | linux: texto: varias menciones con instalación/soporte",
+        "localExecution": "texto: \"ollama\"",
+        "categories": "local-ai: runs-locally",
+        "pricing": "open source con menciones de planes de pago: no verificable",
+        "aiEvidence": "ai, llm, agents",
+        "worksEvidence": "release v0.1.0; README: instrucciones de instalación; README: sección de instalación/uso"
+      },
+      "metrics": [
+        {
+          "value": 251,
+          "kind": "github_stars",
+          "source": "GitHub API (TianyuCodings/NanoSkydive)",
+          "at": "2027-01-01"
+        },
+        {
+          "value": 8,
+          "kind": "github_forks",
+          "source": "GitHub API (TianyuCodings/NanoSkydive)",
+          "at": "2027-01-01"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "notArchived": true,
+          "notFork": true,
+          "hasReadme": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "github:timamus/qchatgpt",
       "slug": "qchatgpt",
       "name": "QChatGPT",
@@ -121679,9 +122094,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -122613,9 +123028,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -122878,9 +123293,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -123010,9 +123425,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (29/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 29
+        "consecutiveFailures": 30
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -123142,9 +123557,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -123598,9 +124013,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -124413,9 +124828,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (40/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (41/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 40
+        "consecutiveFailures": 41
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -126204,8 +126619,8 @@
         "en": []
       },
       "related": [
-        "github:alexrudall/ruby-openai",
         "github:off-grid-ai/ogam",
+        "github:alexrudall/ruby-openai",
         "github:licyk/sd-webui-all-in-one",
         "github:tristmeister/heiss-ui",
         "github:zackriya-solutions/meetily",
@@ -128668,8 +129083,8 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-07",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-21",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -128695,16 +129110,16 @@
       },
       "metrics": [
         {
-          "value": 11162,
+          "value": 11271,
           "kind": "github_stars",
           "source": "GitHub API (VoltAgent/voltagent)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 1245,
+          "value": 1285,
           "kind": "github_forks",
           "source": "GitHub API (VoltAgent/voltagent)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -129192,35 +129607,34 @@
         "ai-agent",
         "claude",
         "computer-use",
+        "desktop-agent",
         "gemini",
+        "linux",
         "llm",
         "macos",
         "mcp",
         "open-source",
         "openai",
-        "swift",
-        "swiftui",
-        "voice-assistant"
+        "screen-agent"
       ],
       "platforms": [
         "linux",
         "macos",
-        "windows",
-        "cli"
+        "windows"
       ],
       "license": {
         "spdx": "MIT",
         "name": "MIT License",
         "openSource": true
       },
-      "pricing": "free",
+      "pricing": "unverified",
       "localExecution": true,
       "offline": null,
       "urls": {
         "official": "https://freefall.run/",
         "github": "https://github.com/walidboulanouar/freefall",
         "huggingface": null,
-        "download": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0",
+        "download": "https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0",
         "docs": null,
         "pricing": null
       },
@@ -129231,28 +129645,21 @@
       "screenshots": [],
       "features": {
         "original": [
-          "Any model. One vendor:model string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server",
+          "Answers written on screen. The answer card shows the reply as it streams. Spoken replies are off in v0.6.0; voice input works as before",
+          "Sign in with ChatGPT (Mac). One click runs the Codex sign-in and switches to your ChatGPT plan, with the usual disclosure first",
+          "Full-duplex Live voice (opt-in). Google's gemini-live-duplex-1 listens continuously and replies in text on screen (no spoken replies in v0.6.0)",
+          "Consent before the first frame on Windows and Linux. The client names every hosted service that gets your screen and sends nothing until you agree",
           "Continuous screen. ScreenCaptureKit capture that only sends changed frames, downscaled and timestamped. Retina and multi-display aware",
-          "Voice in. Live microphone or a WAV file. Partial transcripts are checked while you speak, and the agent starts as soon as the request is complete",
-          "Realtime and computer-use models. OpenAI Realtime, Gemini Live and Gemini Computer Use are supported providers",
-          "Live mode (preview). An always-on voice and screen session: one realtime model hears you, watches the screen and acts through tools while you talk",
-          "Six clocks. Every action logs observation, transport, inference, dispatch, app response and feedback time to local JSONL"
+          "Voice in. Live microphone or a WAV file. Partial transcripts are checked while you speak, and the agent starts as soon as the request is complete"
         ],
-        "es": [
-          "Cualquier modelo. Un vendedor: cadena modelo elige el planificador: OpenAI, Antrópico, Gemini, OpenRouter, Ollama, LM Studio, vLLM o cualquier servidor compatible con OpenAI",
-          "Pantalla continua. ScreenCaptureKit captura que sólo envía marcos cambiados, escalados y timetamped. Retina y multidisplay consciente",
-          "Voz dentro. Micrófono en vivo o archivo WAV. Las transcripciones parciales se revisan mientras habla, y el agente comienza tan pronto como la solicitud esté completa",
-          "Modelos en tiempo real y uso de computadora. OpenAI en tiempo real, Gemini Live y Gemini Computer Uso son proveedores compatibles",
-          "Modo en vivo (previsualización). Una sesión de voz y pantalla siempre sobre: un modelo en tiempo real te escucha, observa la pantalla y actúa a través de herramientas mientras hablas",
-          "Seis relojes. Cada registro de acción observa, transporta, inferencia, despacho, respuesta de aplicaciones y tiempo de retroalimentación a JSONL local"
-        ],
+        "es": null,
         "en": [
-          "Any model. One vendor:model string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server",
+          "Answers written on screen. The answer card shows the reply as it streams. Spoken replies are off in v0.6.0; voice input works as before",
+          "Sign in with ChatGPT (Mac). One click runs the Codex sign-in and switches to your ChatGPT plan, with the usual disclosure first",
+          "Full-duplex Live voice (opt-in). Google's gemini-live-duplex-1 listens continuously and replies in text on screen (no spoken replies in v0.6.0)",
+          "Consent before the first frame on Windows and Linux. The client names every hosted service that gets your screen and sends nothing until you agree",
           "Continuous screen. ScreenCaptureKit capture that only sends changed frames, downscaled and timestamped. Retina and multi-display aware",
-          "Voice in. Live microphone or a WAV file. Partial transcripts are checked while you speak, and the agent starts as soon as the request is complete",
-          "Realtime and computer-use models. OpenAI Realtime, Gemini Live and Gemini Computer Use are supported providers",
-          "Live mode (preview). An always-on voice and screen session: one realtime model hears you, watches the screen and acts through tools while you talk",
-          "Six clocks. Every action logs observation, transport, inference, dispatch, app response and feedback time to local JSONL"
+          "Voice in. Live microphone or a WAV file. Partial transcripts are checked while you speak, and the agent starts as soon as the request is complete"
         ]
       },
       "requirements": {
@@ -129261,19 +129668,19 @@
         "en": []
       },
       "related": [
+        "github:ba4rnj/3pi-desk-for-claude-code",
+        "github:ace-music/ace-music-v1-flash",
+        "github:agentes-chat/agentes-chat",
         "github:agent-sh/agnix",
         "github:23blocks-os/ai-maestro",
-        "github:dragonked2/alphacode",
-        "github:innei/ryugi",
-        "github:atomicbot-ai/atomic-agent",
-        "github:j178/chatgpt"
+        "github:dragonked2/alphacode"
       ],
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-30",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -129287,28 +129694,28 @@
         "name": "github:walidboulanouar/freefall",
         "description": "GitHub: descripción del repositorio",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.2.0",
+        "urls.download": "GitHub release v0.6.0",
         "license": "GitHub API (license.spdx_id)",
-        "platforms": "linux: release: Freefall-linux-x86_64.AppImage | macos: release: Freefall-macOS.dmg | windows: release: Freefall-windows-x64.msi | cli: README: instalación y uso por terminal",
+        "platforms": "linux: release: Freefall-linux-x86_64.AppImage | macos: release: Freefall-macOS.dmg | windows: release: Freefall-windows-x64.msi",
         "localExecution": "texto: \"on your own machine\"",
-        "categories": "local-ai: readme:offline, readme:ollama, runs-locally",
-        "pricing": "licencia open source MIT, sin planes de pago en la fuente",
+        "categories": "local-ai: runs-locally",
+        "pricing": "open source con menciones de planes de pago: no verificable",
         "features": "README: sección de funciones",
         "aiEvidence": "ai, llm, openai, claude, gemini, agent",
-        "worksEvidence": "release v0.2.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v0.6.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 7662,
+          "value": 48610,
           "kind": "github_stars",
           "source": "GitHub API (walidboulanouar/freefall)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 1340,
+          "value": 7892,
           "kind": "github_forks",
           "source": "GitHub API (walidboulanouar/freefall)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -129539,8 +129946,8 @@
         "github:gptme/gptme",
         "github:mintplex-labs/anything-llm",
         "github:cherryhq/cherry-studio",
-        "github:dcc123456/browser-copilot",
         "github:chanx88/cogflo",
+        "github:dcc123456/browser-copilot",
         "github:sylinko/everywhere"
       ],
       "dates": {
@@ -129900,9 +130307,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (23/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (24/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 23
+        "consecutiveFailures": 24
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -130094,7 +130501,7 @@
         "official": "https://weftcut.com/",
         "github": "https://github.com/WeftCut/WeftCut",
         "huggingface": null,
-        "download": "https://github.com/WeftCut/WeftCut/releases/tag/v0.9.2",
+        "download": "https://github.com/WeftCut/WeftCut/releases/tag/v0.9.4",
         "docs": null,
         "pricing": null
       },
@@ -130124,9 +130531,9 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-31",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -130140,27 +130547,27 @@
         "name": "github:weftcut/weftcut",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
         "urls.official": "GitHub: homepage del repositorio",
-        "urls.download": "GitHub release v0.9.2",
+        "urls.download": "GitHub release v0.9.4",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "linux: release: latest-linux.yml | macos: release: latest-mac.yml | windows: release: WeftCut-win-x64.exe | cli: README: instalación y uso por terminal",
         "localExecution": "texto: \"on your machine\"",
         "categories": "video-editing: video editor, readme:captions | video-generation: ai video | automation: ai agent",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
         "aiEvidence": "ai, llm, claude, agent",
-        "worksEvidence": "release v0.9.2; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
+        "worksEvidence": "release v0.9.4; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso"
       },
       "metrics": [
         {
-          "value": 759,
+          "value": 892,
           "kind": "github_stars",
           "source": "GitHub API (WeftCut/WeftCut)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 104,
+          "value": 119,
           "kind": "github_forks",
           "source": "GitHub API (WeftCut/WeftCut)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -132420,9 +132827,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (29/3): repositorio no encontrado (HTTP 404)"
+          "fallo temporal (30/3): repositorio no encontrado (HTTP 404)"
         ],
-        "consecutiveFailures": 29
+        "consecutiveFailures": 30
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -135257,7 +135664,7 @@
         "github:chirag127/bookmark-mind-bs-ext",
         "github:michaellod/byoky",
         "github:chatgptbox-dev/chatgptbox",
-        "github:dcc123456/browser-copilot"
+        "github:chanx88/cogflo"
       ],
       "dates": {
         "discovered": "2026-11-08",
@@ -137393,32 +137800,31 @@
       "slug": "reformed-agent",
       "name": "Reformed agent",
       "description": {
-        "original": "The best Rust port of Hermes Agent that runs without Python or Node.js\n\nInstall · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Runtime features · Credits · Licence",
+        "original": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.\n\nInstall · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Runtime features · Credits · Licence",
         "originalLang": "en",
         "es": null,
-        "en": "The best Rust port of Hermes Agent that runs without Python or Node.js\n\nInstall · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Runtime features · Credits · Licence",
+        "en": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.\n\nInstall · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Runtime features · Credits · Licence",
         "status": {
           "es": "failed",
           "en": "original"
         }
       },
       "categories": [
-        "cybersecurity",
         "local-ai"
       ],
       "tags": [
         "agent-harness",
+        "agent-orchestration",
+        "agents",
         "ai-agent",
-        "anthropic",
-        "australia",
         "autonomous-agents",
+        "chatgpt",
         "cli",
+        "codex",
         "desktop-app",
         "gemini",
-        "llm",
-        "local-first",
-        "mcp",
-        "mit-license"
+        "hermes-agent",
+        "llm"
       ],
       "platforms": [
         "linux",
@@ -137435,10 +137841,10 @@
       "localExecution": null,
       "offline": null,
       "urls": {
-        "official": null,
+        "official": "https://duguid.com.au/reformed-agent",
         "github": "https://github.com/yungSNAT/reformed-agent",
         "huggingface": null,
-        "download": "https://github.com/yungSNAT/reformed-agent/releases/tag/v0.25.1",
+        "download": "https://github.com/yungSNAT/reformed-agent/releases/tag/v1.0.0",
         "docs": null,
         "pricing": null
       },
@@ -137458,19 +137864,19 @@
         "en": []
       },
       "related": [
-        "github:racketlon/corebytes",
-        "github:edmen12/deskmcp",
-        "github:capture0x/redwitness",
-        "github:splx-ai/agentic-radar",
-        "github:iflytek/astron-rpa",
-        "github:michaellod/byoky"
+        "github:agent-sh/agnix",
+        "github:23blocks-os/ai-maestro",
+        "github:dragonked2/alphacode",
+        "github:innei/ryugi",
+        "github:atomicbot-ai/atomic-agent",
+        "github:j178/chatgpt"
       ],
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -137483,26 +137889,27 @@
       "provenance": {
         "name": "github:yungsnat/reformed-agent",
         "description": "GitHub: descripción del repositorio + primer párrafo del README",
-        "urls.download": "GitHub release v0.25.1",
+        "urls.download": "GitHub release v1.0.0",
         "license": "GitHub API (license.spdx_id)",
         "platforms": "linux: release: reformed-agent-linux-aarch64-musl.tar.gz | macos: release: reformed-agent-macos-aarch64.tar.gz | windows: release: reformed-agent-windows-aarch64.zip | cli: descripción/temas: CLI",
-        "categories": "cybersecurity: security | local-ai: local-first",
+        "categories": "local-ai: local-first",
         "pricing": "licencia open source MIT, sin planes de pago en la fuente",
-        "aiEvidence": "ai, llm, openai, gemini, agent, agents",
-        "worksEvidence": "release v0.25.1; README: instrucciones de instalación; README: sección de instalación/uso"
+        "aiEvidence": "ai, llm, chatgpt, openai, gemini, agent",
+        "worksEvidence": "release v1.0.0; sitio/demo accesible; README: instrucciones de instalación; README: sección de instalación/uso",
+        "urls.official": "GitHub: homepage del repositorio"
       },
       "metrics": [
         {
-          "value": 870,
+          "value": 2350,
           "kind": "github_stars",
           "source": "GitHub API (yungSNAT/reformed-agent)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         },
         {
-          "value": 80,
+          "value": 292,
           "kind": "github_forks",
           "source": "GitHub API (yungSNAT/reformed-agent)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -138266,9 +138673,9 @@
         "github:innei/ryugi",
         "github:dagucloud/dagu",
         "github:feder-cr/jobs_applier_ai_agent_aihawk",
+        "github:officecli/officedex",
         "github:eracle/openoutreach",
-        "github:significant-gravitas/autogpt",
-        "github:balanov/baiagent-director"
+        "github:significant-gravitas/autogpt"
       ],
       "dates": {
         "discovered": "2026-12-20",
@@ -138554,7 +138961,7 @@
         "github:bitslix/blxvoice",
         "github:isair/jarvis",
         "github:leon-ai/leon",
-        "github:tover0314-w/opentypeless"
+        "github:opencrabs/opencrabs"
       ],
       "dates": {
         "discovered": "2026-11-01",
@@ -143989,7 +144396,7 @@
         "discovered": "2026-11-26",
         "added": "2026-11-26",
         "sourceUpdated": "2025-05-06",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -144011,10 +144418,10 @@
       },
       "metrics": [
         {
-          "value": 838,
+          "value": 868,
           "kind": "hf_likes",
           "source": "Hugging Face API (agents-course/First_agent_template)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -144786,7 +145193,7 @@
         "discovered": "2026-11-26",
         "added": "2026-11-26",
         "sourceUpdated": "2026-11-24",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -144812,7 +145219,7 @@
           "value": 9,
           "kind": "hf_likes",
           "source": "Hugging Face API (akhaliq/sensenova-u1.6-studio)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -144935,6 +145342,125 @@
           "kind": "hf_likes",
           "source": "Hugging Face API (akhaliq/Unlimited-SVG-ZeroGPU)",
           "at": "2026-12-25"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "huggingface:alexnasa/outoflipsync",
+      "slug": "outoflipsync",
+      "name": "OutofLipSync",
+      "description": {
+        "original": "Translate and Lipsync any video clip with IndexTTS-2.5\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "originalLang": "en",
+        "es": null,
+        "en": "Translate and Lipsync any video clip with IndexTTS-2.5\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "video-generation",
+        "writing"
+      ],
+      "tags": [
+        "gradio",
+        "heygen",
+        "translate",
+        "lipsync"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/alexnasa/OutofLipSync",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
+        "huggingface:suchyue/ai-video-object-remover",
+        "huggingface:ghostai1/audio-translator",
+        "huggingface:hikaridawn/codecopsd-h3-image",
+        "huggingface:hikaridawn/codecopsd-h3-ref2va",
+        "huggingface:dream2589632147/dream-wan2-2-fp8da-aoti-preview-2"
+      ],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "alexnasa/outoflipsync",
+          "url": "https://huggingface.co/spaces/alexnasa/OutofLipSync",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:alexnasa/outoflipsync",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "video-generation: lipsync | writing: translate",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "modelos HF: ByteDance/LatentSync, ByteDance/LatentSync-1.6, guoyww/animatediff",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 63,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (alexnasa/OutofLipSync)",
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -145465,7 +145991,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -145487,10 +146013,10 @@
       },
       "metrics": [
         {
-          "value": 21,
+          "value": 146,
           "kind": "hf_likes",
           "source": "Hugging Face API (Amazon-FAR/Ora)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -145773,6 +146299,133 @@
           "RECHAZO spaceRunning: Space no en ejecución (PAUSED)",
           "REVISIÓN urlReachable: Space no accesible"
         ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "huggingface:amisima1/ltx-2.3-studio",
+      "slug": "ltx-2-3-studio-ai-scene-planner",
+      "name": "LTX 2.3 Studio · AI Scene Planner",
+      "description": {
+        "original": "LTX-2.3 image-to-video with LoRAs, pose/depth & audio\n\nTurn a reference image into a clip or a longer scene with native audio. Choose Simple for guided creation or Pro — all tools & settings for the full toolset.",
+        "originalLang": "en",
+        "es": null,
+        "en": "LTX-2.3 image-to-video with LoRAs, pose/depth & audio\n\nTurn a reference image into a clip or a longer scene with native audio. Choose Simple for guided creation or Pro — all tools & settings for the full toolset.",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "image-generation",
+        "video-generation"
+      ],
+      "tags": [
+        "gradio",
+        "not-for-all-audiences",
+        "video",
+        "image-to-video",
+        "ltx",
+        "ltx-video",
+        "lora",
+        "civitai",
+        "audio",
+        "controlnet",
+        "pose",
+        "depth"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/amisima1/LTX-2.3-Studio",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "github:tristmeister/heiss-ui",
+        "curated:lumalabs.ai/dream-machine",
+        "github:anil-matcha/open-generative-ai",
+        "huggingface:prunaai/p-bench",
+        "github:sankaiai/twitcanva-video-workflow",
+        "huggingface:suchyue/ai-video-object-remover"
+      ],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "amisima1/ltx-2.3-studio",
+          "url": "https://huggingface.co/spaces/amisima1/LTX-2.3-Studio",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:amisima1/ltx-2.3-studio",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "image-generation: controlnet | video-generation: image-to-video",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "ai, modelos HF: dima806/fairface_age_image_detection, Falconsai/nsfw_image_detection, opencv/face_detection_yunet",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 9,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (amisima1/LTX-2.3-Studio)",
+          "at": "2027-01-01"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
         "consecutiveFailures": 0
       },
       "sponsored": false,
@@ -146596,8 +147249,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -146711,8 +147366,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -147969,8 +148626,8 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-31",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -147997,7 +148654,7 @@
           "value": 5,
           "kind": "hf_likes",
           "source": "Hugging Face API (ayousanz/piper-plus-demo)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -148585,8 +149242,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -150637,22 +151296,23 @@
       "slug": "humantouch",
       "name": "HumanTouch",
       "description": {
-        "original": "AI edits your writing. It stays recognizably yours.\n\nAI editors tend to pull every writer toward the same voice. Ask one to tidy a paragraph and it regenerates the whole thing: fragments become full sentences, \"I think\" becomes \"it is clear that\", the odd phrase that was the point of the paragraph is gone, and nothing tells you it happened.",
+        "original": "See if a rewrite changed what you meant before you send.\n\nDid the rewrite change what you meant? Paste both versions. HumanTouch shows which words changed the message, and you choose which ones stay.",
         "originalLang": "en",
-        "es": "IA edita tu escritura. Se mantiene reconociblemente tuyo. Los editores de IA tienden a tirar de cada escritor hacia la misma voz. Pida a uno que ordene un párrafo y regenera todo el asunto: fragmentos se convierten en frases completas, \"Creo\" se convierte en \"es claro que\", la frase extraña que era el punto del párrafo se ha ido, y nada le dice que sucedió.",
-        "en": "AI edits your writing. It stays recognizably yours.\n\nAI editors tend to pull every writer toward the same voice. Ask one to tidy a paragraph and it regenerates the whole thing: fragments become full sentences, \"I think\" becomes \"it is clear that\", the odd phrase that was the point of the paragraph is gone, and nothing tells you it happened.",
+        "es": null,
+        "en": "See if a rewrite changed what you meant before you send.\n\nDid the rewrite change what you meant? Paste both versions. HumanTouch shows which words changed the message, and you choose which ones stay.",
         "status": {
-          "es": "machine",
+          "es": "failed",
           "en": "original"
         }
       },
       "categories": [
-        "other"
+        "writing"
       ],
       "tags": [
         "gradio"
       ],
       "platforms": [
+        "cli",
         "web"
       ],
       "license": {
@@ -150683,13 +151343,20 @@
         "es": null,
         "en": []
       },
-      "related": [],
+      "related": [
+        "huggingface:ghostai1/audio-translator",
+        "github:cerlancism/chatgpt-subtitle-translator",
+        "huggingface:hugging-apps/gnm-mesh-regressor",
+        "github:lynote-ai/humanize-text",
+        "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
+        "github:nvlabs/nanolize"
+      ],
       "dates": {
         "discovered": "2026-11-26",
         "added": "2026-11-26",
-        "sourceUpdated": "2026-12-06",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -150703,10 +151370,10 @@
         "name": "huggingface:ciaochris/humantouch",
         "description": "Hugging Face: short_description + primer párrafo del README",
         "license": "Hugging Face (cardData.license)",
-        "platforms": "web: Hugging Face Space (aplicación web alojada)",
-        "categories": "sin palabras clave de categoría",
+        "platforms": "cli: README: instalación y uso por terminal | web: Hugging Face Space (aplicación web alojada)",
+        "categories": "writing: rewrite",
         "pricing": "licencia open source apache-2.0, sin planes de pago en la fuente",
-        "aiEvidence": "ai, readme:chatgpt, readme:claude, modelos HF: openai/gpt-oss-120b",
+        "aiEvidence": "readme:chatgpt, readme:claude, modelos HF: openai/gpt-oss-120b, openai/gpt-oss-20b, Qwen/Qwen3.8-27B",
         "worksEvidence": "README: instrucciones de instalación; Space en ejecución"
       },
       "metrics": [
@@ -150714,7 +151381,7 @@
           "value": 7,
           "kind": "hf_likes",
           "source": "Hugging Face API (ciaochris/HumanTouch)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -150963,8 +151630,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (BUILDING) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -152318,7 +152987,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-03-26",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -152340,10 +153009,10 @@
       },
       "metrics": [
         {
-          "value": 1341,
+          "value": 1349,
           "kind": "hf_likes",
           "source": "Hugging Face API (DamarJati/FLUX.1-RealismLora)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -152805,7 +153474,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-11",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -152827,10 +153496,10 @@
       },
       "metrics": [
         {
-          "value": 14,
+          "value": 19,
           "kind": "hf_likes",
           "source": "Hugging Face API (directedbykobyperez/ACE-Music-V1-Flash-Create)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -155928,11 +156597,11 @@
       },
       "related": [
         "github:osmantic/ods",
+        "github:opencrabs/opencrabs",
         "github:screenpipe/screenpipe",
         "github:clipy-recorder/video-to-markdown",
         "huggingface:hugging-apps/aadd-audio-degradation-detection",
-        "github:agenta-ai/agenta",
-        "github:agentes-chat/agentes-chat"
+        "github:agenta-ai/agenta"
       ],
       "dates": {
         "discovered": "2026-11-07",
@@ -156313,8 +156982,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO isTool: no es una herramienta: \"model weights\" | REVISIÓN appEvidence: no hay evidencia de aplicación utilizable"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -156382,7 +157053,7 @@
         "discovered": "2026-12-03",
         "added": "2026-12-03",
         "sourceUpdated": "2026-11-24",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-12-16"
       },
       "sources": [
@@ -156407,7 +157078,7 @@
           "value": 13,
           "kind": "hf_likes",
           "source": "Hugging Face API (Fyodtidtxixgoc/h3fast)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -156490,11 +157161,11 @@
       },
       "related": [
         "huggingface:ghostai1/audio-translator",
-        "curated:deepl.com",
         "huggingface:hugging-apps/gnm-mesh-regressor",
+        "huggingface:ciaochris/humantouch",
         "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
-        "huggingface:lakonik/pi-h3",
-        "huggingface:levelup1x2000/pi-h3"
+        "huggingface:alexnasa/outoflipsync",
+        "huggingface:lakonik/pi-h3"
       ],
       "dates": {
         "discovered": "2026-12-21",
@@ -158001,11 +158672,11 @@
         "en": []
       },
       "related": [
+        "huggingface:alexnasa/outoflipsync",
         "huggingface:suchyue/ai-video-object-remover",
         "huggingface:ghostai1/audio-translator",
         "huggingface:hikaridawn/codecopsd-h3-image",
         "huggingface:hikaridawn/codecopsd-h3-ref2va",
-        "curated:deepl.com",
         "huggingface:dream2589632147/dream-wan2-2-fp8da-aoti-preview-2"
       ],
       "dates": {
@@ -158972,8 +159643,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO isTool: no es una herramienta: \"leaderboard\" | REVISIÓN appEvidence: no hay evidencia de aplicación utilizable"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -159146,7 +159819,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-08-02",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -159168,10 +159841,10 @@
       },
       "metrics": [
         {
-          "value": 473,
+          "value": 443,
           "kind": "hf_likes",
           "source": "Hugging Face API (hf-Asdqqq/wan2-2-i2v-v3)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -159840,7 +160513,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-12-01",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -159866,7 +160539,7 @@
           "value": 9,
           "kind": "hf_likes",
           "source": "Hugging Face API (hugging-apps/baidu-unlimited-svg)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -160274,11 +160947,11 @@
       },
       "related": [
         "huggingface:ghostai1/audio-translator",
-        "curated:deepl.com",
+        "huggingface:ciaochris/humantouch",
         "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
+        "huggingface:alexnasa/outoflipsync",
         "huggingface:lakonik/pi-h3",
-        "huggingface:levelup1x2000/pi-h3",
-        "huggingface:gabrielpor/pi-h3ros"
+        "huggingface:levelup1x2000/pi-h3"
       ],
       "dates": {
         "discovered": "2026-12-24",
@@ -163323,7 +163996,7 @@
         "discovered": "2026-11-26",
         "added": "2026-11-26",
         "sourceUpdated": "2026-11-23",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -163348,7 +164021,7 @@
           "value": 13,
           "kind": "hf_likes",
           "source": "Hugging Face API (ishiki-labs/weight-space-programming-for-audio-models)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -163896,7 +164569,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-13",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -163917,10 +164590,10 @@
       },
       "metrics": [
         {
-          "value": 22,
+          "value": 39,
           "kind": "hf_likes",
           "source": "Hugging Face API (jacksrim/uncensored-image-to-video-alchemist)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -165946,7 +166619,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -165969,10 +166642,10 @@
       },
       "metrics": [
         {
-          "value": 19,
+          "value": 98,
           "kind": "hf_likes",
           "source": "Hugging Face API (KingNish/Chotu-TTS)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -166470,10 +167143,10 @@
       "slug": "kv-image-to-clip",
       "name": "KV Image to Clip",
       "description": {
-        "original": "Wan 2.2 image-to-clip with KV adapters\n\nImage-to-clip using Wan 2.2 Lightning. Choose an adapter, upload a start frame, write a prompt.",
+        "original": "Wan 2.2 image-to-clip with KV adapters",
         "originalLang": "en",
-        "es": "Wan 2.2 image-to-clip con adaptadores KV Image-to-clip utilizando Wan 2.2 Lightning. Elija un adaptador, suba un marco de inicio, escriba un aviso.",
-        "en": "Wan 2.2 image-to-clip with KV adapters\n\nImage-to-clip using Wan 2.2 Lightning. Choose an adapter, upload a start frame, write a prompt.",
+        "es": "Wan 2.2 image-to-clip con adaptadores KV",
+        "en": "Wan 2.2 image-to-clip with KV adapters",
         "status": {
           "es": "machine",
           "en": "original"
@@ -166521,9 +167194,9 @@
       "dates": {
         "discovered": "2026-11-07",
         "added": "2026-11-07",
-        "sourceUpdated": "2026-12-07",
-        "lastVerified": "2026-12-16",
-        "lastChangeDetected": null
+        "sourceUpdated": "2026-12-20",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": "2027-01-01"
       },
       "sources": [
         {
@@ -166535,7 +167208,7 @@
       ],
       "provenance": {
         "name": "huggingface:kulkas2pintu/kv-i2v",
-        "description": "Hugging Face: short_description + primer párrafo del README",
+        "description": "Hugging Face: short_description",
         "platforms": "web: Hugging Face Space (aplicación web alojada)",
         "categories": "sin palabras clave de categoría",
         "pricing": "sin evidencia de precio",
@@ -166547,7 +167220,7 @@
           "value": 179,
           "kind": "hf_likes",
           "source": "Hugging Face API (kulkas2pintu/kv-i2v)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -166561,7 +167234,7 @@
           "urlReachable": false,
           "appEvidence": true,
           "worksEvidence": true,
-          "descriptionSufficient": true,
+          "descriptionSufficient": false,
           "languageSupported": true,
           "platformEvidence": true,
           "categoryEvidence": true,
@@ -166570,7 +167243,8 @@
         },
         "reasons": [
           "RECHAZO spaceRunning: Space no en ejecución (PAUSED)",
-          "REVISIÓN urlReachable: Space no accesible"
+          "REVISIÓN urlReachable: Space no accesible",
+          "REVISIÓN descriptionSufficient: descripción insuficiente (38 caracteres)"
         ],
         "consecutiveFailures": 0
       },
@@ -166754,8 +167428,8 @@
       "dates": {
         "discovered": "2026-11-05",
         "added": "2026-11-05",
-        "sourceUpdated": "2026-12-07",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-20",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -166778,10 +167452,10 @@
       },
       "metrics": [
         {
-          "value": 797,
+          "value": 760,
           "kind": "hf_likes",
           "source": "Hugging Face API (kulkas2pintu/QWEN_EDIT_IMAGE)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -167875,11 +168549,11 @@
       },
       "related": [
         "huggingface:ghostai1/audio-translator",
-        "curated:deepl.com",
         "huggingface:hugging-apps/gnm-mesh-regressor",
+        "huggingface:ciaochris/humantouch",
         "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
-        "huggingface:levelup1x2000/pi-h3",
-        "huggingface:gabrielpor/pi-h3ros"
+        "huggingface:alexnasa/outoflipsync",
+        "huggingface:levelup1x2000/pi-h3"
       ],
       "dates": {
         "discovered": "2026-11-11",
@@ -168239,11 +168913,11 @@
       },
       "related": [
         "huggingface:ghostai1/audio-translator",
-        "curated:deepl.com",
         "huggingface:hugging-apps/gnm-mesh-regressor",
+        "huggingface:ciaochris/humantouch",
         "huggingface:gtaboss22933/minimax_fast_image-to_video_pi-h3",
-        "huggingface:lakonik/pi-h3",
-        "huggingface:gabrielpor/pi-h3ros"
+        "huggingface:alexnasa/outoflipsync",
+        "huggingface:lakonik/pi-h3"
       ],
       "dates": {
         "discovered": "2026-12-23",
@@ -170082,7 +170756,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2026-10-30",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -170104,10 +170778,10 @@
       },
       "metrics": [
         {
-          "value": 36,
+          "value": 34,
           "kind": "hf_likes",
           "source": "Hugging Face API (M3st3rJ4k3l/qwen-image-2.1-multi-Loras)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -176179,8 +176853,8 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-25",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -176198,15 +176872,15 @@
         "platforms": "web: Hugging Face Space (aplicación web alojada)",
         "categories": "sin palabras clave de categoría",
         "pricing": "licencia open source apache-2.0, sin planes de pago en la fuente",
-        "aiEvidence": "readme:onnx, modelos HF: opendatalab/MinerU-4_models_torch",
+        "aiEvidence": "readme:onnx, modelos HF: opendatalab/MinerU-4.5_models_torch, opendatalab/MinerU2.5-Pro-2605-1.2B",
         "worksEvidence": "Space en ejecución"
       },
       "metrics": [
         {
-          "value": 690,
+          "value": 692,
           "kind": "hf_likes",
           "source": "Hugging Face API (opendatalab/MinerU)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -176518,7 +177192,7 @@
         "discovered": "2026-11-13",
         "added": "2026-11-13",
         "sourceUpdated": "2026-11-12",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -176543,7 +177217,7 @@
           "value": 12,
           "kind": "hf_likes",
           "source": "Hugging Face API (owensong/Inflect-v3)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -176682,8 +177356,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -176744,7 +177420,7 @@
         "discovered": "2026-12-04",
         "added": "2026-12-04",
         "sourceUpdated": "2026-12-02",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -176770,7 +177446,7 @@
           "value": 26,
           "kind": "hf_likes",
           "source": "Hugging Face API (PaddlePaddle/PaddleOCR-VL-1.8_Online_Demo)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -177526,7 +178202,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-03-16",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -177549,10 +178225,10 @@
       },
       "metrics": [
         {
-          "value": 660,
+          "value": 699,
           "kind": "hf_likes",
           "source": "Hugging Face API (pliny-the-prompter/obliteratus)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -178764,11 +179440,11 @@
       },
       "related": [
         "github:tristmeister/heiss-ui",
+        "huggingface:amisima1/ltx-2.3-studio",
         "curated:lumalabs.ai/dream-machine",
         "github:anil-matcha/open-generative-ai",
         "github:sankaiai/twitcanva-video-workflow",
-        "huggingface:suchyue/ai-video-object-remover",
-        "github:mixpeek/amux"
+        "huggingface:suchyue/ai-video-object-remover"
       ],
       "dates": {
         "discovered": "2026-11-10",
@@ -180661,6 +181337,122 @@
       "affiliateUrl": null
     },
     {
+      "id": "huggingface:saifsilverhand/iraqi-speech-to-text",
+      "slug": "iraqi-speech-to-text",
+      "name": "Iraqi Speech To Text",
+      "description": {
+        "original": "Test a very small Iraqi Arabic speech model\n\nTest page for a small Iraqi Arabic speech model: samples, your own recording or an audio upload. The model itself is private. Whole English sentences are written by TinyASR's own English model. The files in network/ are unchanged files from TinyASR (Apache-2.0). This page is not made by Telegram.",
+        "originalLang": "en",
+        "es": null,
+        "en": "Test a very small Iraqi Arabic speech model\n\nTest page for a small Iraqi Arabic speech model: samples, your own recording or an audio upload. The model itself is private. Whole English sentences are written by TinyASR's own English model. The files in network/ are unchanged files from TinyASR (Apache-2.0). This page is not made by Telegram.",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "voice-transcription"
+      ],
+      "tags": [
+        "gradio"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache-2.0",
+        "openSource": true
+      },
+      "pricing": "free",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/spaces/SaifSilverHand/iraqi-speech-to-text",
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": null,
+      "screenshots": [],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [
+        "huggingface:hugging-apps/aadd-audio-degradation-detection",
+        "huggingface:ghostai1/audio-translator",
+        "huggingface:edge0/audio8-tts-realistic-air",
+        "huggingface:achilles822/bambu-demo",
+        "huggingface:notmax123/bluev3",
+        "huggingface:resembleai/chatterbox"
+      ],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "huggingface",
+          "externalId": "saifsilverhand/iraqi-speech-to-text",
+          "url": "https://huggingface.co/spaces/SaifSilverHand/iraqi-speech-to-text",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "huggingface:saifsilverhand/iraqi-speech-to-text",
+        "description": "Hugging Face: short_description + primer párrafo del README",
+        "license": "Hugging Face (cardData.license)",
+        "platforms": "web: Hugging Face Space (aplicación web alojada)",
+        "categories": "voice-transcription: speech to text",
+        "pricing": "licencia open source apache-2.0, sin planes de pago en la fuente",
+        "aiEvidence": "modelos HF: TelegramMessenger/TinyASR",
+        "worksEvidence": "Space en ejecución"
+      },
+      "metrics": [
+        {
+          "value": 10,
+          "kind": "hf_likes",
+          "source": "Hugging Face API (SaifSilverHand/iraqi-speech-to-text)",
+          "at": "2027-01-01"
+        }
+      ],
+      "validation": {
+        "status": "published",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "spaceRunning": true,
+          "urlReachable": true,
+          "appEvidence": true,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": true,
+          "categoryEvidence": true,
+          "recentActivity": true,
+          "hasName": true
+        },
+        "reasons": [],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
       "id": "huggingface:sanchit-gandhi/whisper-jax",
       "slug": "whisper-jax",
       "name": "Whisper JAX",
@@ -181615,7 +182407,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -181637,10 +182429,10 @@
       },
       "metrics": [
         {
-          "value": 9,
+          "value": 14,
           "kind": "hf_likes",
           "source": "Hugging Face API (ServiceNow-AI/apriel-agent-preview)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -182546,7 +183338,7 @@
         "discovered": "2026-11-07",
         "added": "2026-11-07",
         "sourceUpdated": "2026-11-26",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -182569,10 +183361,10 @@
       },
       "metrics": [
         {
-          "value": 306,
+          "value": 310,
           "kind": "hf_likes",
           "source": "Hugging Face API (speridlabs/idol)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -183337,7 +184129,7 @@
         "discovered": "2026-11-02",
         "added": "2026-11-02",
         "sourceUpdated": "2026-05-17",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -183358,10 +184150,10 @@
       },
       "metrics": [
         {
-          "value": 212,
+          "value": 211,
           "kind": "hf_likes",
           "source": "Hugging Face API (Tanyakhan/pornflux-i2v-6e9et)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -185018,7 +185810,7 @@
         "discovered": "2026-11-07",
         "added": "2026-11-07",
         "sourceUpdated": "2026-12-06",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -185040,10 +185832,10 @@
       },
       "metrics": [
         {
-          "value": 2718,
+          "value": 2747,
           "kind": "hf_likes",
           "source": "Hugging Face API (tonyassi/voice-clone)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -185293,8 +186085,10 @@
           "recentActivity": true,
           "hasName": true
         },
-        "reasons": [],
-        "consecutiveFailures": 0
+        "reasons": [
+          "fallo temporal (1/3): RECHAZO spaceRunning: Space no en ejecución (PAUSED) | REVISIÓN urlReachable: Space no accesible"
+        ],
+        "consecutiveFailures": 1
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -185474,7 +186268,7 @@
         "discovered": "2026-11-10",
         "added": "2026-11-10",
         "sourceUpdated": "2026-10-28",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -185496,10 +186290,10 @@
       },
       "metrics": [
         {
-          "value": 47,
+          "value": 49,
           "kind": "hf_likes",
           "source": "Hugging Face API (townbox/motionbricks-playground)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -185818,8 +186612,8 @@
       "dates": {
         "discovered": "2026-12-05",
         "added": "2026-12-05",
-        "sourceUpdated": "2026-12-14",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2027-01-01",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -185841,10 +186635,10 @@
       },
       "metrics": [
         {
-          "value": 94,
+          "value": 87,
           "kind": "hf_likes",
           "source": "Hugging Face API (trl-lib/trl-recipes)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -187114,7 +187908,7 @@
         "discovered": "2026-11-10",
         "added": "2026-11-10",
         "sourceUpdated": "2026-11-05",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -187139,7 +187933,7 @@
           "value": 24,
           "kind": "hf_likes",
           "source": "Hugging Face API (VAGOsolutions/SauerkrautLM-GLiNEREL-Knowledge-Graph)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -187454,7 +188248,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-12-07",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -187480,7 +188274,7 @@
           "value": 11,
           "kind": "hf_likes",
           "source": "Hugging Face API (voidful/BlueMagpie-TTS-Demo)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -187901,7 +188695,7 @@
         "discovered": "2026-11-19",
         "added": "2026-11-19",
         "sourceUpdated": "2025-09-01",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -187924,10 +188718,10 @@
       },
       "metrics": [
         {
-          "value": 461,
+          "value": 460,
           "kind": "hf_likes",
           "source": "Hugging Face API (Wan-AI/Wan2.2-S2V)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -188256,7 +189050,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": "2026-12-15",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -188278,10 +189072,10 @@
       },
       "metrics": [
         {
-          "value": 12,
+          "value": 119,
           "kind": "hf_likes",
           "source": "Hugging Face API (webgpu-kernels/diffusers.js)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -188479,7 +189273,7 @@
         "discovered": "2026-12-04",
         "added": "2026-12-04",
         "sourceUpdated": "2025-04-16",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -188502,10 +189296,10 @@
       },
       "metrics": [
         {
-          "value": 585,
+          "value": 586,
           "kind": "hf_likes",
           "source": "Hugging Face API (webml-community/deepseek-r1-webgpu)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -188590,7 +189384,7 @@
         "discovered": "2026-11-02",
         "added": "2026-11-02",
         "sourceUpdated": "2026-10-26",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -188611,10 +189405,10 @@
       },
       "metrics": [
         {
-          "value": 59,
+          "value": 62,
           "kind": "hf_likes",
           "source": "Hugging Face API (webml-community/neuron-studio)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -188708,7 +189502,7 @@
         "discovered": "2026-12-05",
         "added": "2026-12-05",
         "sourceUpdated": "2026-12-04",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -188730,10 +189524,10 @@
       },
       "metrics": [
         {
-          "value": 139,
+          "value": 140,
           "kind": "hf_likes",
           "source": "Hugging Face API (webml-community/Qwen4-WebGPU)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -189165,8 +189959,8 @@
       "dates": {
         "discovered": "2026-12-16",
         "added": "2026-12-16",
-        "sourceUpdated": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "sourceUpdated": "2026-12-26",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -189183,15 +189977,15 @@
         "platforms": "web: Hugging Face Space (aplicación web alojada)",
         "categories": "sin palabras clave de categoría",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "modelos HF: lovartai/H3-VAE-MT, MiniMaxAI/MiniMax-H3, multimodalart/MiniMax-H3-Pruned",
+        "aiEvidence": "modelos HF: akatz-ai/MiniMax-H3-Character-Swap-LoRA, alibaba-pai/MiniMax-H3-Acc-LoRAs, fal/MiniMax-H3-Realism-People-LoRA",
         "worksEvidence": "Space en ejecución"
       },
       "metrics": [
         {
-          "value": 15,
+          "value": 28,
           "kind": "hf_likes",
           "source": "Hugging Face API (X-HighVoltage-X/Minimax-H3-Pruned-Motion-Enhancer)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -189519,7 +190313,7 @@
         "discovered": "2026-11-03",
         "added": "2026-11-03",
         "sourceUpdated": "2026-10-20",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -189543,7 +190337,7 @@
           "value": 37,
           "kind": "hf_likes",
           "source": "Hugging Face API (xiaomi-research/Xiaomi-OCR-0)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -190527,7 +191321,7 @@
         "discovered": "2026-11-02",
         "added": "2026-11-02",
         "sourceUpdated": "2026-08-25",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -190549,10 +191343,10 @@
       },
       "metrics": [
         {
-          "value": 4017,
+          "value": 4134,
           "kind": "hf_likes",
           "source": "Hugging Face API (zerogpu-aoti/wan2-2-fp8da-aoti-faster)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -190754,7 +191548,7 @@
         "discovered": "2026-11-14",
         "added": "2026-11-14",
         "sourceUpdated": "2026-12-03",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-11-19"
       },
       "sources": [
@@ -190776,10 +191570,10 @@
       },
       "metrics": [
         {
-          "value": 75,
+          "value": 79,
           "kind": "hf_likes",
           "source": "Hugging Face API (Zyphra/ZONOS3-Mini)",
-          "at": "2026-12-16"
+          "at": "2027-01-01"
         }
       ],
       "validation": {
@@ -191084,7 +191878,7 @@
         "discovered": "2026-11-01",
         "added": "2026-11-01",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-11-02"
       },
       "sources": [
@@ -191192,7 +191986,7 @@
         "discovered": "2026-12-16",
         "added": "2026-12-16",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -191218,7 +192012,7 @@
         "status": "review",
         "checks": {
           "identifiableSource": true,
-          "aiEvidence": true,
+          "aiEvidence": false,
           "isTool": true,
           "notLibrary": true,
           "urlReachable": true,
@@ -191231,6 +192025,7 @@
           "hasName": true
         },
         "reasons": [
+          "RECHAZO aiEvidence: sin evidencia de uso de IA",
           "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
           "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
         ],
@@ -191408,7 +192203,7 @@
         "discovered": "2026-11-05",
         "added": "2026-11-05",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -191707,7 +192502,7 @@
         "discovered": "2026-11-01",
         "added": "2026-11-01",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -192863,7 +193658,7 @@
         "discovered": "2026-11-05",
         "added": "2026-11-05",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -192973,7 +193768,7 @@
         "discovered": "2026-11-03",
         "added": "2026-11-03",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -192989,9 +193784,9 @@
         "description": "sitio oficial: meta description",
         "urls.official": "sitio oficial",
         "platforms": "browser-extension: enlace: https://chromewebstore.google.com/detail/alphaxiv-understand-resea/liihfcjialake",
-        "categories": "research: readme:literature review, arxiv",
+        "categories": "research: arxiv",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "readme:artificial intelligence, readme:llm, readme:language model, readme:transformer",
+        "aiEvidence": "readme:artificial intelligence, readme:openai, readme:llama, readme:mistral",
         "worksEvidence": "sitio/demo accesible"
       },
       "metrics": [],
@@ -192999,7 +193794,7 @@
         "status": "review",
         "checks": {
           "identifiableSource": true,
-          "aiEvidence": false,
+          "aiEvidence": true,
           "isTool": true,
           "notLibrary": true,
           "urlReachable": true,
@@ -193012,7 +193807,6 @@
           "hasName": true
         },
         "reasons": [
-          "RECHAZO aiEvidence: sin evidencia de uso de IA",
           "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable"
         ],
         "consecutiveFailures": 0
@@ -193111,9 +193905,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (32/3): sitio oficial devuelve 404"
+          "fallo temporal (33/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 32
+        "consecutiveFailures": 33
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -193272,7 +194066,7 @@
         "discovered": "2026-11-02",
         "added": "2026-11-02",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-11-19"
       },
       "sources": [
@@ -193629,9 +194423,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (44/3): sitio oficial devuelve 404"
+          "fallo temporal (45/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 44
+        "consecutiveFailures": 45
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -193799,7 +194593,7 @@
         "discovered": "2026-11-03",
         "added": "2026-11-03",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": "2026-11-05"
       },
       "sources": [
@@ -193817,7 +194611,7 @@
         "platforms": "sin evidencia",
         "categories": "sin palabras clave de categoría",
         "pricing": "sin evidencia de precio",
-        "aiEvidence": "ai, readme:language model, readme:gpt, readme:openai, readme:claude, readme:mistral",
+        "aiEvidence": "ai, readme:language model, readme:openai, readme:claude, readme:mistral, readme:multimodal",
         "worksEvidence": "sitio/demo accesible"
       },
       "metrics": [],
@@ -193907,7 +194701,7 @@
         "discovered": "2026-11-03",
         "added": "2026-11-03",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -194638,7 +195432,7 @@
         "discovered": "2026-11-07",
         "added": "2026-11-07",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -194747,7 +195541,7 @@
         "discovered": "2026-11-03",
         "added": "2026-11-03",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -194959,7 +195753,7 @@
         "discovered": "2026-11-07",
         "added": "2026-11-07",
         "sourceUpdated": null,
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2027-01-01",
         "lastChangeDetected": null
       },
       "sources": [
@@ -195813,9 +196607,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (58/3): sitio oficial devuelve 404"
+          "fallo temporal (59/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 58
+        "consecutiveFailures": 59
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -200577,9 +201371,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (28/3): sitio oficial devuelve 404"
+          "fallo temporal (29/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 28
+        "consecutiveFailures": 29
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -203984,9 +204778,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (53/3): sitio oficial devuelve 404"
+          "fallo temporal (54/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 53
+        "consecutiveFailures": 54
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -207341,11 +208135,11 @@
       },
       "related": [
         "github:michaellod/byoky",
-        "curated:deepl.com",
         "github:licon/ez-translate",
         "github:riponcm/gemtype",
         "github:kobshobe/qy_translate",
-        "github:mengxi-ream/read-frog"
+        "github:mengxi-ream/read-frog",
+        "github:kizuna-ai-lab/sokuji"
       ],
       "dates": {
         "discovered": "2026-11-12",
@@ -209363,9 +210157,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (28/3): sitio oficial devuelve 404"
+          "fallo temporal (29/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 28
+        "consecutiveFailures": 29
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -212559,9 +213353,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (30/3): sitio oficial: HTTP 402"
+          "fallo temporal (31/3): sitio oficial: HTTP 402"
         ],
-        "consecutiveFailures": 30
+        "consecutiveFailures": 31
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -212948,6 +213742,114 @@
         "pricing": "sin evidencia de precio",
         "worksEvidence": "sitio/demo accesible",
         "aiEvidence": "ai, a.i., stable diffusion, diffusion, generative"
+      },
+      "metrics": [],
+      "validation": {
+        "status": "review",
+        "checks": {
+          "identifiableSource": true,
+          "aiEvidence": true,
+          "isTool": true,
+          "notLibrary": true,
+          "urlReachable": true,
+          "appEvidence": false,
+          "worksEvidence": true,
+          "descriptionSufficient": true,
+          "languageSupported": true,
+          "platformEvidence": false,
+          "categoryEvidence": true,
+          "hasName": true
+        },
+        "reasons": [
+          "REVISIÓN appEvidence: no hay evidencia de aplicación utilizable",
+          "REVISIÓN platformEvidence: ninguna plataforma respaldada por evidencia"
+        ],
+        "consecutiveFailures": 0
+      },
+      "sponsored": false,
+      "affiliateUrl": null
+    },
+    {
+      "id": "web:omalled.com/projects/apps/uncraq",
+      "slug": "uncraq",
+      "name": "Uncraq",
+      "description": {
+        "original": "Put Humpty Dumpty back together with AI in the browser",
+        "originalLang": "en",
+        "es": null,
+        "en": "Put Humpty Dumpty back together with AI in the browser",
+        "status": {
+          "es": "failed",
+          "en": "original"
+        }
+      },
+      "categories": [
+        "other"
+      ],
+      "tags": [],
+      "platforms": [],
+      "license": {
+        "spdx": null,
+        "name": null,
+        "openSource": null
+      },
+      "pricing": "unverified",
+      "localExecution": null,
+      "offline": null,
+      "urls": {
+        "official": "https://omalled.com/projects/apps/uncraq/",
+        "github": null,
+        "huggingface": null,
+        "download": null,
+        "docs": null,
+        "pricing": null
+      },
+      "logo": {
+        "url": "https://omalled.com/projects/apps/uncraq/assets/uncraq-icon.png",
+        "origin": "official-favicon"
+      },
+      "screenshots": [
+        {
+          "url": "https://omalled.com/projects/apps/uncraq/assets/uncraq-share.png",
+          "origin": "official-og-image",
+          "alt": "Uncraq"
+        }
+      ],
+      "features": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "requirements": {
+        "original": [],
+        "es": null,
+        "en": []
+      },
+      "related": [],
+      "dates": {
+        "discovered": "2027-01-01",
+        "added": "2027-01-01",
+        "sourceUpdated": null,
+        "lastVerified": "2027-01-01",
+        "lastChangeDetected": null
+      },
+      "sources": [
+        {
+          "connector": "rss",
+          "externalId": "omalled.com/projects/apps/uncraq",
+          "url": "https://omalled.com/projects/apps/uncraq/",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "provenance": {
+        "name": "rss:omalled.com/projects/apps/uncraq",
+        "description": "sitio oficial: meta description",
+        "urls.official": "sitio oficial",
+        "platforms": "sin evidencia",
+        "categories": "sin palabras clave de categoría",
+        "pricing": "sin evidencia de precio",
+        "aiEvidence": "ai, readme:machine learning, readme:gpt, readme:openai",
+        "worksEvidence": "sitio/demo accesible"
       },
       "metrics": [],
       "validation": {
@@ -214969,9 +215871,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (12/3): sitio oficial devuelve 404"
+          "fallo temporal (13/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 12
+        "consecutiveFailures": 13
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -218697,9 +219599,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (31/3): sitio oficial devuelve 404"
+          "fallo temporal (32/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 31
+        "consecutiveFailures": 32
       },
       "sponsored": false,
       "affiliateUrl": null
@@ -221430,9 +222332,9 @@
           "hasName": true
         },
         "reasons": [
-          "fallo temporal (51/3): sitio oficial devuelve 404"
+          "fallo temporal (52/3): sitio oficial devuelve 404"
         ],
-        "consecutiveFailures": 51
+        "consecutiveFailures": 52
       },
       "sponsored": false,
       "affiliateUrl": null

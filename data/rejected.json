@@ -1,6 +1,6 @@
 {
   "github:f/prompts.chat": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO isTool: tema excluido: awesome-list"
     ],
@@ -9,7 +9,7 @@
     "rules": "2026-11-01.2"
   },
   "github:chenfei-wu/taskmatrix": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO isTool: no es una herramienta: \"paper:\""
     ],
@@ -18,7 +18,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/chatbot": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notFork: fork o plantilla"
     ],
@@ -27,7 +27,7 @@
     "rules": "2026-11-01.2"
   },
   "github:opencx-labs/openchat": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -36,7 +36,7 @@
     "rules": "2026-11-01.2"
   },
   "github:mayooear/ai-pdf-chatbot-langchain": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -45,76 +45,12 @@
     "rules": "2026-11-01.2"
   },
   "github:myreader-io/mygptreader": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
     "name": "MyGPTReader",
     "source": "https://github.com/myreader-io/myGPTReader",
-    "rules": "2026-11-01.2"
-  },
-  "github:zero6992/chatgpt-discord-bot": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO notFork: fork o plantilla"
-    ],
-    "name": "ChatGPT Discord Bot",
-    "source": "https://github.com/Zero6992/chatGPT-discord-bot",
-    "rules": "2026-11-01.2"
-  },
-  "github:kudoai/duckduckgpt": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO notArchived: repositorio archivado o deshabilitado"
-    ],
-    "name": "Duckduckgpt",
-    "source": "https://github.com/KudoAI/duckduckgpt",
-    "rules": "2026-11-01.2"
-  },
-  "github:kudoai/bravegpt": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO notArchived: repositorio archivado o deshabilitado"
-    ],
-    "name": "Bravegpt",
-    "source": "https://github.com/KudoAI/bravegpt",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:axiomiclabs/open_slm_leaderboard": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (AxiomicLabs/Open_SLM_Leaderboard)"
-    ],
-    "name": "Open SLM Leaderboard",
-    "source": "https://huggingface.co/spaces/AxiomicLabs/Open_SLM_Leaderboard",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:amisima/ltx-2.3-studio": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "LTX 2.3 Studio · AI Scene Planner",
-    "source": "https://huggingface.co/spaces/amisima/LTX-2.3-Studio",
-    "rules": "2026-11-01.2"
-  },
-  "github:ktiseos-nyx/dataset-tools": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (Ktiseos-Nyx/Dataset-Tools)"
-    ],
-    "name": "Dataset Tools",
-    "source": "https://github.com/Ktiseos-Nyx/Dataset-Tools",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:mariucafuckinggood/qwen-image-21-uncensored": {
-    "at": "2026-11-16",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\"",
-      "RECHAZO spaceRunning: Space no en ejecución (PAUSED)"
-    ],
-    "name": "Qwen Image 2.1 Uncensored",
-    "source": "https://huggingface.co/spaces/MariucaFuckingGood/qwen-image-21-uncensored",
     "rules": "2026-11-01.2"
   },
   "github:cesarhuret/docgpt": {
@@ -181,7 +117,7 @@
     "rules": "2026-11-01.2"
   },
   "github:transitive-bullshit/agentic": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notArchived: repositorio archivado o deshabilitado"
     ],
@@ -236,7 +172,7 @@
     "rules": "2026-11-01.2"
   },
   "github:vercel/ai": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -272,7 +208,7 @@
     "rules": "2026-11-01.2"
   },
   "github:richardgill/llm-ui": {
-    "at": "2026-12-31",
+    "at": "2027-01-01",
     "reasons": [
       "RECHAZO notLibrary: parece una biblioteca/framework (lib:library for)"
     ],
@@ -3775,123 +3711,6 @@
     "source": "https://huggingface.co/spaces/olivbernardo/analise_sicor_4",
     "rules": "2026-11-01.2"
   },
-  "curated:photoroom.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Photoroom",
-    "source": "https://www.photoroom.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:synthesia.io": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Synthesia",
-    "source": "https://www.synthesia.io/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:descript.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Descript",
-    "source": "https://www.descript.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:opus.pro": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "OpusClip",
-    "source": "https://www.opus.pro/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:suno.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Suno",
-    "source": "https://suno.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:udio.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Udio",
-    "source": "https://www.udio.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:podcast.adobe.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Adobe Podcast",
-    "source": "https://podcast.adobe.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:grammarly.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Grammarly",
-    "source": "https://www.grammarly.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:copy.ai": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Copy.ai",
-    "source": "https://www.copy.ai/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:notion.com/product/ai": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Notion AI",
-    "source": "https://www.notion.com/product/ai",
-    "rules": "2026-11-01.2"
-  },
-  "curated:elicit.com": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Elicit",
-    "source": "https://elicit.com/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:bolt.new": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Bolt.new",
-    "source": "https://bolt.new/",
-    "rules": "2026-11-01.2"
-  },
-  "curated:upscayl.org": {
-    "at": "2026-12-31",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Upscayl",
-    "source": "https://upscayl.org/",
-    "rules": "2026-11-01.2"
-  },
   "github:mahseema/awesome-ai-tools": {
     "at": "2026-12-31",
     "reasons": [
@@ -3963,6 +3782,204 @@
     ],
     "name": "Mercurius",
     "source": "https://github.com/MYK-MYKOALA-AI/Mercurius",
+    "rules": "2026-11-01.2"
+  },
+  "curated:photoroom.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Photoroom",
+    "source": "https://www.photoroom.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:synthesia.io": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Synthesia",
+    "source": "https://www.synthesia.io/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:descript.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Descript",
+    "source": "https://www.descript.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:opus.pro": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "OpusClip",
+    "source": "https://www.opus.pro/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:suno.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Suno",
+    "source": "https://suno.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:udio.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Udio",
+    "source": "https://www.udio.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:podcast.adobe.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Adobe Podcast",
+    "source": "https://podcast.adobe.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:grammarly.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Grammarly",
+    "source": "https://www.grammarly.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:copy.ai": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Copy.ai",
+    "source": "https://www.copy.ai/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:notion.com/product/ai": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Notion AI",
+    "source": "https://www.notion.com/product/ai",
+    "rules": "2026-11-01.2"
+  },
+  "curated:elicit.com": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Elicit",
+    "source": "https://elicit.com/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:bolt.new": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Bolt.new",
+    "source": "https://bolt.new/",
+    "rules": "2026-11-01.2"
+  },
+  "curated:upscayl.org": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Upscayl",
+    "source": "https://upscayl.org/",
+    "rules": "2026-11-01.2"
+  },
+  "github:zero6992/chatgpt-discord-bot": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO notFork: fork o plantilla"
+    ],
+    "name": "ChatGPT Discord Bot",
+    "source": "https://github.com/Zero6992/chatGPT-discord-bot",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:huggingface/moe-blogpost": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "The Ultimate MoE Training Handbook",
+    "source": "https://huggingface.co/spaces/huggingface/moe-blogpost",
+    "rules": "2026-11-01.2"
+  },
+  "github:7shdcd77cb-ship-it/awesome-free-ai-apis": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (7shdcd77cb-ship-it/awesome-free-ai-apis)"
+    ],
+    "name": "Awesome free AI apis",
+    "source": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "rules": "2026-11-01.2"
+  },
+  "github:nhtanvir/awesome-ai-dev-tools": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (NHTanvir/awesome-ai-dev-tools)"
+    ],
+    "name": "Awesome AI Dev Tools",
+    "source": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+    "rules": "2026-11-01.2"
+  },
+  "github:kudoai/duckduckgpt": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO notArchived: repositorio archivado o deshabilitado"
+    ],
+    "name": "Duckduckgpt",
+    "source": "https://github.com/KudoAI/duckduckgpt",
+    "rules": "2026-11-01.2"
+  },
+  "github:callout-studio/meet-callout-studio-video": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Meet callout studio video",
+    "source": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "rules": "2026-11-01.2"
+  },
+  "github:kudoai/bravegpt": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO notArchived: repositorio archivado o deshabilitado"
+    ],
+    "name": "Bravegpt",
+    "source": "https://github.com/KudoAI/bravegpt",
+    "rules": "2026-11-01.2"
+  },
+  "github:soulteary/docker-gfpgan": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Docker GFPGAN",
+    "source": "https://github.com/soulteary/docker-gfpgan",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:hf-wrapped/2026": {
+    "at": "2027-01-01",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Hugging Face Wrapped 2026 (unofficial)",
+    "source": "https://huggingface.co/spaces/hf-wrapped/2026",
     "rules": "2026-11-01.2"
   }
 }

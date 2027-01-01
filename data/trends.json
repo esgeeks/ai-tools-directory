@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
+    {
+      "id": "github:walidboulanouar/freefall",
+      "kind": "github_stars",
+      "delta": 40948,
+      "from": 7662,
+      "to": 48610,
+      "days": 16,
+      "rate": 466.2825728668573
+    },
     {
       "id": "github:stanislavv01/pdfctx",
       "kind": "github_stars",
@@ -10,6 +19,15 @@
       "to": 1210,
       "days": 15,
       "rate": 62.017367294604234
+    },
+    {
+      "id": "github:yungsnat/reformed-agent",
+      "kind": "github_stars",
+      "delta": 1480,
+      "from": 870,
+      "to": 2350,
+      "days": 16,
+      "rate": 48.794155031288234
     },
     {
       "id": "github:gradiated/grad",
@@ -48,6 +66,15 @@
       "rate": 28.308908930815914
     },
     {
+      "id": "huggingface:webgpu-kernels/diffusers.js",
+      "kind": "hf_likes",
+      "delta": 107,
+      "from": 12,
+      "to": 119,
+      "days": 16,
+      "rate": 13.589013589020384
+    },
+    {
       "id": "github:nexu-io/openmotion",
       "kind": "github_stars",
       "delta": 1781,
@@ -55,15 +82,6 @@
       "to": 21852,
       "days": 15,
       "rate": 12.555648209991508
-    },
-    {
-      "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
-      "kind": "hf_likes",
-      "delta": 226,
-      "from": 283,
-      "to": 509,
-      "days": 15,
-      "rate": 12.384723710336916
     },
     {
       "id": "github:javis603/token-monitor",
@@ -100,15 +118,6 @@
       "to": 92,
       "days": 15,
       "rate": 7.736493607140985
-    },
-    {
-      "id": "huggingface:hugging-apps/bfs-best-face-swap",
-      "kind": "hf_likes",
-      "delta": 258,
-      "from": 1326,
-      "to": 1584,
-      "days": 15,
-      "rate": 6.955213871621778
     },
     {
       "id": "huggingface:makes-sense/keyboard",
@@ -165,6 +174,15 @@
       "rate": 5.348116883549481
     },
     {
+      "id": "github:weftcut/weftcut",
+      "kind": "github_stars",
+      "delta": 133,
+      "from": 759,
+      "to": 892,
+      "days": 16,
+      "rate": 4.67603098366529
+    },
+    {
       "id": "github:netease-youdao/lobsterai",
       "kind": "github_stars",
       "delta": 323,
@@ -199,24 +217,6 @@
       "to": 766,
       "days": 15,
       "rate": 3.419153072736965
-    },
-    {
-      "id": "github:digitalsamba/claude-code-video-toolkit",
-      "kind": "github_stars",
-      "delta": 177,
-      "from": 3034,
-      "to": 3211,
-      "days": 14,
-      "rate": 3.1872496468403675
-    },
-    {
-      "id": "github:lexmount/moli",
-      "kind": "github_stars",
-      "delta": 498,
-      "from": 25181,
-      "to": 25679,
-      "days": 14,
-      "rate": 3.135177335781248
     }
   ]
 }
