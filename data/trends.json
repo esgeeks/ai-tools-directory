@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -10,6 +10,15 @@
       "to": 48610,
       "days": 16,
       "rate": 466.2825728668573
+    },
+    {
+      "id": "github:ace-music/ace-music-v1-flash",
+      "kind": "github_stars",
+      "delta": 5644,
+      "from": 3684,
+      "to": 9328,
+      "days": 16,
+      "rate": 92.36338657407623
     },
     {
       "id": "github:stanislavv01/pdfctx",
@@ -30,15 +39,6 @@
       "rate": 48.794155031288234
     },
     {
-      "id": "github:gradiated/grad",
-      "kind": "github_stars",
-      "delta": 1187,
-      "from": 553,
-      "to": 1740,
-      "days": 14,
-      "rate": 48.3383768169781
-    },
-    {
       "id": "github:atomicbot-ai/atomic-chat",
       "kind": "github_stars",
       "delta": 2103,
@@ -46,15 +46,6 @@
       "to": 5094,
       "days": 14,
       "rate": 38.13564205571533
-    },
-    {
-      "id": "github:clipy-recorder/video-to-markdown",
-      "kind": "github_stars",
-      "delta": 747,
-      "from": 418,
-      "to": 1165,
-      "days": 14,
-      "rate": 34.53008721502051
     },
     {
       "id": "github:beautifulrem/forge-neo-remi",
@@ -84,13 +75,13 @@
       "rate": 12.555648209991508
     },
     {
-      "id": "github:javis603/token-monitor",
+      "id": "github:elie222/rakazo",
       "kind": "github_stars",
-      "delta": 771,
-      "from": 4359,
-      "to": 5130,
-      "days": 14,
-      "rate": 11.611393111451337
+      "delta": 985,
+      "from": 12016,
+      "to": 13001,
+      "days": 16,
+      "rate": 8.967152796308062
     },
     {
       "id": "github:nano-muse/nanomuse",
@@ -129,15 +120,6 @@
       "rate": 6.5
     },
     {
-      "id": "github:comfy-org/comfyui",
-      "kind": "github_stars",
-      "delta": 2406,
-      "from": 151347,
-      "to": 153753,
-      "days": 14,
-      "rate": 6.183537348265986
-    },
-    {
       "id": "github:makecindy/cindy",
       "kind": "github_stars",
       "delta": 643,
@@ -174,6 +156,15 @@
       "rate": 5.348116883549481
     },
     {
+      "id": "github:demondamon/agenticx",
+      "kind": "github_stars",
+      "delta": 202,
+      "from": 1390,
+      "to": 1592,
+      "days": 16,
+      "rate": 5.323167394616772
+    },
+    {
       "id": "github:weftcut/weftcut",
       "kind": "github_stars",
       "delta": 133,
@@ -181,6 +172,24 @@
       "to": 892,
       "days": 16,
       "rate": 4.67603098366529
+    },
+    {
+      "id": "github:deeplethe/utopia",
+      "kind": "github_stars",
+      "delta": 385,
+      "from": 8127,
+      "to": 8512,
+      "days": 16,
+      "rate": 4.257588955653071
+    },
+    {
+      "id": "github:datadrivenconstruction/openconstructiondesign",
+      "kind": "github_stars",
+      "delta": 73,
+      "from": 254,
+      "to": 327,
+      "days": 16,
+      "rate": 4.186837143137752
     },
     {
       "id": "github:netease-youdao/lobsterai",
@@ -208,15 +217,6 @@
       "to": 3268,
       "days": 15,
       "rate": 3.4524889572596753
-    },
-    {
-      "id": "github:clipcat-ai/clipcat-skill",
-      "kind": "github_stars",
-      "delta": 92,
-      "from": 674,
-      "to": 766,
-      "days": 15,
-      "rate": 3.419153072736965
     }
   ]
 }

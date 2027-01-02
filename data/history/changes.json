@@ -2,156 +2,6 @@
   "events": [
     {
       "date": "2026-11-10",
-      "id": "huggingface:hyz317/hairdeck",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:vinaykolupula/contxtai",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:cereeenn120/minimax-h3-turbo-lora-unrestricted-ref2va",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:cfahlgren1/pixel-search",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:prunaai/p-bench",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:edmon02/bookmark-ai-organizer",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:code-forge-temple/scribe-pal",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:ibm-research/cuga-policy-playground",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:aahana787/qwen-image-edit-2509-custom",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:i18n-actions/ai-i18n",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:akhaliq/qwen35-3d-coder-studio",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:asafsaar/dofek",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:michaellod/byoky",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:beyond-horizons-institute/symbio-basic",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:waitinghere/krea2t-revamped",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "huggingface:vagosolutions/sauerkrautlm-glinerel-knowledge-graph",
-      "type": "added"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "github:fusengine/codex-plugins",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:aidungeon.io",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:clickable.so",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:scale.com/genai-platform",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:scenario.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:finchat.io",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:whimsical.com/ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:selfies-with-sama.vost.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:pangram.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:learnprompting.org",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:platform.openai.com/docs/guides/prompt-engineering",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "web:promptperfect.jina.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-10",
       "id": "web:manning.com/books/build-a-large-language-model-from-scratch",
       "type": "review"
     },
@@ -13179,6 +13029,213 @@
         "categories",
         "platforms"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:lutfur-rahman-build/ai-talking-head-reel-editor",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:inclusionai/groovamusic",
+      "type": "review"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:wenfengwang/paddock",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:marup2x/face-swap-full-bfs",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:samuu05/editing-studio-image-qwen",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:bhaskarkatta/language-catalog-model-apis",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:weiyun660/hackercoding-describe-program-code",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:roggenrk/multimodel-catalog-model-full",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:akcreativespaces/commerce-virtual-fashion-studio",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:jotaiarch/multimodel-models-model-apis",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "huggingface:flamef0x/slm-playground",
+      "type": "review"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:kirvara/nearly_git_agent",
+      "type": "review"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:shadmanshaikh/dialforge",
+      "type": "added"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:ace-music/ace-music-v1-flash",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:bimproxy/bimproxy-mcp",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:ccarter01011/traxagent-claude-plugin",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:ccarter01011/traxagent-claude-plugin",
+      "type": "updated",
+      "fields": [
+        "name",
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:code-forge-temple/scribe-pal",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:datadrivenconstruction/openconstructiondesign",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official",
+        "urls.download",
+        "offline"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:demondamon/agenticx",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:dongbumlee/ontosmith",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:dragonked2/alphacode",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:drumih/turbo-fieldfare",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:duzhenxun/pop-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:eaststarai/sanad-agent",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:edrisranjbar/lifeos",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:ekkolearnai/ekko-studio",
+      "type": "updated",
+      "fields": [
+        "pricing",
+        "license.spdx",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:elie222/rakazo",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:haziqahmedqasmi/peakcut",
+      "type": "unpublished"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "github:modelflare-ai/anymodelbot",
+      "type": "unpublished"
     }
   ]
 }
